@@ -1,8 +1,8 @@
 class Fastfetch < Formula
   desc "Like neofetch, but much faster because written mostly in C"
   homepage "https://github.com/fastfetch-cli/fastfetch"
-  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.71.0.tar.gz"
-  sha256 "e71d93de41e8e4b2554c36d2ae51758112a21ecf3a8c98605a2c689251e62987"
+  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.72.0.tar.gz"
+  sha256 "7d5964e7e91a2bc04725cf8fb7f4b0481d528e797dbf2ef60a095cc1b82123e7"
   license "MIT"
   head "https://github.com/fastfetch-cli/fastfetch.git", branch: "dev"
 
@@ -12,8 +12,8 @@ class Fastfetch < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastfetch-2.71.0"
-    sha256 cellar: :any, sonoma: "20eb3ca8162f5627e4ab35a2c3af6caa77e5ae31b46e527a6d9ff7cdcc7f0a39"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastfetch-2.72.0"
+    sha256 cellar: :any, sonoma: "bffba284e6d148fec759394f9d65ede258ae5d663cfeb8f9279bec1529cc2b5a"
   end
 
   depends_on "chafa" => :build
@@ -41,6 +41,7 @@ class Fastfetch < Formula
     depends_on "libxcb" => :build
     depends_on "libxrandr" => :build
     depends_on "mesa" => :build
+    depends_on "opencl-headers" => :build
     depends_on "opencl-icd-loader" => :build
     depends_on "pulseaudio" => :build
     depends_on "rpm" => :build

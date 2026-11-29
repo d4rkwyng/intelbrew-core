@@ -1,21 +1,19 @@
 class Bat < Formula
   desc "Clone of cat(1) with syntax highlighting and Git integration"
   homepage "https://github.com/sharkdp/bat"
-  url "https://github.com/sharkdp/bat/archive/refs/tags/v0.26.1.tar.gz"
-  sha256 "4474de87e084953eefc1120cf905a79f72bbbf85091e30cf37c9214eafcaa9c9"
+  url "https://github.com/sharkdp/bat/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "e7da57c30a7bf3c731bbc95d0be29ef14bab9e26ef8f0871df8ccaee241678dc"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
   head "https://github.com/sharkdp/bat.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bat-0.26.1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "95d874da79a690eaa30bed5f6589a758e969f6acb058d05247262a595e52a1d3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bat-0.27.0"
+    sha256 cellar: :any, sonoma: "1d066620294aa90ea35a0502659ffd623c4ab45fd1609321f2b954a358d99111"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "libgit2"
   depends_on "oniguruma"
 
   deny_network_access!
@@ -25,7 +23,6 @@ class Bat < Formula
   end
 
   def install
-    ENV["LIBGIT2_NO_VENDOR"] = "1"
     ENV["RUSTONIG_DYNAMIC_LIBONIG"] = "1"
     ENV["RUSTONIG_SYSTEM_LIBONIG"] = "1"
     # Generate assets outside Cargo's version-dependent build directories.
@@ -44,12 +41,8 @@ class Bat < Formula
     output = shell_output("#{bin}/bat #{pdf} --color=never")
     assert_match "Homebrew test", output
 
-    [
-      formula_opt_lib("libgit2")/shared_library("libgit2"),
-      formula_opt_lib("oniguruma")/shared_library("libonig"),
-    ].each do |library|
-      assert Utils.binary_linked_to_library?(bin/"bat", library),
-             "No linkage with #{library.basename}! Cargo is likely using a vendored version."
-    end
+    library = formula_opt_lib("oniguruma")/shared_library("libonig")
+    assert Utils.binary_linked_to_library?(bin/"bat", library),
+           "No linkage with #{library.basename}! Cargo is likely using a vendored version."
   end
 end

@@ -1,15 +1,15 @@
 class GitDelta < Formula
   desc "Syntax-highlighting pager for git and diff output"
   homepage "https://dandavison.github.io/delta/"
-  url "https://github.com/dandavison/delta/archive/refs/tags/0.22.0.tar.gz"
-  sha256 "71fb0ba85058a8f206f11ea227d2f940f6051c9c81dcb238935e10b0dc82c09c"
+  url "https://github.com/dandavison/delta/archive/refs/tags/0.23.0.tar.gz"
+  sha256 "ee7923901d85343cd44133da35de30ec050fd5c67318c416f8173990535c54fb"
   license "MIT"
   compatibility_version 1
   head "https://github.com/dandavison/delta.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-delta-0.22.0"
-    sha256 cellar: :any, sonoma: "2be6f0b1157f3cd26b9034c708ca4b40e24dbb5148ec02a2671b89147b4b20bd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-delta-0.23.0"
+    sha256 cellar: :any, sonoma: "65d885de485017fbb4b4929e572b748231a14076cf8857ca0c2f5ad6cde704f0"
   end
 
   depends_on "pkgconf" => :build

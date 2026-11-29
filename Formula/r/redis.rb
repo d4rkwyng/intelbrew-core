@@ -1,8 +1,8 @@
 class Redis < Formula
   desc "Persistent key-value database, with built-in net interface"
   homepage "https://redis.io/"
-  url "https://download.redis.io/releases/redis-8.10.3.tar.gz"
-  sha256 "edde778f6bdee7581e42fc139ca9e07e2822212092f7501f99989656e3629d02"
+  url "https://download.redis.io/releases/redis-8.12.0.tar.gz"
+  sha256 "b0100a879b2d45dc97d8fda941127609d648f8913008db1b65a2f72a8ae36c8b"
   license all_of: [
     "AGPL-3.0-only", # modules: VectorSimilarity, LibMR
     "Apache-2.0", # modules: ScalableVectorSearch, cpu_features, friso, cndict
@@ -22,9 +22,8 @@ class Redis < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/redis-8.10.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "751e95db1545f2571c68b55605206af9389f87f279fb5c3648e108d8b4992289"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/redis-8.12.0"
+    sha256 cellar: :any, sonoma: "5f7721b81f9fb1851f1f4828ea37a5cc0e60d8a99f69255f93289b6f176fa56d"
   end
 
   depends_on "autoconf" => :build
@@ -59,14 +58,13 @@ class Redis < Formula
     # Intelbrew: CMAKE_CXX_STANDARD is set function-local; Apple clang 16 then compiles C++ as C++98.
     inreplace "modules/redisearch/src/CMakeLists.txt",
               "set(CMAKE_CXX_STANDARD 20)\n", "set(CMAKE_CXX_STANDARD 20 PARENT_SCOPE)\n"
-    # FIXME: redisbloom's vendored readies has no `OSX_MIN_SDK_VER` past tahoe, leaving `-mmacosx-version-min=` empty
-    ENV["OSX_MIN_SDK_VER"] = MacOS.version.to_s if OS.mac?
-    # RediSearch looks for Homebrew's `openssl@3` before anything else on macOS
-    inreplace "modules/redisearch/src/CMakeLists.txt",
-              "/opt/homebrew/opt/openssl@3", formula_opt_prefix("openssl@4")
-    # Intelbrew: CMAKE_CXX_STANDARD is set function-local; Apple clang 16 then compiles C++ as C++98.
-    inreplace "modules/redisearch/src/CMakeLists.txt",
-              "set(CMAKE_CXX_STANDARD 20)\n", "set(CMAKE_CXX_STANDARD 20 PARENT_SCOPE)\n"
+    # Intelbrew: llvm 23's libc++ no longer includes <vector>/<string> transitively; SVS/VecSim rely on it.
+    inreplace "modules/redisearch/src/deps/VectorSimilarity/deps/ScalableVectorSearch/include/svs/lib/datatype.h",
+              "#include <type_traits>\n", "#include <type_traits>\n#include <vector>\n"
+    inreplace "modules/redisearch/src/deps/VectorSimilarity/deps/ScalableVectorSearch/include/svs/lib/meta.h",
+              "#include <span>\n", "#include <span>\n#include <vector>\n"
+    inreplace "modules/redisearch/src/deps/VectorSimilarity/src/VecSim/utils/vec_utils.cpp",
+              "#include <algorithm>\n", "#include <algorithm>\n#include <string>\n"
     system "gmake", "deploy", "PREFIX=#{prefix}", "CC=#{ENV.cc}", "BUILD_TLS=yes",
            "BUILD_COMPRESSION=yes", "REDISEARCH_GENERATE_HEADERS=0", "IGNORE_MISSING_DEPS=1", "LTO=0"
 

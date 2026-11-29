@@ -1,14 +1,14 @@
 class Flex < Formula
   desc "Fast Lexical Analyzer, generates Scanners (tokenizers)"
   homepage "https://github.com/westes/flex"
-  url "https://github.com/westes/flex/releases/download/v2.7.11/flex-2.7.11.tar.gz"
-  sha256 "99a3ede5f61b63bef3136c5cae16d0f453e8d887c18ddc9e50bb01a4db561ace"
+  url "https://github.com/westes/flex/releases/download/v2.7.12/flex-2.7.12.tar.gz"
+  sha256 "4a9de7f658d6e6c07cc6d309a6bb99395db0d1980a03ff05255126c070142c99"
   license "BSD-2-Clause"
   compatibility_version 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flex-2.7.11"
-    sha256 cellar: :any, sonoma: "7711420f65029e9452f79e49e7ab9538bcd5a777eb2e7fe4e1f5be937572c793"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flex-2.7.12"
+    sha256 cellar: :any, sonoma: "6ea05ff47c671911e02ac6813a92fbb3269fbe988a2e8285d22de332bcd7b5c9"
   end
 
   head do
