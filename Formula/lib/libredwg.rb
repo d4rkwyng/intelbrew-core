@@ -1,14 +1,14 @@
 class Libredwg < Formula
   desc "DWG utilities"
   homepage "https://www.gnu.org/software/libredwg/"
-  url "https://ftpmirror.gnu.org/libredwg/libredwg-0.14.tar.gz"
-  sha256 "cb6ee0b078c6d9e0f09d66f1feac33ba6342df88ae544e9f9335fab475218351"
+  url "https://ftpmirror.gnu.org/libredwg/libredwg-0.15.tar.gz"
+  mirror "https://ftp.gnu.org/gnu/libredwg/libredwg-0.15.tar.gz"
+  sha256 "5e6ffef2d680079e25029a88058ca8a1ccae735924ce0bc576331107da740fe6"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libredwg-0.14"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "4e56d80347a62fbba71e0991213a93025d8e9fcc6132edeadb2cb53c80f5359a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libredwg-0.15"
+    sha256 cellar: :any, sonoma: "d37d19eb20059989384eff7885ca2993eb0975d222c4400ab148d7dc2e10fe5e"
   end
 
   depends_on "autoconf" => :build
