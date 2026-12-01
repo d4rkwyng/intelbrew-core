@@ -21,12 +21,9 @@ class Vim < Formula
   end
 
   bottle do
-    manifest_sha256 "4810bf1e3f809319df74151b7fd7e3070727838dffe9449087f4052ec40b77f4"
-    sha256 arm64_golden_gate: "050088c96cdbd32fbfbacc0e43cae425707d342672de3770cae452c8e5cbb73e"
-    sha256 arm64_tahoe:       "81db20a0ce649db45ce47b82a9cbac8359224d788973ec982bb94e5f0af5a66c"
-    sha256 arm64_sequoia:     "9f6eac2411821eebd423d45918ce15301c3431b2832c6392bc8705714b639694"
-    sha256 arm64_linux:       "324911e2b762bce1b5e70da3c763a331a5e247e272b58e301ec5152b8f98810e"
-    sha256 x86_64_linux:      "512650545215076b369a621c2c2f78554f816c737699985c8782f84de5427d11"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1439"
+    rebuild 1
+    sha256 sonoma: "9170b3636ae0174546a6c08456a538e8eda3ed6a21706ca5c5619a1ec3737ec1"
   end
 
   depends_on "gettext" => :build

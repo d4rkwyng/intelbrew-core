@@ -3,15 +3,15 @@ class Awscli < Formula
 
   desc "Official Amazon AWS command-line interface"
   homepage "https://aws.amazon.com/cli/"
-  url "https://github.com/aws/aws-cli/archive/refs/tags/2.42.7.tar.gz"
-  sha256 "3c561d9ee1894bfb3315bc15f077b7f2627bebcb7eb1e67f73c840356cfcc6a0"
+  url "https://github.com/aws/aws-cli/archive/refs/tags/2.43.0.tar.gz"
+  sha256 "3ca80a55d09f67f13b3c9c07d1b8925736a5035a46483964783148361c0c84a8"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/aws/aws-cli.git", branch: "v2"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscli-2.42.7"
-    sha256 cellar: :any, sonoma: "65347e04b042c2ff9b419a32083efc0ea337b56c74083557bcb23925258d645d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscli-2.43.0"
+    sha256 cellar: :any, sonoma: "9ad903bbc0e8994c8dda9a0c7e6a53320a93cf21578e0685cd2171226fb9c047"
   end
 
   depends_on "aws-c-auth"

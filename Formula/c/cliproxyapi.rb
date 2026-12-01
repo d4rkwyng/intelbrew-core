@@ -13,12 +13,9 @@ class Cliproxyapi < Formula
   end
 
   bottle do
-    manifest_sha256 "37ccecbcc9e45865045431fcac9484ad15bc2b6c71a3ccc23b6a64463af49e97"
-    sha256 arm64_golden_gate: "d203e7e9f9c1b1d8cabe92be21621705c24130e7674e7880c515de7407492689"
-    sha256 arm64_tahoe:       "b0413265b57e6a87c56cb2fd31c1d49dfb731e996ba9e2b681f01489c14db6f8"
-    sha256 arm64_sequoia:     "801606b12a348d4bd429034ec96100d02f4365baf9b60987c1b84e6ba21334bd"
-    sha256 arm64_linux:       "8c2524b51308266e4293472c497c4b7f0ca17b395e9336f710d2d160ba888a05"
-    sha256 x86_64_linux:      "c68361f8b9168d3bf911fc50426a21f748b1cd72341b97c1d22cd569424f3846"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cliproxyapi-8.1.9"
+    rebuild 1
+    sha256 sonoma: "66e6d2f73c131fb00dc9e55cf03a34b627c384569daaf24460603cb5c99c1418"
   end
 
   depends_on "go" => :build
