@@ -1,15 +1,15 @@
 class Edencommon < Formula
   desc "Shared library for Watchman and Eden projects"
   homepage "https://github.com/facebookexperimental/edencommon"
-  url "https://github.com/facebookexperimental/edencommon/archive/refs/tags/v2026.11.23.00.tar.gz"
-  sha256 "14bff4499e31970485524134961c0b6199ddcd4317f678320743e786df508506"
+  url "https://github.com/facebookexperimental/edencommon/archive/refs/tags/v2026.11.30.00.tar.gz"
+  sha256 "92aa3168b95c4cdc588c22e5b37f5566e92c77616e38d5047d31b1ba5895c6a2"
   license "MIT"
   compatibility_version 1
   head "https://github.com/facebookexperimental/edencommon.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/edencommon-2026.11.23.00"
-    sha256 cellar: :any, sonoma: "f62b0a08fe3ee2ccb5919fa994fb3a072b7b1f23c32965e4a80253ca44a09a3a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/edencommon-2026.11.30.00"
+    sha256 cellar: :any, sonoma: "f70513b9a66f69ae3a4645f192493dd5d29c4d9f2c15e2dc02f7759014935f80"
   end
 
   depends_on "cmake" => :build

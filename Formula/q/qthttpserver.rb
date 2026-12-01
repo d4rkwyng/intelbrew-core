@@ -1,15 +1,14 @@
 class Qthttpserver < Formula
   desc "Framework for embedding an HTTP server into a Qt application"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qthttpserver-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qthttpserver-everywhere-src-6.12.0.tar.xz"
-  sha256 "ede040264551d0930ea5f6c1a4c18a7a3dea59d635e71cd2e81f02567d7814a4"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qthttpserver-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qthttpserver-everywhere-src-6.12.1.tar.xz"
+  sha256 "eb2004bc8a9703f19530bc2f95e1b5ab7bbdd719ece8b8b028a7f304d623c02b"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qthttpserver.git", branch: "dev"
 
   livecheck do
@@ -17,9 +16,8 @@ class Qthttpserver < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qthttpserver-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "32ccb5fe5a8798ebb1905bff1b18d6f9009ff5f4eaf5a348d02ee411d34a8448"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qthttpserver-6.12.1"
+    sha256 cellar: :any, sonoma: "ca8ddac13be45365410be24be7a3fd2e043982b9917430734da85f680d858532"
   end
 
   depends_on "cmake" => [:build, :test]

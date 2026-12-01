@@ -1,9 +1,9 @@
 class Qtimageformats < Formula
   desc "Plugins for additional image formats: TIFF, MNG, TGA, WBMP"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz"
-  sha256 "0943132b5db8de6b6a7f1d162682173e8763c7ed94e80fd39113292845f67762"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz"
+  sha256 "20a40732228cf0734c5b2335d4a816c1cab97dcdcc6d13073c0b1065e1c6c608"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
@@ -16,9 +16,8 @@ class Qtimageformats < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtimageformats-6.12.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "14341d576e719ba22f2cdfa1a1b923239425b24f9cafff539ae0f4f719b6972a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtimageformats-6.12.1"
+    sha256 cellar: :any, sonoma: "007cc23d25eb89a8dcf2651b854be91d807e608dce168950ae812c2f95c5186c"
   end
 
   depends_on "cmake" => [:build, :test]

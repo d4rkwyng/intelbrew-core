@@ -1,15 +1,14 @@
 class Qtquick3dphysics < Formula
   desc "High-level QML module adding physical simulation capabilities to Qt Quick 3D"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtquick3dphysics-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtquick3dphysics-everywhere-src-6.12.0.tar.xz"
-  sha256 "8ddb23147e4677c759d36a65ae50f6b0d0d79fa8590ac89576b91f572918b481"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtquick3dphysics-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtquick3dphysics-everywhere-src-6.12.1.tar.xz"
+  sha256 "4aefd34b370eac6cd122124bf2e90cd0a9fe8b329bf7c14e2c8ea013bbd3548e"
   license all_of: [
     "GPL-3.0-only",
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # cooker
     "BSD-3-Clause", # bundled PhysX; *.cmake
   ]
-  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtquick3dphysics.git", branch: "dev"
 
@@ -18,9 +17,8 @@ class Qtquick3dphysics < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtquick3dphysics-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "9b9c4006caffc3f263602bad5145373c1d7e740dd967a062fddac90b096c5a30"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtquick3dphysics-6.12.1"
+    sha256 cellar: :any, sonoma: "0ca3590eab5e4e00bb17cefa3166f478a5b2271c46277aee8c3a220c1dc2ecb3"
   end
 
   depends_on "cmake" => :build

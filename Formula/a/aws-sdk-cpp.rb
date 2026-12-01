@@ -12,12 +12,9 @@ class AwsSdkCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "34a578f778a9cd94d8d7869b328f200cc0a6f74ff5106f9a14bce45cf749488b"
-    sha256 cellar: :any, arm64_golden_gate: "7838f27e3160b5eab21d3a17f42178fea79071d9c0d1d4108d5e37eaaea6b614"
-    sha256 cellar: :any, arm64_tahoe:       "488d246d648e39ba49fd28db90caff060b7ad03fd287de5d33b7b1ab801f4edf"
-    sha256 cellar: :any, arm64_sequoia:     "47f738d47031b0a4201166cecea7aa28a913411b597d3c92cb770fdcb7ec8c97"
-    sha256 cellar: :any, arm64_linux:       "adc71d3a4c6495542f34150a17cdd1a49dd4495ef43a5963150f1f50779eec6f"
-    sha256 cellar: :any, x86_64_linux:      "b94d41bb573400c03b401c9de1b2112627a85c39d2588cc20e5ff58dff3754f4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-sdk-cpp-1.11.940"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "8fb92d621e84a94f62f68a71f50365d2c095bbce30954b4ee1f17549b493fc2e"
   end
 
   depends_on "cmake" => :build

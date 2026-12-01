@@ -1,8 +1,8 @@
 class StripeCli < Formula
   desc "Command-line tool for Stripe"
   homepage "https://docs.stripe.com/stripe-cli"
-  url "https://github.com/stripe/stripe-cli/archive/refs/tags/v1.55.15.tar.gz"
-  sha256 "a514043797598ad7544276c387178776711a03811a961c1b22c21aeff08f6d22"
+  url "https://github.com/stripe/stripe-cli/archive/refs/tags/v1.55.17.tar.gz"
+  sha256 "e7ab92aa7f987e14a1cc29b25fb3f750b1040a2a6f5c70ae38d3d2130bc2570d"
   license "Apache-2.0"
 
   # Upstream creates releases as pre-releases before promoting them
@@ -12,8 +12,8 @@ class StripeCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/stripe-cli-1.55.15"
-    sha256 cellar: :any_skip_relocation, sonoma: "e2cf61f98d8a12d255ff9248776cac2c1cdfca84167b853172cacdc1528b6686"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/stripe-cli-1.55.17"
+    sha256 cellar: :any_skip_relocation, sonoma: "9377b311e525b81c96eb215d0e4e1618617f2b1a079d961ca281ec0de5e1d0f7"
   end
 
   depends_on "go" => :build

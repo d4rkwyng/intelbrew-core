@@ -1,15 +1,14 @@
 class Qtsvg < Formula
   desc "Classes for displaying the contents of SVG files"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz"
-  sha256 "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+  sha256 "6a7157a9a0556a129ae6582c7fbe57a0d6c0b83083cfcbd38d5d4a93b30c46e1"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtsvg.git", branch: "dev"
 
   livecheck do
@@ -17,9 +16,8 @@ class Qtsvg < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtsvg-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "7a1b777f598b4e9bfe126bab2f95f4216a8706f98df19529f9171752a785bccd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtsvg-6.12.1"
+    sha256 cellar: :any, sonoma: "943fdb4f175dfa3ab76e620b590251be6dae80cc39b13b095119fff8578417cb"
   end
 
   depends_on "cmake" => [:build, :test]

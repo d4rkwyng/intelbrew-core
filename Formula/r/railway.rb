@@ -1,14 +1,14 @@
 class Railway < Formula
   desc "Develop and deploy code with zero configuration"
   homepage "https://railway.com/"
-  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.77.0.tar.gz"
-  sha256 "eada3042d4fce8092324e051b4beb8425054c29b35f25d31b1668b0b05576c65"
+  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.77.1.tar.gz"
+  sha256 "a1220d2005fd65944fcfc5d9ff201ae44ddb36459c5773a907948ca8c5edcfd6"
   license "MIT"
   head "https://github.com/railwayapp/cli.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/railway-5.77.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "7ac9ed867b068d6406171c736232e337b501837d3d392372dc6165ac4808f1ba"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/railway-5.77.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "7534d7b51b3d45e159d8d1a09ca4e46952c730d759b9a003c9ee80cca07e8a22"
   end
 
   depends_on "rust" => :build

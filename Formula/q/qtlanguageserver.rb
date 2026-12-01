@@ -1,14 +1,14 @@
 class Qtlanguageserver < Formula
   desc "Implementation of the Language Server Protocol and JSON-RPC"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtlanguageserver-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtlanguageserver-everywhere-src-6.12.0.tar.xz"
-  sha256 "552119e37360c06c5fb0b54e91bbfdf8da5a80d2cb1441ef93e966eb3b7a426d"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz"
+  sha256 "4e9315a05fb9ef7c8e33d1077b11ea40a364947a8a77768bb4dab58a189ea7e7"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtlanguageserver.git", branch: "dev"
 
   livecheck do
@@ -16,9 +16,8 @@ class Qtlanguageserver < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlanguageserver-6.12.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "b5763c3feefb5469784b576ccf2af5634195d1699d0d21ccf5955d3f21e85f7b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlanguageserver-6.12.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "d321f681f9e3d68d101ca1cd758c0841988c877f2476a52228d2f08f94f6f6e8"
   end
 
   depends_on "cmake" => [:build, :test]

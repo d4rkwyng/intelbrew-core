@@ -1,15 +1,14 @@
 class Qtlocation < Formula
   desc "Provides C++ interfaces to retrieve location and navigational information"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtlocation-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtlocation-everywhere-src-6.12.0.tar.xz"
-  sha256 "218696d57c9eb95e8756e9fda62a8eabf94badc507db5f6e8ab9a640c4b0f50d"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtlocation-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtlocation-everywhere-src-6.12.1.tar.xz"
+  sha256 "2bf9c9f48550412b2d4d18f3fa7bacd9af9a236a88a1376dc5741be2f6f9eb7b"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtlocation.git", branch: "dev"
 
   livecheck do
@@ -17,9 +16,8 @@ class Qtlocation < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlocation-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "111fc5b97e501f6b2c59bf8056f95f1bbb716bf0cf311a14e105c16301cd77fa"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlocation-6.12.1"
+    sha256 cellar: :any, sonoma: "9f8a0038158fc824e8e29206b65706e848cb2579ad3d19c4bdb643a96e136be4"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -1,15 +1,15 @@
 class Fbthrift < Formula
   desc "Facebook's branch of Apache Thrift, including a new C++ server"
   homepage "https://github.com/meta/fbthrift"
-  url "https://github.com/meta/fbthrift/archive/refs/tags/v2026.11.23.00.tar.gz"
-  sha256 "83255fcddbab9165590d272685695dd3c07a3cefcc3ac4bf69142eaa1e089063"
+  url "https://github.com/meta/fbthrift/archive/refs/tags/v2026.11.30.00.tar.gz"
+  sha256 "62c4c275bcc7b1794c4bb1b8b6e4d0a8a227ce603b9b454cfaba94acb80ef7ce"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/meta/fbthrift.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fbthrift-2026.11.23.00"
-    sha256 cellar: :any, sonoma: "ac5000b64cd50f31fd798406a62f25cfe81ba06b96e8958fbffef00249aea46e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fbthrift-2026.11.30.00"
+    sha256 cellar: :any, sonoma: "8bb5582767f018e347be76a6a7687967ec887f3b5b4c0ae97e368749a7641e59"
   end
 
   depends_on "boost" => :build

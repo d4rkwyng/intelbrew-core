@@ -1,15 +1,14 @@
 class Qtsensors < Formula
   desc "Provides access to sensors via QML and C++ interfaces"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsensors-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtsensors-everywhere-src-6.12.0.tar.xz"
-  sha256 "861df58be8808cef777a1b531d7bec804d25733ec34e8ebbdafbe27040319090"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsensors-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtsensors-everywhere-src-6.12.1.tar.xz"
+  sha256 "68965b9ad073c4f535cb6028858f0217cca320a7fca087005d85d7750caaf7fb"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtsensors.git", branch: "dev"
 
   livecheck do
@@ -17,9 +16,8 @@ class Qtsensors < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtsensors-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "0d3e2d36fd872ac477d8d38edba99343988bdbbfacd21331ee3af656ec1619f1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtsensors-6.12.1"
+    sha256 cellar: :any, sonoma: "45dc02aac428ec28a13e93251db3f4a60bdec1915005a95c4bc274f9c15eb686"
   end
 
   depends_on "cmake" => [:build, :test]

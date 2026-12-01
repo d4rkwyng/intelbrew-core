@@ -1,15 +1,15 @@
 class Fizz < Formula
   desc "C++14 implementation of the TLS-1.3 standard"
   homepage "https://github.com/facebookincubator/fizz"
-  url "https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.11.23.00.tar.gz"
-  sha256 "9f8c278d601acbc789b7a90dd0c869c04c7a408866e3d725ccb2b4e3e8da52d6"
+  url "https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.11.30.00.tar.gz"
+  sha256 "b36429b5a8e7b6bc17b155c2b5edaf7fdebfb181199a670d7819a2aa214b6958"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/facebookincubator/fizz.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fizz-2026.11.23.00"
-    sha256 cellar: :any, sonoma: "92ed2fa32273cdd8db56716b9a07d58c6311f5917d88c8fde62b7559330b5c28"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fizz-2026.11.30.00"
+    sha256 cellar: :any, sonoma: "df6484824751c31fea6eb1e47e1011f819f57fda18fc038cdaf23a53ff8472ec"
   end
 
   depends_on "cmake" => [:build, :test]

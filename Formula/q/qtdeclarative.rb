@@ -1,17 +1,16 @@
 class Qtdeclarative < Formula
   desc "QML, Qt Quick and several related modules"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz"
-  sha256 "311f3a2603e1973bb59baef9dfa740a376de713157d4782ee043681e889c9260"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz"
+  sha256 "91853e52d7ba958bfd85ea46b5efcf4a3b28b02e7bcd0e7c97a7b797ed6d1ecc"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qml
     "BSD-2-Clause", # masm
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtdeclarative.git", branch: "dev"
 
   livecheck do
@@ -19,9 +18,8 @@ class Qtdeclarative < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtdeclarative-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "846afb0bc702ffd7e3563b8c90991160a0b48069cc57f5bd282bb757857fe3ce"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtdeclarative-6.12.1"
+    sha256 cellar: :any, sonoma: "d535fc75acac6cbc7b3562e5eec0f76ccd896d52a829c708b7f6ddc6aa3d2b2a"
   end
 
   depends_on "cmake" => :build

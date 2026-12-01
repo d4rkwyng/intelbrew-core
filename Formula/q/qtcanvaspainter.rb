@@ -1,17 +1,16 @@
 class Qtcanvaspainter < Formula
   desc "Accelerated 2D painting solution for Qt Quick and QRhi-based render targets"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtcanvaspainter-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtcanvaspainter-everywhere-src-6.12.0.tar.xz"
-  sha256 "09c0747c3bef7c58e3154346ca5fe2702ab09f7ad4083243e6d20307245119e2"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtcanvaspainter-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtcanvaspainter-everywhere-src-6.12.1.tar.xz"
+  sha256 "61689df289faeef4a832f4ed6ee8b2e408f0a577101e61070daa42c54c22ce3d"
   license all_of: [
     "GPL-3.0-only",
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qcshadergen
     "BSD-3-Clause", # *.cmake
     "Zlib", # nanovg
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtcanvaspainter.git", branch: "dev"
 
   livecheck do
@@ -19,9 +18,8 @@ class Qtcanvaspainter < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtcanvaspainter-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "5439f2445df8c8f46cded5cf00b97a58aaef4591a3b2826bb989f4c19b295688"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtcanvaspainter-6.12.1"
+    sha256 cellar: :any, sonoma: "eda3415a92b956ff48ceb14eb5fdf0169696e2bfdddfd80c31bc553c30ee0a88"
   end
 
   depends_on "cmake" => [:build, :test]

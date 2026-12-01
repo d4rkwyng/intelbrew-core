@@ -1,10 +1,9 @@
 class NodeAT24 < Formula
   desc "Open-source, cross-platform JavaScript runtime environment"
   homepage "https://nodejs.org/"
-  url "https://nodejs.org/dist/v24.22.3/node-v24.22.3.tar.xz"
-  sha256 "48ca3aa8a9b02133356922ef4fc80200e00598c80a4ef446f7c39a459222593d"
+  url "https://nodejs.org/dist/v24.23.0/node-v24.23.0.tar.xz"
+  sha256 "762120ef4b869f99a4225f6b5c469a6f62e103569b4888ae0f56da82e14b404e"
   license "MIT"
-  revision 2
   compatibility_version 1
 
   livecheck do
@@ -13,8 +12,12 @@ class NodeAT24 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@24-24.22.3_2"
-    sha256 sonoma: "2135a560e6f155ee2114368981614f5d7e3ed8dd93e238a2c8d4b66ab3ce38d2"
+    manifest_sha256 "3022e44249c966cfca79d91ddf8e929774f16a0a1bee6c7637833b7662d47ef3"
+    sha256 arm64_golden_gate: "051c91e220a72742ea851e816d8148fed16309999be24c22bcea95a83a131947"
+    sha256 arm64_tahoe:       "e3a007a2b80158d069537f9104f984059baf228b3fa2e702cfd57770b8445ea2"
+    sha256 arm64_sequoia:     "a8b797c9bdcd88ec118a875e7fe606899b1341488c838fff1b6b5b06b0caefd4"
+    sha256 arm64_linux:       "b54a7b0635dcec759991507b900673a11286a66ed277f2bf9425bd3bf1873bb8"
+    sha256 x86_64_linux:      "c0ebf52c9e68a70316e3de74958257eadc80ed85443fd0ed9872e0e4914c86ae"
   end
 
   keg_only :versioned_formula

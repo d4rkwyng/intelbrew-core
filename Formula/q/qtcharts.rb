@@ -1,15 +1,14 @@
 class Qtcharts < Formula
   desc "UI Components for displaying visually pleasing charts"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtcharts-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtcharts-everywhere-src-6.12.0.tar.xz"
-  sha256 "dc5e0599455c78729248a1bb95824fe6a3420e860b8cabc5ac0c7a93c2062bfb"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtcharts-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtcharts-everywhere-src-6.12.1.tar.xz"
+  sha256 "ba7ef1ec8fcd1b70d0a0d39d31924009b146ebc38db92b657a39387e33c2cd07"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtcharts.git", branch: "dev"
 
   livecheck do
@@ -17,9 +16,8 @@ class Qtcharts < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtcharts-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d9ac9fe3676f1c1bcfa602724fc9be419803930de11a0408aa828b4b1e51731e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtcharts-6.12.1"
+    sha256 cellar: :any, sonoma: "38d0f3b72600108c2ab8434263aa5ceebb29aa2d1257b5538218e2fcb2c9bd7b"
   end
 
   depends_on "cmake" => [:build, :test]

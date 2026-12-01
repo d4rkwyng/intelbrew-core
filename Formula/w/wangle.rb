@@ -1,15 +1,15 @@
 class Wangle < Formula
   desc "Modular, composable client/server abstractions framework"
   homepage "https://github.com/meta/wangle"
-  url "https://github.com/meta/wangle/archive/refs/tags/v2026.11.23.00.tar.gz"
-  sha256 "0eeb85060bd8174b5cda2ad8cae6b3db95cba99a20e333eeb93e8e5afe438feb"
+  url "https://github.com/meta/wangle/archive/refs/tags/v2026.11.30.00.tar.gz"
+  sha256 "ff5bbf55038a84c276a9784bf93885b405fe57eccf006cc4d9a0e2ca6216056d"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/meta/wangle.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wangle-2026.11.23.00"
-    sha256 cellar: :any, sonoma: "1bdfeb9b48239b48584b0d9260e23a717da40e3813633d951f342b0b3a417a85"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wangle-2026.11.30.00"
+    sha256 cellar: :any, sonoma: "126200a0186810016b550293a20887fd909c0db83a1edcff9c099abc459f7f58"
   end
 
   depends_on "cmake" => [:build, :test]

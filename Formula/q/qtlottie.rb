@@ -1,14 +1,13 @@
 class Qtlottie < Formula
   desc "Display graphics and animations exported by the Bodymovin plugin"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtlottie-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtlottie-everywhere-src-6.12.0.tar.xz"
-  sha256 "6b8f04c917f2666f8cca4e7804bcabb6edffe151406b89fb28de3bba5a5d997e"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtlottie-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtlottie-everywhere-src-6.12.1.tar.xz"
+  sha256 "90e63b85d853be7a46c05cd46bef6ed21e452aa0de77f509fe372cb165a16d34"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtlottie.git", branch: "dev"
 
@@ -17,9 +16,8 @@ class Qtlottie < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlottie-6.12.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "0d185873db01ff35343b4df0b5b4e71cc2e6246dccdbd39c69d078edbe1fe9d5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtlottie-6.12.1"
+    sha256 cellar: :any, sonoma: "2c17dfccda48a1b13354427ce68b90e715693fa96977142718e39efe2acfba46"
   end
 
   depends_on "cmake" => [:build, :test]

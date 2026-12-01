@@ -1,9 +1,9 @@
 class Hashcat < Formula
   desc "World's fastest and most advanced password recovery utility"
   homepage "https://hashcat.net/hashcat/"
-  url "https://hashcat.net/files/hashcat-8.0.0.tar.gz"
-  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.0.0.tar.gz"
-  sha256 "d6a7533e1e250a236a8b99d0b725cdd76d8fdce744c7eeacb2bf42210fe4761b"
+  url "https://hashcat.net/files/hashcat-8.1.0.tar.gz"
+  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.1.0.tar.gz"
+  sha256 "df61912cf9d94dd336af9349a864716761fd9ecb3a807e2f0ac56c1b36a3309c"
   license all_of: [
     "MIT",
     "LZMA-SDK-9.22", # deps/LZMA-SDK/
@@ -18,9 +18,8 @@ class Hashcat < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hashcat-8.0.0"
-    rebuild 2
-    sha256 sonoma: "3d7dba61ec642dd0f0dc6b813b78c18657003740e70c3919c22913c0320186be"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hashcat-8.1.0"
+    sha256 sonoma: "8c34ac08e2b131fb06a2b8b4d23327f6b24d2ceaed9a362aff168dccfac12835"
   end
 
   uses_from_macos "python"

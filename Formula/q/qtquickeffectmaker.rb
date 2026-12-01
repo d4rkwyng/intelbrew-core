@@ -1,9 +1,9 @@
 class Qtquickeffectmaker < Formula
   desc "Tool to create custom Qt Quick shader effects"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtquickeffectmaker-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtquickeffectmaker-everywhere-src-6.12.0.tar.xz"
-  sha256 "290c8c3c9835e9d3991cbf7e8fe965992c8f7c8730e694f7cf90fb719c2c63ac"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtquickeffectmaker-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtquickeffectmaker-everywhere-src-6.12.1.tar.xz"
+  sha256 "9dad8295b7bdd1bdb02a2d25f6c9dafb2d4bcdfcbf4de78fc0879f09f1933cb1"
   license all_of: [
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } },
     "BSD-3-Clause", # BlurHelper.qml
@@ -16,9 +16,8 @@ class Qtquickeffectmaker < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtquickeffectmaker-6.12.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "08d00b59a4720b3ebc23002303a6fb4e32350547b594fb808aebc6541bb50d42"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtquickeffectmaker-6.12.1"
+    sha256 cellar: :any, sonoma: "bfb036b5ebe9b91ebf480efaf2b04b8e2d02c28c661d0f191fe7320c716ea699"
   end
 
   depends_on "cmake" => :build

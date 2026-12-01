@@ -1,9 +1,9 @@
 class Qttranslations < Formula
   desc "Qt translation catalogs"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz"
-  sha256 "85929c0c30d6f273f23bd879bb69803ea17b010ab73cab2f8abf95357f6f6bbb"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz"
+  sha256 "5d537a0b849df9a0586fb20435ce232bc3e21e95025134f6ea8f5cc19622158a"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://code.qt.io/qt/qttranslations.git", branch: "dev"
@@ -13,9 +13,8 @@ class Qttranslations < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qttranslations-6.12.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "fc8a2d49fc4104cdc0e9561b696831da38af1644d2bd3e6e014980a8afd1820b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qttranslations-6.12.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "c4620aa66fa685a92939e44fe41bb25da9c097796ab3dffd63be1ec02f632d8d"
   end
 
   depends_on "cmake" => [:build, :test]

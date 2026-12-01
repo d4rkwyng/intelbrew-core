@@ -1,15 +1,15 @@
 class Mvfst < Formula
   desc "QUIC transport protocol implementation"
   homepage "https://github.com/meta/mvfst"
-  url "https://github.com/meta/mvfst/archive/refs/tags/v2026.11.23.00.tar.gz"
-  sha256 "1990ea9839c72b15ec33aef42cf2cdb89ffb6d4a153cef1d85d020e3f6d48dd6"
+  url "https://github.com/meta/mvfst/archive/refs/tags/v2026.11.30.00.tar.gz"
+  sha256 "e1aa972ad6486bf0c47331b0819df6ff04e7366c657e99e082d48936db0a16c5"
   license "MIT"
   compatibility_version 1
   head "https://github.com/meta/mvfst.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mvfst-2026.11.23.00"
-    sha256 cellar: :any, sonoma: "1b9450107e91ed24059b9470eb942f0688a4b2cfbac067ba69e27c4a5378930e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mvfst-2026.11.30.00"
+    sha256 cellar: :any, sonoma: "b0798b2dbe7e1e927cfe122c1bd3ebc644e1ebad3ec6914d6cd59b8b9ccf72f6"
   end
 
   depends_on "cmake" => [:build, :test]
