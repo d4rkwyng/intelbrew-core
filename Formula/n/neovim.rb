@@ -6,8 +6,8 @@ class Neovim < Formula
   head "https://github.com/neovim/neovim.git", branch: "master"
 
   stable do
-    url "https://github.com/neovim/neovim/archive/refs/tags/v0.12.6.tar.gz"
-    sha256 "8629fdc5eb951daf89a76f68cad12f2f1e03fab0d539150ba3fe6d177d254b7f"
+    url "https://github.com/neovim/neovim/archive/refs/tags/v0.12.7.tar.gz"
+    sha256 "9cf5b3019131c9394ac4dcf3599ff332872ad351c75e1eef3c6868dc521370e5"
 
     # Keep resources updated according to:
     # https://github.com/neovim/neovim/blob/v#{version}/cmake.deps/deps.txt
@@ -83,9 +83,8 @@ class Neovim < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neovim-0.12.6"
-    rebuild 1
-    sha256 sonoma: "8134881328e1e07d6cfed5c897789b82d88c28802badc87f6096c33d84aefbaf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neovim-0.12.7"
+    sha256 sonoma: "227efb88638bac83e6bda9a78bb087e7f1358095a315dfa9ada68ce2c46059ff"
   end
 
   depends_on "cmake" => :build

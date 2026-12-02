@@ -1,22 +1,15 @@
 class Guile < Formula
   desc "GNU Ubiquitous Intelligent Language for Extensions"
   homepage "https://www.gnu.org/software/guile/"
-  url "https://ftpmirror.gnu.org/guile/guile-3.0.11.tar.xz"
-  mirror "https://ftp.gnu.org/gnu/guile/guile-3.0.11.tar.xz"
-  sha256 "818c79d236657a7fa96fb364137cc7b41b3bdee0d65c6174ca03769559579460"
+  url "https://ftpmirror.gnu.org/guile/guile-3.0.12.tar.xz"
+  mirror "https://ftp.gnu.org/gnu/guile/guile-3.0.12.tar.xz"
+  sha256 "3054cf7d383eb94c3e197e0cfb1389c3da07d2259a918a4166eb257badba5359"
   license "LGPL-3.0-or-later"
   compatibility_version 1
 
   bottle do
-    rebuild 1
-    manifest_sha256 "6a7d0264221af63c65416f438d96a7e4a1d8e8526cf67ec0361349eedac999a4"
-    sha256 arm64_golden_gate: "65194d66a5045c3660de298e56d7077a34e8c7bf47962e25c7fece923846d2ec"
-    sha256 arm64_tahoe:       "c5217a09fe9edb92bd01541c97db23e71a413fb872f438031ba530d408ea8706"
-    sha256 arm64_sequoia:     "e9412ea2b150589e74d235f8167026f4985181bd24094ee1e32430f575e47ced"
-    sha256 arm64_sonoma:      "04581c5246352a08276404e843a158e2009f93f574becd4dd62b5cc5912c5148"
-    sha256 sonoma:            "c5a25d17598f7f205bc98e949b61200eb9fe1de2d25c2a56a96b8c27cd19796d"
-    sha256 arm64_linux:       "32d945ee3f4b915f77ef763feb554c7719c613c768fe0c535e79cfd687b67f33"
-    sha256 x86_64_linux:      "d294d135b43a05d95e3d17375d89e98eeb0ddb4c967b13b63c20603b95dff1ef"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/guile-3.0.12"
+    sha256 sonoma: "4ebaa4884dd58553b6f38d2f8b9c8bdb6669f41d38ca151ad26fb47aca5df4f9"
   end
 
   head do

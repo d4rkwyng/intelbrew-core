@@ -1,15 +1,15 @@
 class Ccache < Formula
   desc "Object-file caching compiler wrapper"
   homepage "https://ccache.dev/"
-  url "https://github.com/ccache/ccache/releases/download/v4.14.3/ccache-4.14.3.tar.xz"
-  sha256 "e1999132cf7dbce48de7d946b767f3e26ea09adcb5daa4a7103a8fa09ee0637d"
+  url "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz"
+  sha256 "0f07db5da857f9aec867069799f643c8c44f11318521bfcaeb5633159f57310b"
   license "GPL-3.0-or-later"
   compatibility_version 1
   head "https://github.com/ccache/ccache.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ccache-4.14.3"
-    sha256 cellar: :any, sonoma: "2f012b76d8d12d4b0b626b8993fdecc46ac2b1b8d438d3c1bc8b9c2f09e0f7a6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ccache-4.14.4"
+    sha256 cellar: :any, sonoma: "9ddc80d1cfc93a333dc8c456900051736f9ddeeea1e643967caa41f14a93d3ec"
   end
 
   depends_on "asciidoctor" => :build

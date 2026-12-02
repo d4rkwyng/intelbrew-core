@@ -13,15 +13,15 @@ class PyenvVirtualenv < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyenv-virtualenv-1.4.1"
     rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "e039d25e97c3b3442fe8d67f78f8e63dbb0870fac41b539cc93b9b0518fb1b7e"
+    manifest_sha256 "6caa7748fdfaafb8cbf509d5fcc530779163241f5e58ca288d1fe2a38d3bbb89"
+    sha256 cellar: :any_skip_relocation, all: "ee63ed267269fbf5d37a77a7823ec5c301d13f799907ec4d13ceaa1bdb74b6b9"
   end
 
   depends_on "pyenv"
 
-  on_macos do
-    # `readlink` on macOS Big Sur and earlier doesn't support the `-f` option
+  # `readlink` on macOS Big Sur and earlier doesn't support the `-f` option
+  on_big_sur :or_older do
     depends_on "coreutils"
   end
 
@@ -30,9 +30,6 @@ class PyenvVirtualenv < Formula
   def install
     ENV["PREFIX"] = prefix
     system "./install.sh"
-
-    # macOS Big Sur and earlier do not support `readlink -f`
-    inreplace bin/"pyenv-virtualenv-prefix", "readlink", "#{formula_opt_bin("coreutils")}/greadlink" if OS.mac?
   end
 
   test do
