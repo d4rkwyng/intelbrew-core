@@ -1,17 +1,17 @@
 class TodoistCli < Formula
   desc "Official command-line interface for Todoist"
   homepage "https://github.com/todoist/todoist-cli"
-  url "https://registry.npmjs.org/@todoist/cli/-/cli-7.7.0.tgz"
-  sha256 "3872fd45246dc2cbd0e76e66d783b91f2697d9d11db15d00edd5394bdb45cd7e"
+  url "https://registry.npmjs.org/@todoist/cli/-/cli-7.7.4.tgz"
+  sha256 "fd79567e86e4c2224b953f9198aa95aa6a30655d47508f6378e7a3efd89db03a"
   license "MIT"
 
   bottle do
-    manifest_sha256 "451cac802defd5c95c3a61c473e9720cb3781cb53407388d122a166171139aee"
-    sha256 cellar: :any,                 arm64_golden_gate: "84a5d788c7ed335a3b28116d6fd5977edb8a65079981a6f5c5062a52e3085861"
-    sha256 cellar: :any,                 arm64_tahoe:       "f6c7a24db14f873b574aacc1d4a9c212ddf8cefe8af024dda924760fb1dafa58"
-    sha256 cellar: :any,                 arm64_sequoia:     "8fc5849d8c4393df40e85b26fa34255fb8acdbf0855a01a379db4bbcef66b6f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cf4f4a622b9df58f87bfe2c2c822a0ec844cc032976278ecf8616fe8596f93c2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "220a73fbfe5ddca6d3b7f7dfc33476f3bea65dc5fa05e591f769cee647ef6ba7"
+    manifest_sha256 "a84cb4701fb89395ef3974bfe09b4b1ec6b42113ec71d52c1f61e6f86dd0f769"
+    sha256 cellar: :any,                 arm64_golden_gate: "aaabec6332e1408d1679b2d4ed9cca90dc5d434594d28bc3a2a8a69a10a5f86e"
+    sha256 cellar: :any,                 arm64_tahoe:       "8f4a27c8cd621829d5b3fd1f15787c298154aa19f0fe88a495465acbed0198a5"
+    sha256 cellar: :any,                 arm64_sequoia:     "e5e80a5c60eae628ac6f5973c46001e44100ffe6f1047699d5fe62c14ae43fdb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5cc71b0ef5595732d56266e1ecb09135fba5907776b7aa7dc87099dcac4b17f5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1f4487ad09286cbd96c53c81d4378ebe46bf394010ff9251ad4093b01788b5c3"
   end
 
   depends_on "rust" => :build

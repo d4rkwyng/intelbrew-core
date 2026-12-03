@@ -1,14 +1,14 @@
 class Doctl < Formula
   desc "Command-line tool for DigitalOcean"
   homepage "https://docs.digitalocean.com/reference/doctl/"
-  url "https://github.com/digitalocean/doctl/archive/refs/tags/v2.12.2.tar.gz"
-  sha256 "1f9aaeb1ce664caace0f644636362215d0b4975f7eb6c4611ee61847a9ea7613"
+  url "https://github.com/digitalocean/doctl/archive/refs/tags/v2.13.0.tar.gz"
+  sha256 "f6a1081658cd883cfdc38bd2a82b6319b44ac67cbbd672ad3647ed9eccd1b77a"
   license "Apache-2.0"
   head "https://github.com/digitalocean/doctl.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doctl-2.12.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "8b54b7bee88628c0125ee4142990ef03a0321fbf7ab14212694f36f2eb13ee03"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doctl-2.13.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "e4d7411077d2576837761792c7a4dc480dbe39f22ed3b58329616f0ccc870dff"
   end
 
   depends_on "go" => :build

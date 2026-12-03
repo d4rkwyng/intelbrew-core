@@ -1,10 +1,9 @@
 class Graphicsmagick < Formula
   desc "Image processing tools collection"
   homepage "https://graphicsmagick.sourceforge.io/"
-  url "https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.49/GraphicsMagick-1.3.49.tar.xz"
-  sha256 "7efa070dc31116b4315061b39f84bc7181e8b060bf61214ec9af851131af9c81"
+  url "https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.50/GraphicsMagick-1.3.50.tar.xz"
+  sha256 "86d0e17c428ca8fbd7a313879831a2d3cd8f62ff436ab906fdec0b9b83a13d8f"
   license "MIT"
-  revision 1
   compatibility_version 1
   head "http://hg.code.sf.net/p/graphicsmagick/code", using: :hg
 
@@ -13,9 +12,8 @@ class Graphicsmagick < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/graphicsmagick-1.3.49_1"
-    rebuild 1
-    sha256 sonoma: "b2ec88c2cd1980dfd8d11c2c96ce7b4ef45756f3db08d5d4954cea294318529d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/graphicsmagick-1.3.50"
+    sha256 sonoma: "40d30329951ceb6ffeb9b75bd28917bb9e31be2c0c9d049e2ec0f346b5c92e38"
   end
 
   depends_on "pkgconf" => :build

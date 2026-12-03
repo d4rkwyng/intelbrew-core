@@ -3,8 +3,8 @@ class Checkov < Formula
 
   desc "Prevent cloud misconfigurations during build-time for IaC tools"
   homepage "https://www.checkov.io/"
-  url "https://files.pythonhosted.org/packages/81/dd/fb68b3e7ffad4839724a64a068270aec8ccf79caf75900d0ad57c9de451d/checkov-3.4.12.tar.gz"
-  sha256 "7b1b18ff2acbbee19728477ddd14d051fdc617f27e4200cfc2e526f0264ceb70"
+  url "https://files.pythonhosted.org/packages/0d/24/a99b62691e30eb5114c0daa2778d64019fe9167a37c4eb326b338655c5b2/checkov-3.4.14.tar.gz"
+  sha256 "6d4c8b0608a465c8b97c88b3211c82d70c3ca9972614db300c8305d449cf8398"
   license "Apache-2.0"
 
   livecheck do
@@ -12,8 +12,8 @@ class Checkov < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/checkov-3.4.12"
-    sha256 cellar: :any, sonoma: "da8bb75b1073dd51de17c201395f242edd5e5811f2a0cc2cce44da5d4ca10321"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/checkov-3.4.14"
+    sha256 cellar: :any, sonoma: "7ceee758f0615210c30f8df3b00e3ea486af4a0e059bfadaa6e93101406b1660"
   end
 
   depends_on "cmake" => :build # for igraph
@@ -396,8 +396,8 @@ class Checkov < Formula
   end
 
   resource "soupsieve" do
-    url "https://files.pythonhosted.org/packages/82/77/d59ca6aa338bdd8d880234d15b7c466cb176e44502899a9df81ba2e13cd0/soupsieve-4.1.3.tar.gz"
-    sha256 "13f70186c8f40bf8d0ff7bbab09a18fb149600b465269207b5e5b588f55fda08"
+    url "https://files.pythonhosted.org/packages/0c/68/ea74670eae744f7da505778c4e555dbd7b59bf4458342f56fded9fac09f0/soupsieve-4.1.4.tar.gz"
+    sha256 "9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
   end
 
   resource "spdx-tools" do

@@ -2,8 +2,8 @@ class Tailscale < Formula
   desc "Easiest, most secure way to use WireGuard and 2FA"
   homepage "https://tailscale.com"
   url "https://github.com/tailscale/tailscale.git",
-      tag:      "v1.104.7",
-      revision: "cbc74fe48ef1b1649f69a4d9a602319427e25102"
+      tag:      "v1.106.3",
+      revision: "7e9999a533f50c39f18919e1879bc48cd963036c"
   license "BSD-3-Clause"
 
   livecheck do
@@ -13,9 +13,8 @@ class Tailscale < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tailscale-1.104.7"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "82d631c4745501453de802f9b3ad69c1d522bb9ed70a823b7cf379be4820b844"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tailscale-1.106.3"
+    sha256 cellar: :any_skip_relocation, sonoma: "01edcd7f5b2140624e830d7b63563c959a55302fc310b269336884c53a9a63a7"
   end
 
   depends_on "go" => :build

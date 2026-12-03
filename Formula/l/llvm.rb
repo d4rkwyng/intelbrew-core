@@ -6,8 +6,8 @@ class Llvm < Formula
   head "https://github.com/llvm/llvm-project.git", branch: "main"
 
   stable do
-    url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/llvm-project-23.1.6.src.tar.xz"
-    sha256 "d3b86ab29cfb4445a6652e5c2642ccc75e04e38084dde3701d323320f35a31da"
+    url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz"
+    sha256 "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
 
     # Fix triple config loading for clang-cl
     patch do
@@ -23,8 +23,8 @@ class Llvm < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llvm-23.1.6"
-    sha256 cellar: :any, sonoma: "d54ec6fee0c5051d313041b2000b59281efe0bd29e6681f73dcc2fbb2747265c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llvm-23.1.7"
+    sha256 cellar: :any, sonoma: "e0781d42dfb17a7e4d81b54c3684a56d76cb79154e703e3d496629ac26583e68"
   end
 
   keg_only :provided_by_macos

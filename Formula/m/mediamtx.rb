@@ -3,18 +3,18 @@ class Mediamtx < Formula
   homepage "https://mediamtx.org"
   # need to use the tag to generate the version info
   url "https://github.com/bluenviron/mediamtx.git",
-      tag:      "v1.21.4",
-      revision: "e65f9411a56b19076a0dfde1fb4a59414bdf642c"
+      tag:      "v1.22.1",
+      revision: "1ac538a05a29c3050c46f159c56f1dbf57bfbb25"
   license "MIT"
   head "https://github.com/bluenviron/mediamtx.git", branch: "main"
 
   bottle do
-    manifest_sha256 "57319a5e3297e01d0eb811f51a42def68b4a81122436f7826bd2e2897133a805"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ebeb27ecfaa2ac1d0fe629bc0062861ac3dea4536efb5775cf407cf8a9307eac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ebeb27ecfaa2ac1d0fe629bc0062861ac3dea4536efb5775cf407cf8a9307eac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ebeb27ecfaa2ac1d0fe629bc0062861ac3dea4536efb5775cf407cf8a9307eac"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eca97df9cbf5b8287c0409493778c93b394c327b07aca7e3fc17632e854acf89"
-    sha256 cellar: :any,                 x86_64_linux:      "7bbcffc9b07ee2c24446e15b490e8c02a381cfd4d0cf2e0375baa4801d7465eb"
+    manifest_sha256 "18570ca54298daf00aea0552dce0ca112ef73062e9dd0d13f1695fe0346ea110"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "333962c8ed29ba2366dc7105a5290c4a43a9596a3308fa6b804d3ad0ada29981"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "333962c8ed29ba2366dc7105a5290c4a43a9596a3308fa6b804d3ad0ada29981"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "333962c8ed29ba2366dc7105a5290c4a43a9596a3308fa6b804d3ad0ada29981"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "cfff568fcbda0354e1de4f3910195e6e0d1caf804fe6e5ba5b3faaf53adfd9b4"
+    sha256 cellar: :any,                 x86_64_linux:      "a86971ed2917f0d16ce1823a604b4cc0fb8f3b68400a55e79bfe94ad4de41acc"
   end
 
   depends_on "go" => :build

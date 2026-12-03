@@ -1,17 +1,15 @@
 class Cryptography < Formula
   desc "Cryptographic recipes and primitives for Python"
   homepage "https://cryptography.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-  sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+  url "https://files.pythonhosted.org/packages/11/47/8efef61675188cc7d2c2aa1198510e945f09da25be72865373a39fc6e8d6/cryptography-51.0.0.tar.gz"
+  sha256 "e0de4d4939458eb3e8efac86b398959959930babc6931572792f9ba8e5c5d47d"
   license any_of: ["Apache-2.0", "BSD-3-Clause"]
-  revision 2
   compatibility_version 2
   head "https://github.com/pyca/cryptography.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cryptography-50.0.2_2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "b45735fdc4dcbaf0feb449b3599ea81acfe1752949be7e5e095a68df11d21ff7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cryptography-51.0.0"
+    sha256 cellar: :any, sonoma: "b735b96e48067d64fc01f2f9266a9820bfae2708ca6c6ed9bca5cbffc6b35560"
   end
 
   depends_on "maturin" => :build

@@ -11,12 +11,9 @@ class CargoNextest < Formula
   end
 
   bottle do
-    manifest_sha256 "835da59014879bb02273f54d7930239a60076be183e9bd986a615186a9ebe60b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ccd6b8f43eed3ee35cdac508c19b1853e4e1dc682b24b5c3d20b561edc4790f8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7ed4c8463e02727d42418e7966a7d3f025767a225fbdf6c58e393a82e186ef24"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1cab6c279f474d3b1f47afac4f43184fbc9a2857a9217259ac5c95112b3101d8"
-    sha256 cellar: :any,                 arm64_linux:       "fa1f2a4d08f34e78bc88273d5f66e9c2fa586649dc8d82a4ce39e82149635a48"
-    sha256 cellar: :any,                 x86_64_linux:      "31024c1c61a159451e25e10765fc4acac2b507abae1e0ca93b91736838562022"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-nextest-0.9.152"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0d3e4307377e9d0c1664ff13a7deb0576492d3deaee293b7b42f63d13f9559a0"
   end
 
   depends_on "rust" => :build

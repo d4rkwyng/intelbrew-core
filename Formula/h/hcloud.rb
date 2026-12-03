@@ -1,15 +1,14 @@
 class Hcloud < Formula
   desc "Command-line interface for Hetzner Cloud"
   homepage "https://github.com/hetznercloud/cli"
-  url "https://github.com/hetznercloud/cli/archive/refs/tags/v1.71.0.tar.gz"
-  sha256 "fa2eec8723d69e27f4300475dac34c9ee240c39366134c36f3c669032b37b9b3"
+  url "https://github.com/hetznercloud/cli/archive/refs/tags/v1.72.1.tar.gz"
+  sha256 "cd56db106a191759d0c5dd0c5c6896b5dd80b7ee4582ed7939c36588bb600585"
   license "MIT"
   head "https://github.com/hetznercloud/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hcloud-1.71.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "6092c2ec194ddc9b91671141c5356df4de3fecbb232c876e5c647dc9eb2a5815"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hcloud-1.72.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "b4fb89f947e4a446db2e136009acfe7a7edc08312cab98c0464e430493db962e"
   end
 
   depends_on "go" => :build

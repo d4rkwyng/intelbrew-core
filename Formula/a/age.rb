@@ -1,16 +1,15 @@
 class Age < Formula
   desc "Simple, modern, secure file encryption"
   homepage "https://github.com/FiloSottile/age"
-  url "https://github.com/FiloSottile/age/archive/refs/tags/v1.3.2.tar.gz"
-  sha256 "b07c28c6c4bdafa272073a310b75bc22c49da8904585a89c30e5ca4233e63843"
+  url "https://github.com/FiloSottile/age/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "9f0d15f26b5cc6c8f5770ba7442c3d42196eb8a10f9ac136c8dae06408a74a72"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/FiloSottile/age.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/age-1.3.2"
-    rebuild 2
-    sha256 cellar: :any_skip_relocation, sonoma: "ab0f9a6582b56a677f6dd2a91a8ae1e961cec4f8f43b05a8e98c6320be4b571f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/age-1.4.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "8128b781d6f7d6bcda8aa304388b74c66a60f76942c028551bd5e96bb6f46574"
   end
 
   depends_on "go" => :build

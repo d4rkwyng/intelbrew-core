@@ -2,8 +2,8 @@ class GitlabRunner < Formula
   desc "Official GitLab CI runner"
   homepage "https://gitlab.com/gitlab-org/gitlab-runner"
   url "https://gitlab.com/gitlab-org/gitlab-runner.git",
-      tag:      "v19.6.1",
-      revision: "9afb29f820608764d0f424eaaf388151d78c5355"
+      tag:      "v19.6.2",
+      revision: "ea3e7b9e312160a50e1df27eb9449575d738b63d"
   license "MIT"
   head "https://gitlab.com/gitlab-org/gitlab-runner.git", branch: "main"
 
@@ -13,8 +13,8 @@ class GitlabRunner < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gitlab-runner-19.6.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "21c71834e3f653b5cb881b9d214997dc98fd492bb9dadfd4942af8aa163da9f5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gitlab-runner-19.6.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "515d906626000350bca32644d6e642e1f38a4ffd06c37e3984601aeac532f9f5"
   end
 
   depends_on "go" => :build
