@@ -6,13 +6,9 @@ class Lftp < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    rebuild 2
-    manifest_sha256 "b574903ecdebaeed87737c3d7fc1d52733f0b0cab0b12c33baed7cba4b2d62aa"
-    sha256 arm64_golden_gate: "f953d155eba4323d2b51143403e282f99a09441c83bf6d65e829fddbf7105793"
-    sha256 arm64_tahoe:       "b0e8fcf3cda8e78a46c407fd402e46eff31059387471799b747523ebcbdd5ecf"
-    sha256 arm64_sequoia:     "ccbcd928c1f4ce526e2452d6c347d63a24b45015018756e1de5d4559fdf7a66c"
-    sha256 arm64_linux:       "59792faee593d079b0771f0af58f15856a288a44884041f548c6cc101a749203"
-    sha256 x86_64_linux:      "b9a2a281115d97c6cb81d8bcd9348059dc09becb0d7ee2cf69b8456f8e2391d9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lftp-4.9.3"
+    rebuild 3
+    sha256 sonoma: "126f378446eb2354d3f64f8edf01b0a8c45379adce6e32c78694e0651ccea127"
   end
 
   depends_on "libidn2"

@@ -12,12 +12,9 @@ class RubyAT34 < Formula
   end
 
   bottle do
-    manifest_sha256 "2be4f33a445a20bfb1b38225630503ab950077cab9775e83edb12a8cfe491d04"
-    sha256 arm64_golden_gate: "9dde7c232336b11b6958d10ed98e6488e969be718ce49135770fb3116166c9a7"
-    sha256 arm64_tahoe:       "f04341646b014b6ec65633b754eadd415a436c860ffe7fe69fac9723db03ec05"
-    sha256 arm64_sequoia:     "6147cec61a99720b93147f4b4efa522ee72ac59ad832271da50e4a92c0652dcb"
-    sha256 arm64_linux:       "a3d13bb863acc499663ecb14b1e039011f99b81202d8c3a16ac2089e553c4093"
-    sha256 x86_64_linux:      "4c65903c58b0d3a15d90440e93ad5542235cc586c29e81b26c5bd2651d15d71b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ruby@3.4-3.4.13"
+    rebuild 1
+    sha256 sonoma: "b5bd0cd485d334a34a12bbf21faaa72327ace000ec136a72365511871b6d3c9a"
   end
 
   keg_only :versioned_formula

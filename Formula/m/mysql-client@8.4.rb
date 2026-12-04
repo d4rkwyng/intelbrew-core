@@ -12,12 +12,9 @@ class MysqlClientAT84 < Formula
   end
 
   bottle do
-    manifest_sha256 "e8354c1a07bb6f0a0892ee3567b80c226222aa97f6704a913b720ac04298bbb5"
-    sha256 arm64_golden_gate: "1df53a76760205288ac5424dff46748bc3cc149f1d3ac71415f48fd6615e9841"
-    sha256 arm64_tahoe:       "e7b212b5cd602f9d413068a6dfb89d324eaa79926dc6c312b19645285e291c4c"
-    sha256 arm64_sequoia:     "b8d0a9266eb0670bfce1538005ef3f87d328fccc6f1646181c2eb647375b5423"
-    sha256 arm64_linux:       "6ec9c513cbb536e2c3a8a441ee8e97e72f635ba27c6343dcd458d5cdc902ce36"
-    sha256 x86_64_linux:      "d6582ae4fc58e7557693da306225b3fee66d9f109044459b238d36399580227f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql-client@8.4-8.4.13.1"
+    rebuild 1
+    sha256 sonoma: "4a6b485e3bd9247cae73cde1a392d1516787ef7c37099d835104c44cbb20527e"
   end
 
   keg_only :versioned_formula

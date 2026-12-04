@@ -7,13 +7,9 @@ class Conftest < Formula
   head "https://github.com/open-policy-agent/conftest.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "d84da7ba9cddf72f5b2542fc4d85e3ff2b321cb665a993c404c3e669df4ccb8b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1c2b306fb1560944374b67ff2e5ea1d79abd99fe42277baa8684ca18f368210d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1c2b306fb1560944374b67ff2e5ea1d79abd99fe42277baa8684ca18f368210d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1c2b306fb1560944374b67ff2e5ea1d79abd99fe42277baa8684ca18f368210d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2eeedbb293d92583e484fe1442cbba07036be3647cba8ffa9ef7705046f8824d"
-    sha256 cellar: :any,                 x86_64_linux:      "51fd7a108b7739364730e63f341d83b449ce9c9f0e1b7dd2417b5a496b4898ac"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/conftest-0.71.1"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "a7d627a395c5a35cd97ec8e8e9084e38d9210c33968a86877988cce55b77946e"
   end
 
   depends_on "go" => :build

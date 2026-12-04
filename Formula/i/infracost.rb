@@ -12,12 +12,9 @@ class Infracost < Formula
   end
 
   bottle do
-    manifest_sha256 "5db4dffaec0ad7abd50467eda7ca14e514939cc2bb710ae7b3009e8328e7f59a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "211421f63b46e0ab7febc4ce08d1330f216f7c46549e924b3d829a159c81fe14"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "211421f63b46e0ab7febc4ce08d1330f216f7c46549e924b3d829a159c81fe14"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "211421f63b46e0ab7febc4ce08d1330f216f7c46549e924b3d829a159c81fe14"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a6ca97d26848f252469f5ab3c5dba35991f8c5529d728c38acdce88d73dfe746"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ac6205be85da1d3abe52f370f03798fea058d1b8559743d392d72cbfb4390b15"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/infracost-2.22.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "05d20a4d5ee67da3ae7d608501d5cadc17b92e5a47d06550346448523e28ab49"
   end
 
   depends_on "go" => :build

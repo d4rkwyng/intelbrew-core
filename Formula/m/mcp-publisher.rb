@@ -7,12 +7,9 @@ class McpPublisher < Formula
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
   bottle do
-    manifest_sha256 "cebd883c1ec1da145109114f9f8b97f179fbe2a69d7e63dfcd44752ee4a91901"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4cb0378a209389a5a3dcea37df5ad3778e69fee361647fef362bf37f471e9396"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4cb0378a209389a5a3dcea37df5ad3778e69fee361647fef362bf37f471e9396"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4cb0378a209389a5a3dcea37df5ad3778e69fee361647fef362bf37f471e9396"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fe9c3afba2c69acbd99e9d65d3f16f7575c26c0c1dbf4e219a3f7b673a51c598"
-    sha256 cellar: :any,                 x86_64_linux:      "5e81b5ec90b2b7720482f5836947371faf5a8b86fff0d0732edbbd586c5c2746"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mcp-publisher-1.8.21"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "f1bcd39232cc35e96effee11ca530800bd017fb5aeb7191ece0898de30dccc71"
   end
 
   depends_on "go" => :build

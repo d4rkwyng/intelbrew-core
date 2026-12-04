@@ -7,12 +7,9 @@ class Mdcat < Formula
   head "https://github.com/BIRSAx2/mdcat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3373326ac4e0b4324b332631e31cf299076663f92dfb00688acd3a518c77cce4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a112cb9f542e29de3ce045e497d2ccc1c0d4957bd343c3a9957e6c4329ebc5cd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "da43a5b497c09a646637f13f93a39066d605a8c2649cdcf49b8969d761f5fdba"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9b2cdc9e3f468dc71b8d827c240baad85a84582c5215a966407002b1da272e36"
-    sha256 cellar: :any,                 arm64_linux:       "f80bc6cadf8d5c3465da53f11390fe8f49fc42f2bd878fe4d560a2d26eb74547"
-    sha256 cellar: :any,                 x86_64_linux:      "9f8867ce22f543fdd3eafb99685e5aa409a69a306bab0bad2570a6d44a7202c1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mdcat-2.20.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "946f2a39ed22cb123af0f2cf572f1fade70fc2202c420c3fadd25a66a18d254b"
   end
 
   depends_on "asciidoctor" => :build

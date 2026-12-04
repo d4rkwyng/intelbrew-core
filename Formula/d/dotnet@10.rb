@@ -42,6 +42,7 @@ class DotnetAT10 < Formula
 
   on_macos do
     depends_on "bash" => :build
+    depends_on "gnu-tar" => :build # Intelbrew: Sonoma bsdtar 3.5 lacks --owner (bootstrap repack)
     depends_on "grep" => :build # grep: invalid option -- P
   end
 
@@ -168,6 +169,8 @@ class DotnetAT10 < Formula
     if OS.mac?
       # Need GNU grep (Perl regexp support) to use release manifest rather than git repo
       ENV.prepend_path "PATH", formula_opt_libexec("grep")/"gnubin"
+      # Intelbrew: GNU tar for the bootstrap repack's --owner/--group (Sonoma bsdtar 3.5 lacks them)
+      ENV.prepend_path "PATH", formula_opt_libexec("gnu-tar")/"gnubin"
 
       # Avoid mixing CLT and Xcode.app when building CoreCLR component which can
       # cause undefined symbols, e.g. __swift_FORCE_LOAD_$_swift_Builtin_float

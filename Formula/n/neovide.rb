@@ -7,12 +7,9 @@ class Neovide < Formula
   head "https://github.com/neovide/neovide.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0c0e4f45a0ca193b088e878a467a80d5e1d32dc7d429b275649e561b67f5f303"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f83c255242a1f6ce4e286598f18a2a2ba103c3a027e5a4a6dad0d4e3158f2e51"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "db98a761f6458b8b8fcad8be85f19062f75beb359ab3fcf03d6e23812b62647a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d9a211e8b964c3c0fafd93128086fcf8a0056ecc0e35fafa82114bad8a41d21c"
-    sha256 cellar: :any,                 arm64_linux:       "1e1316a6b485de1abe27dbef238038e2045a55e070af3494ad44bf76e022c2f3"
-    sha256 cellar: :any,                 x86_64_linux:      "cdd4b4445636750db78b6648c2feac6730e314e09c4b71835fe9960dffec91ad"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neovide-0.17.6"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "059aec30d641297d0a0c082f6b1030631385b7350abacb6bafa1d5e98ce57b0e"
   end
 
   depends_on "ninja" => :build

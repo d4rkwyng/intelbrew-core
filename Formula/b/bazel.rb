@@ -13,12 +13,9 @@ class Bazel < Formula
   end
 
   bottle do
-    manifest_sha256 "a9466fbe270decc40c2ba844645981121de6c13edb02f920a318b95d37b1970b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "32fc5d7886b874989c22fceb574b0e914c3f0c8bfd3275732afd1a3bffe6815e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dd7d0c51ed33f30ff9f080b1bf62fbcdfc9ab05bc973564ed8a3778fdfee2e38"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "42cbf946a321e241dcc1235f1ef5513aa9f8d858bffbe0812c14a7745e6a1a10"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "47bb73191cc5cf9b1658687082d9836b626c3b96ff478328717615fa8ff2d489"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "200b0f421322e670acf9710d3bd628e63c4d7a9e623d227978d42ab8cc2602d9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bazel-9.3.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6fc16bba7ea6c0b2d024d8d18a1a618e555d853425a722938e6b29062f060fec"
   end
 
   depends_on "openjdk@21"

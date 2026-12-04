@@ -3,89 +3,115 @@ class Dotnet < Formula
   homepage "https://dotnet.microsoft.com/"
   license "MIT"
   version_scheme 1
-  compatibility_version 8
+  compatibility_version 9
 
   stable do
     # Source-build tag announced at https://github.com/dotnet/source-build/discussions
-    url "https://github.com/dotnet/dotnet/releases/download/v10.0.402/release.json"
-    sha256 "ef4ec1aab8a6e5305858afe4a6f42dcb80b9785369c5b81100ddf1acee7cd5fe"
+    url "https://github.com/dotnet/dotnet/releases/download/v11.0.100/release.json"
+    sha256 "007b0ad9b0cf567e35fab4db99fd01310e906e8566f57b437141ca314edc30cd"
 
     resource "src" do
-      url "https://github.com/dotnet/dotnet/archive/refs/tags/v10.0.402.tar.gz"
-      sha256 "b4d1a01dd142fc8a726b0e9ec7488571dbab10624b498bea8183379ccd008b29"
+      url "https://github.com/dotnet/dotnet/archive/refs/tags/v11.0.100.tar.gz"
+      sha256 "d133a74d6bb0b7eccdbfc96bf81950767691c08f88f9e25a374de92ab4d31b34"
 
       livecheck do
         formula :parent
       end
+
+      on_macos do
+        # FIXME: Workaround for brew sandbox. See if upstream can add support to override /tmp
+        patch do
+          file "Patches/dotnet/brew-sandbox-workaround.diff"
+          type :unofficial
+        end
+      end
     end
 
-    # NOTE: 1xx band resources are only used when on 2xx/3xx/4xx band.
-    # Can leave in formula even when unused to simplify version bumps.
     resource "1xx" do
-      url "https://github.com/dotnet/dotnet/archive/refs/tags/v10.0.113.tar.gz"
-      sha256 "5c3a5dcc776c94d314853ccf24d3a2b5627f2249c7defb8a8f0cbade8ecd4631"
+      url "https://github.com/dotnet/dotnet/archive/refs/tags/v11.0.100.tar.gz"
+      sha256 "d133a74d6bb0b7eccdbfc96bf81950767691c08f88f9e25a374de92ab4d31b34"
 
       livecheck do
         url "https://github.com/dotnet/dotnet/releases/download/v#{LATEST_VERSION}/release.json"
-        strategy :json do |json|
+        regex(/^v?(\d+\.\d+\.1\d\d)$/i)
+        strategy :json do |json, regex|
           channel_url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/#{json["channel"]}/releases.json"
           channel_json = JSON.parse(Homebrew::Livecheck::Strategy.page_content(channel_url)[:content])
-          latest_release = channel_json["releases"].find { |release| release["release-version"] == json["release"] }
-          latest_release["sdks"].filter_map do |sdk|
-            v = Version.new(sdk["version"])
-            v if v.patch.to_i.between?(100, 199)
+          latest_release = channel_json["releases"]&.find { |release| release["release-version"] == json["release"] }
+          next if latest_release.blank?
+
+          latest_release["sdks"]&.filter_map do |sdk|
+            sdk["version"]&.[](regex, 1)
           end
         end
       end
 
-      # Backport OpenSSL 4 support
+      on_macos do
+        # FIXME: Workaround for brew sandbox. See if upstream can add support to override /tmp
+        patch do
+          file "Patches/dotnet/brew-sandbox-workaround.diff"
+          type :unofficial
+        end
+
+        # FIXME: Skip installer build on macOS - prevents CreatePkg target errors
+        patch do
+          file "Patches/dotnet/skipinstallerbuild.diff"
+          type :unofficial
+          resolves "https://github.com/dotnet/runtime/issues/122832"
+        end
+      end
+
+      # Avoid OpenSSL APIs missing from the shim with OpenSSL 4.1
       patch do
-        url "https://github.com/dotnet/runtime/commit/73ae2764c385c0f7dd6ecd53aeaa961fd6db508c.patch?full_index=1"
-        sha256 "5238ab26337672635a0ffc969680ef1db8399fa38e769a563a01a39568dbaf28"
+        url "https://github.com/dotnet/runtime/commit/d89205572858c883d9ab16a3089a13782e7f4d7e.patch?full_index=1"
+        sha256 "9228a8475b8e6e2b21b007ef86fc059d0885f52cef456781a2b223e6767e6b36"
         directory "src/runtime"
         type :backport
-        resolves "https://github.com/dotnet/runtime/pull/135534"
+        resolves "https://github.com/dotnet/runtime/pull/136435"
       end
     end
 
     resource "1xx-manifest" do
-      url "https://github.com/dotnet/dotnet/releases/download/v10.0.113/release.json"
-      sha256 "fbfc8572118e518be6ef736f143ffeb9b0c3bd872c9b34689a04f0ffde54b6e7"
+      url "https://github.com/dotnet/dotnet/releases/download/v11.0.100/release.json"
+      sha256 "007b0ad9b0cf567e35fab4db99fd01310e906e8566f57b437141ca314edc30cd"
 
       livecheck do
         url "https://github.com/dotnet/dotnet/releases/download/v#{LATEST_VERSION}/release.json"
-        strategy :json do |json|
+        regex(/^v?(\d+\.\d+\.1\d\d)$/i)
+        strategy :json do |json, regex|
           channel_url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/#{json["channel"]}/releases.json"
           channel_json = JSON.parse(Homebrew::Livecheck::Strategy.page_content(channel_url)[:content])
-          latest_release = channel_json["releases"].find { |release| release["release-version"] == json["release"] }
-          latest_release["sdks"].filter_map do |sdk|
-            v = Version.new(sdk["version"])
-            v if v.patch.to_i.between?(100, 199)
+          latest_release = channel_json["releases"]&.find { |release| release["release-version"] == json["release"] }
+          next if latest_release.blank?
+
+          latest_release["sdks"]&.filter_map do |sdk|
+            sdk["version"]&.[](regex, 1)
           end
         end
       end
     end
   end
 
-  # Upstream has unstable tags that use the same version scheme as stable
-  # releases so we cannot use the default :git strategy.
+  # Check blob storage JSON so that resources' livechecks work during version bump
   livecheck do
-    url :stable
+    url "https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json"
     regex(/^v?(\d+\.\d+\.\d{3})$/i)
-    strategy :github_releases
+    strategy :json do |json, regex|
+      json["releases-index"]&.filter_map do |channel|
+        next if channel["support-phase"] != "active"
+
+        channel["latest-sdk"]&.[](regex, 1)
+      end
+    end
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dotnet-10.0.402"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "fd35ea97ccb7da205af9c177798b2e6c2fbf1977d09015d06983e79b201e1535"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dotnet-11.0.100"
+    sha256 cellar: :any, sonoma: "eeef6f1fba14ce9ea129a4048f2c3159294b3fd6cbc14c07ee0ceff351494066"
   end
 
   head do
     url "https://github.com/dotnet/dotnet.git", branch: "main"
-
-    depends_on "ninja" => :build
-    depends_on "zstd"
 
     on_macos do
       depends_on xcode: :build # for xcodebuild
@@ -93,11 +119,13 @@ class Dotnet < Formula
   end
 
   depends_on "cmake" => :build
+  depends_on "ninja" => :build
   depends_on "pkgconf" => :build
   depends_on "rapidjson" => :build
   depends_on "brotli"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "openssl@4"
+  depends_on "zstd"
 
   uses_from_macos "cpio" => :build
   uses_from_macos "python" => :build
@@ -105,6 +133,7 @@ class Dotnet < Formula
 
   on_macos do
     depends_on "bash" => :build
+    depends_on "gnu-tar" => :build # Intelbrew: Sonoma bsdtar 3.5 lacks --owner (bootstrap repack)
     depends_on "grep" => :build # grep: invalid option -- P
   end
 
@@ -122,9 +151,22 @@ class Dotnet < Formula
     end
   end
 
+  resource "docfx", :test do
+    url "https://github.com/dotnet/docfx/archive/refs/tags/v2.81.0.tar.gz"
+    sha256 "55b492cab70a7f883ea5e9a7a134a23d25d70e97153b61d1083ad6b5fa6e2d68"
+
+    livecheck do
+      url "https://formulae.brew.sh/api/formula/docfx.json"
+      strategy :json do |json|
+        json.dig("versions", "stable")
+      end
+    end
+  end
+
   # Perform "1xx" or "2xx/3xx/4xx" Band Bootstrap. Skipping stage 2 as didn't work via documented steps
   # https://github.com/dotnet/source-build/blob/main/Documentation/feature-band-source-building.md
   def bootstrap_build(with_shared_components: nil)
+    prep_args = %w[--no-shared-components] if with_shared_components
     args = %w[
       --clean-while-building
       --source-only
@@ -136,31 +178,23 @@ class Dotnet < Formula
       args << "-p:PortableBuild=true"
     end
 
+    # FIXME: Workaround for brew sandbox. See if upstream can add support to override /tmp
     on_macos do
-      inreplace Dir["src/msbuild/src/{Shared,Framework/BackEnd}/NamedPipeUtil.cs"],
-                      'Path.Combine("/tmp", pipeName)',
-                      'Path.Combine(Path.GetTempPath().Length < 38 ? Path.GetTempPath() : "/tmp", pipeName)'
       # `prep-source-build.sh` runs binary detection with the prebuilt SDK, so patch its MSBuild first
-      system "./prep-source-build.sh", "--no-binary-removal"
-      # Avoid worker nodes, which the unpatched bootstrap MSBuild cannot reach
+      system "./prep-source-build.sh", "--no-binary-removal", *prep_args
+      # Avoid worker nodes and the task hosts of `Directory.Build.rsp`'s `/mt`,
+      # which the unpatched bootstrap MSBuild cannot reach
       system ".dotnet/dotnet", "build", "src/msbuild/src/MSBuild/MSBuild.csproj", "--configuration", "Release",
-             "-maxcpucount:1"
+             "-maxcpucount:1", "-noAutoResponse"
       # Replace the bootstrap SDK's MSBuild with the patched one
       cp Dir["src/msbuild/artifacts/bin/MSBuild/Release/net*/{MSBuild,Microsoft.Build*}.dll"],
          Dir[".dotnet/sdk/*"].first
       # `build.sh` builds MSBuild again into the same directory
       rm_r "src/msbuild/artifacts"
     end
-    system "./prep-source-build.sh"
+    system "./prep-source-build.sh", *prep_args
     system "./build.sh", *args
     buildpath.install "artifacts/assets/Release"
-  end
-
-  # Test to avoid uploading broken Intel Sonoma bottle which has stack overflow on restore.
-  # See https://github.com/Homebrew/homebrew-core/issues/197546
-  resource "docfx", :test do
-    url "https://github.com/dotnet/docfx/archive/refs/tags/v2.78.5.tar.gz"
-    sha256 "79f9e2c4bb8de2225d91a812a4e9d2cc71a8ed5613b3b4b2940d2a1d5db38793"
   end
 
   def install
@@ -172,53 +206,30 @@ class Dotnet < Formula
     if OS.mac?
       # Need GNU grep (Perl regexp support) to use release manifest rather than git repo
       ENV.prepend_path "PATH", formula_opt_libexec("grep")/"gnubin"
+      # Intelbrew: GNU tar for the bootstrap repack's --owner/--group (Sonoma bsdtar 3.5 lacks them)
+      ENV.prepend_path "PATH", formula_opt_libexec("gnu-tar")/"gnubin"
 
       # Avoid mixing CLT and Xcode.app when building CoreCLR component which can
       # cause undefined symbols, e.g. __swift_FORCE_LOAD_$_swift_Builtin_float
       ENV["SDKROOT"] = MacOS.sdk_for_formula(self).path
     else
-      icu4c_dep = deps.find { |dep| dep.name.match?(/^icu4c(@\d+)?$/) }
-      ENV.append_path "LD_LIBRARY_PATH", icu4c_dep.to_formula.opt_lib
+      ENV.append_path "LD_LIBRARY_PATH", dep("icu4c").opt_lib
     end
 
     if build.head?
       (buildpath/"dotnet").install buildpath.children
-    elsif version.patch.to_i < 200
-      (buildpath/"dotnet").install resource("src"), "release.json"
     else
+      odie "Update src resource to #{version}!" if version != resource("src").version
+      odie "Update 1xx resource to #{version}!" if version != resource("1xx").version && version.patch.to_i < 200
+      odie "Update 1xx and/or 1xx-manifest resource!" if resource("1xx").version != resource("1xx-manifest").version
       (buildpath/"dotnet").install resource("1xx"), resource("1xx-manifest")
 
       release = JSON.parse(File.read("release.json"))["release"]
       release_1xx = JSON.parse(File.read("dotnet/release.json"))["release"]
       odie "1xx resource uses .NET Runtime #{release_1xx} but was expecting #{release}!" if release != release_1xx
-      odie "Update 1xx and/or 1xx-manifest resource!" if resource("1xx").version != resource("1xx-manifest").version
     end
 
     cd "dotnet" do
-      if build.stable?
-        # Fixes build error where member names shadow type names
-        # Error: declaration of '...' changes meaning of '...'
-        inreplace "src/runtime/src/coreclr/jit/gentree.h" do |s|
-          s.gsub! "    ExecutionContextHandling    ExecutionContextHandling",
-                  "    ::ExecutionContextHandling    ExecutionContextHandling"
-          s.gsub! "= ExecutionContextHandling::None;",
-                  "= ::ExecutionContextHandling::None;"
-
-          s.gsub! "    ContinuationContextHandling ContinuationContextHandling",
-                  "    ::ContinuationContextHandling ContinuationContextHandling"
-          s.gsub! "= ContinuationContextHandling::None;",
-                  "= ::ContinuationContextHandling::None;"
-        end
-      end
-
-      # Skip installer build on macOS - prevents CreatePkg target errors
-      # See: https://github.com/dotnet/runtime/issues/122832
-      if OS.mac?
-        inreplace ["src/aspnetcore/Directory.Build.props", "src/runtime/Directory.Build.props"],
-                  "</Project>",
-                  "<PropertyGroup>\n    <SkipInstallerBuild>true</SkipInstallerBuild>\n  </PropertyGroup>\n</Project>"
-      end
-
       bootstrap_build
     end
 
@@ -229,7 +240,6 @@ class Dotnet < Formula
       (buildpath/"dotnet").install resource("src"), "release.json"
 
       cd "dotnet" do
-        chmod "+x", "src/diagnostics/eng/common/build.sh"
         bootstrap_build with_shared_components: buildpath/"1xx-artifacts"
       end
     end
@@ -311,6 +321,7 @@ class Dotnet < Formula
     output = shell_output("#{bin}/dotnet run --framework #{target_framework} #{testpath}/test.dll a b c")
     assert_equal "#{testpath}/test.dll,a,b,c\n", output
 
+    # Test to avoid uploading broken bottle, see https://github.com/Homebrew/homebrew-core/issues/197546
     resource("docfx").stage do
       system bin/"dotnet", "restore", "src/docfx", "--disable-build-servers", "--no-cache"
     end

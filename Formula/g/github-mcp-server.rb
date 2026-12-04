@@ -12,12 +12,9 @@ class GithubMcpServer < Formula
   end
 
   bottle do
-    manifest_sha256 "52ca86992248021e7b6896f855b0730bd22c8a6ba33c21a97705effce27bc10c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fc08e9b66b2a91ff10e6e7fd64ece90f27fbed66acadea7e26e1e0eb4ae7a21f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fc08e9b66b2a91ff10e6e7fd64ece90f27fbed66acadea7e26e1e0eb4ae7a21f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fc08e9b66b2a91ff10e6e7fd64ece90f27fbed66acadea7e26e1e0eb4ae7a21f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2e61d08551c976258840b971017408c2539f1b4c89538dcfc746bf93c405dd61"
-    sha256 cellar: :any,                 x86_64_linux:      "28b410faffa7f23120e33822faf748b9ca0fddd9764ce06714d501bad0008a66"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/github-mcp-server-2.3.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "aba8dadd4763831f8f5787fc7447adc560048013348922397fcf3f5fa448b8b8"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,9 @@ class CargoDeny < Formula
   head "https://github.com/EmbarkStudios/cargo-deny.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ac647449ef4892d8eaf2bb26085933245fe5293ab83c85ecc73cc8bed862f86a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eccb0c2d21c1c4113e2c3eb7ea77ca83273756270b914fd1434217e3e4c9e6f2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "27301258f36ead0caa8bd25afad8ca94334e03794bd782cb0b2017d412a12feb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2a14385c5af92b46a2037ecdf506d7bcc64a91acd8c32d1d4557036ebd73dd17"
-    sha256 cellar: :any,                 arm64_linux:       "d410edda870a566b271dd5192d641775dd45656c366c10d1f772dca94f6da865"
-    sha256 cellar: :any,                 x86_64_linux:      "6cf3c26395180e4066840188cc383303dc3589909c0fb106936b8fe4a44c40c1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-deny-0.22.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "919ec009c6b7c2278f5c4589051b3be3e59efc034cb971dd4f0a6eacc596cf88"
   end
 
   depends_on "pkgconf" => :build
