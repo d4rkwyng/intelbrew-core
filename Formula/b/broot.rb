@@ -7,13 +7,9 @@ class Broot < Formula
   head "https://github.com/Canop/broot.git", branch: "main"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "d7194cda7ebac3ecf0d8db5fd86201e071f91d5c3092c6f54bb5775ac6915066"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6e7b8f8c8b8fb31dd60a616ddabc33f508b3a60f7013af14cf9fc36a5a80de6e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bd1896313b9f0379c527b84637c60b4c1cc3779a761d2a4a1186631f0871b975"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4fe00ebaff3a29faf5f514df5046d6dbd2bcfe38ee93ec69a5936bc47c54e610"
-    sha256 cellar: :any,                 arm64_linux:       "c8b26a0258d7b427f45af81e4fedb070716fbdc59545ec0f5b6d41bcb018d2e5"
-    sha256 cellar: :any,                 x86_64_linux:      "7619a57bef21cc9e998885a6b7f63ca7be11c1ea34d4a4cef9b3fb6cbe56b6db"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/broot-1.62.0"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "3c7af6c34cd00fc8897aed587f0e3ee701c4e178fd30ef67d2a464863ce3f342"
   end
 
   depends_on "rust" => :build

@@ -12,12 +12,9 @@ class OpenjdkAT17 < Formula
   end
 
   bottle do
-    manifest_sha256 "437bede26a4a6cf7128c01315225a4be25fca8e66cff531fa58bdc4792b512fc"
-    sha256 cellar: :any, arm64_golden_gate: "943949234557d6fae3c2b534140f17301fdd002fc6bc4f84f53bf86d18a95d23"
-    sha256 cellar: :any, arm64_tahoe:       "29f6c323156ee1794dd038467dea7f715e23e9a5b80d0ba1e19166671b54b91f"
-    sha256 cellar: :any, arm64_sequoia:     "a59f3b66995c0f4bbcc1883398f189a1d8b5ba28233873ab8d119475f16f2458"
-    sha256               arm64_linux:       "dff859679ac5998fa9290b5df36d98f5e71b9a1fbd57219c1bdc93fce69e0473"
-    sha256               x86_64_linux:      "dc7f553824c13c55c41e1a15c80235e53635a5e68bfbb59748745ebb92604a85"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openjdk@17-17.0.21.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "4fcc20c55c3bc10f1eb6e0fffb1c5feb36ff20582b3662bccee69e058cb1f0b1"
   end
 
   keg_only :versioned_formula

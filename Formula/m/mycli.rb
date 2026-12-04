@@ -8,12 +8,9 @@ class Mycli < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "30c4b58afb5a038a83c0e3091fe256d1e6569243224b6e7ff6047e63fc1b33b5"
-    sha256 cellar: :any, arm64_golden_gate: "bb39c21c954ccc50a6486f5f35d527153571b13a3eba927e1ee4238c2b724ef8"
-    sha256 cellar: :any, arm64_tahoe:       "2ad2d7b5166047b5984c474294d7cda315874071b75d0246e451c991330b7131"
-    sha256 cellar: :any, arm64_sequoia:     "37359c21b2d32c3844ed64f700c85a73c643dcd4f8b5c3c42c49a32636ccacf1"
-    sha256 cellar: :any, arm64_linux:       "9dd6e5857a9e243c744be898e385f5e5acc7e61494762f456b04579a7a4f195f"
-    sha256 cellar: :any, x86_64_linux:      "386b8b3c73c9a67c23aa66bfb287db1d49118f573ff690622a3fcaca870338f2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mycli-2.32.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "03ffa04376103e9353cb04d6931c79595b3b71ce5df4f9727166a0e1998b0032"
   end
 
   depends_on "cmake" => :build # for rapidfuzz

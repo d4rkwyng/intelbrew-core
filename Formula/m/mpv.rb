@@ -9,12 +9,9 @@ class Mpv < Formula
   head "https://github.com/mpv-player/mpv.git", branch: "master"
 
   bottle do
-    manifest_sha256 "6cc78a1ba72ff4eb5263f44063d9c8cac04e45260da73d91922cbfda4efcbe48"
-    sha256 arm64_golden_gate: "20f3540339b3d73a174c3661d9388e2c7bc9f972acbfc3b6e771f7042b47745d"
-    sha256 arm64_tahoe:       "6a1b54f165edafb7b4a7b3d09b5e88097d6fcfb1dd91f94a1bea9dc1803f2d2d"
-    sha256 arm64_sequoia:     "05850494459b51fee48c8b5c394257b616318cf226d58a108a2eb0232b233601"
-    sha256 arm64_linux:       "925ff4382a3289fc919924ffa8796dba503d48b99c4026a40ab40c3c039c5f7a"
-    sha256 x86_64_linux:      "6ce1761d1f9a30bf856bfa370f79ecf0c4ef009d72c54fb369557c8b8257461d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mpv-0.42.0_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "1ffb3719eaf24fdd5151bef21ad47a85cea7d6756beb27e22cfad7b229917906"
   end
 
   depends_on "docutils" => :build

@@ -1,15 +1,15 @@
 class Jj < Formula
   desc "Git-compatible distributed version control system"
   homepage "https://github.com/jj-vcs/jj"
-  url "https://github.com/jj-vcs/jj/archive/refs/tags/v0.47.1.tar.gz"
-  sha256 "838fb5ddbf474ccee6639ce68835cedf88c8285b5c812599c56688286fb0b7a6"
+  url "https://github.com/jj-vcs/jj/archive/refs/tags/v0.48.0.tar.gz"
+  sha256 "2d93a81fdec6ea90e40dc50f781bbdab0b91cfbf47724b37ffdfec23f8b71a52"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/jj-vcs/jj.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jj-0.47.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "e0217a3c1a99bbcfee9bbc176c9fece424586abaf23df2f73ad36a5d4fdf8fc8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jj-0.48.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "8ddff726cd0b5f9bccecd77e428586e8a7480cefd8463f09652adb85660c90ad"
   end
 
   depends_on "rust" => :build

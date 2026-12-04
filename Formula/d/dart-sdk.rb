@@ -13,12 +13,9 @@ class DartSdk < Formula
   end
 
   bottle do
-    manifest_sha256 "79119d4cb034a1f77bc2fedf0a43e6a07de5ebee1199fb0415f7d09f21929b08"
-    sha256 cellar: :any, arm64_golden_gate: "708bee4aec873b79dbbea5b8f21f54698bbfcd9eb8bb4ed7197012983435aa0a"
-    sha256 cellar: :any, arm64_tahoe:       "3c19bef86e3a9d50ad107d3024ec6dbf073eec5bdd10c101b2ed0891d6888724"
-    sha256 cellar: :any, arm64_sequoia:     "67ce7f7ce3930dca00cd37cf657654f756eb9e60ca52a23b0808b9aaeb96297a"
-    sha256 cellar: :any, arm64_linux:       "dc67ddb260779c4dc5c37b8a26232cab3e2601a4be0b529364100ea56e04d488"
-    sha256 cellar: :any, x86_64_linux:      "46bdc5a9739ebdd083d48d5fc600261754f50b42c30a71cfb92187e13296eee9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sdk-3.14.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c70d8055d953fea57d13768e76cc30e3f42839b204469ec51537ecdc688d8279"
   end
 
   depends_on "ninja" => :build

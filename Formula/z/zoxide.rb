@@ -6,12 +6,9 @@ class Zoxide < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "138cc2d52bd1a9c85666560ccf63f525799b4bbab8cf7bdbfe90978bfbb01b2d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f7015dac31d6f50c588bb2faccef09aaf9e535514aec5e66df4ed924c35c6d4b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6cf03ddd9921e1d0d0b958b49340b1e0e769f353d2fa073c6ed0fd504b7580aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b748347b19fb400e69717371344091bfc5045a8875135b138c2c4d01230ebc0f"
-    sha256 cellar: :any,                 arm64_linux:       "84958f86ac703d04d0a2eb109f3ba1a02e6caf5ee501d209a4eaf055b06f1207"
-    sha256 cellar: :any,                 x86_64_linux:      "e1752a343c80ad12ec435a7275bd97cb689f65ca96d4e1f540533f0d1f46a75a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zoxide-0.11.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "9af26d1430c0ba8b3ec2c4abeb9160f91902757e442f3d6d3b0cdc28eff8d5b9"
   end
 
   depends_on "rust" => :build

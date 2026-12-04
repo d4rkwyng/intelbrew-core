@@ -7,12 +7,9 @@ class Fx < Formula
   head "https://github.com/antonmedv/fx.git", branch: "master"
 
   bottle do
-    manifest_sha256 "70422ad21343441c8ef245ff5233754b14fe733ac50b53610e546b759fe1caf2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a333c70caac2d2410e63c898559b3b9a7e0e864193c003cbbcc0b930ae1d8e4f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a333c70caac2d2410e63c898559b3b9a7e0e864193c003cbbcc0b930ae1d8e4f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a333c70caac2d2410e63c898559b3b9a7e0e864193c003cbbcc0b930ae1d8e4f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9410b7177019d2f58ea4ccdf62ffa2f44be758fb8c0a57bf8fa02031cc225f3a"
-    sha256 cellar: :any,                 x86_64_linux:      "a32a2ecd52fd984f12f235855a27e6d5dbda13784b346083d666f368c9f7b835"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fx-40.0.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "a25824bf85bed690071edfc3629b23fb8c913180298aacc20b99ca1f692f7714"
   end
 
   depends_on "go" => :build

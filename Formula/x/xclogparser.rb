@@ -6,12 +6,9 @@ class Xclogparser < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "5ab20800ba27d985100c7e8e20fceedf05b47183934cc0cf8be7fd394ddd9b92"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7ba5d571c43da427646d3fa96040306e2f77de9e1abe0e7be6a334b9e869dabe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2421eb83c5d32b86b451a600cbccf5369953d1e7bd020df77369ff4142e38efb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6df028fd0d5fb6a9f0cc32b141d30e66af196ee64af63e0b63a4c551a2c9df11"
-    sha256                               arm64_linux:       "6b06a6bbf9d2734d45cffde2a4611987798891c92f14a794ff1d3a18d8909b05"
-    sha256                               x86_64_linux:      "2155f9e7d01d30bdf57160f874b16909302bbbfcb7d80d20ed0dec162ca7f616"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xclogparser-0.2.50"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "31cc88b3631899f079c6372986a364754f7cba18723f1165debc3ab34c22d293"
   end
 
   uses_from_macos "swift"

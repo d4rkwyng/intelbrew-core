@@ -1,8 +1,8 @@
 class Z3 < Formula
   desc "High-performance theorem prover"
   homepage "https://github.com/Z3Prover/z3"
-  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.1.tar.gz"
-  sha256 "6a9196fb64e0460640beee08b8e823f0d51371bd3c4db78d161af275463846ef"
+  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.2.tar.gz"
+  sha256 "3b9192890bf758a46744061bb05222112b21d61c97c7966f31451d6c4c4c7c71"
   license "MIT"
   compatibility_version 6
   head "https://github.com/Z3Prover/z3.git", branch: "master"
@@ -14,8 +14,8 @@ class Z3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/z3-5.4.1"
-    sha256 cellar: :any, sonoma: "dcb17ef7a4586798198e240e97b77ed5e63427437d29c9e19dbe713c08d985f9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/z3-5.4.2"
+    sha256 cellar: :any, sonoma: "b571d0b8ce51ff27d1e25235af5e6a8ddd438eb027a8b3a2c04afbb1b5cf37d6"
   end
 
   depends_on "cmake" => :build

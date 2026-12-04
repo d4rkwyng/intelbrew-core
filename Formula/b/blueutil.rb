@@ -7,11 +7,9 @@ class Blueutil < Formula
   head "https://github.com/toy/blueutil.git", branch: "main"
 
   bottle do
-    manifest_sha256 "31795b3871d563031f6c0ad904a7a0d00bc20bf093531dc6187f263af9e162b7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c3e16d16825d3530b20a6609a20ba191c9c8abc65e52b7559addddbf76c63885"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b43fdbbf7e85765fc4413660e2293a44272415a3a0a1db182b659ce0a59e63de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "099043f1271741184a9cc4c17c77efcb87fdb936285ada725e6383205ff7edf3"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "34023bd362aeb9a5e4c6b1f0cbfec913bbef22d429e70220f7666c1b31db0303"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/blueutil-2.14.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "b3f1c87c19c3683135b89ffa0ee798221db090e6f892d92825cf3361d367f2a0"
   end
 
   depends_on xcode: :build

@@ -9,12 +9,9 @@ class Unar < Formula
   head "https://github.com/MacPaw/XADMaster.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4380844609298b54c30035492abad491a8a76d54a6b67be3c826581d7430f9d6"
-    sha256 cellar: :any, arm64_golden_gate: "ea808be2583ab45c14d465dda2a50e4d555b2dfe5d12fbcb6810bd58076cfff0"
-    sha256 cellar: :any, arm64_tahoe:       "17809eba6ca093f4496f78a9bf332e9255b06e8784293bf0f5fc98137e365a04"
-    sha256 cellar: :any, arm64_sequoia:     "31c4d5dc4e3fe4e666230bf56375827fa5c5dc11768feb3c1cb58fc4be349654"
-    sha256 cellar: :any, arm64_linux:       "e61076b0c6cefe43baec000cc4620661d09e99c8aaf1ea8a07ae8ed967c1e60b"
-    sha256 cellar: :any, x86_64_linux:      "83f1b81ca27a4bca4f70da935bbfafa457d37608ba05a410b9a640c1970d2dc5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/unar-1.10.8_8"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "2a1cc9a410d111c321fd2397fe95ca5ecaadc273227bc46d010d1ab93e0167e5"
   end
 
   uses_from_macos "llvm" => :build

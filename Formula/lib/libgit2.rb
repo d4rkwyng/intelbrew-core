@@ -4,7 +4,7 @@ class Libgit2 < Formula
   url "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz"
   sha256 "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7"
   license "GPL-2.0-only" => { with: "GCC-exception-2.0" }
-  revision 2
+  revision 3
   compatibility_version 1
   head "https://github.com/libgit2/libgit2.git", branch: "main"
 
@@ -14,9 +14,8 @@ class Libgit2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgit2-1.9.7_2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "9dad353603e7a63d3d3541bc9a8c311e28cb6b5cfd8d1d2a8d0b26a58867893a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgit2-1.9.7_3"
+    sha256 cellar: :any, sonoma: "43409ac0576e036e542ad34e8c117fcac3da8da9c8f593b050ef333f317966b5"
   end
 
   depends_on "cmake" => :build
