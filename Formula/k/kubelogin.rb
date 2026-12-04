@@ -7,12 +7,9 @@ class Kubelogin < Formula
   head "https://github.com/int128/kubelogin.git", branch: "master"
 
   bottle do
-    manifest_sha256 "2136a215abb64a57008a382780a234bc39ec96afdb11222e69b5f8eda5d6759b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e3df0b24e35f46fb69ab5a36b3f58391c5ec6ab3431c5651c70d2a188e1acb07"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e3df0b24e35f46fb69ab5a36b3f58391c5ec6ab3431c5651c70d2a188e1acb07"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3df0b24e35f46fb69ab5a36b3f58391c5ec6ab3431c5651c70d2a188e1acb07"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "44d69d1464a24aa8a75724d3aa2c7d2c93f0f750fa44f1ce3415c9c2eedf9834"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "69ffa49d5f5baadcf2cdec61e0a01b8501dc0214b5a2916152bbf044fb456f69"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kubelogin-1.36.5"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6d8166e57f5fcb8754c401e6e989f7798ea30ea21e8d61904f6c5ef71c38d4db"
   end
 
   depends_on "go" => :build

@@ -10,13 +10,9 @@ class Swiftlint < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    rebuild 1
-    manifest_sha256 "08599aa807b27d6e9443637f0e4dbfe173c2d029f0d09764be831394a9abb6c0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e986deaff3ecaa4dd5c1f169a0900131dd5ff56c5ec4cbf96b73b1033196e593"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1d50373afecfb6ad0dbb527de4bd678d38cf9f9a42c248e85b7235055a8db68a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a08a9e47fe0ccaf6c4eacec3961a6897393d9431dfd0fcb52767994f2ea197c4"
-    sha256 cellar: :any,                 arm64_linux:       "309cb49b4012b0dcbf56b74305734209706122e074e2fb93e8e7a62e86c19c1d"
-    sha256 cellar: :any,                 x86_64_linux:      "e79601d7a4c1483ed94d820ca94f8f39609728d7826f29d2aad51b9861549ab3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/swiftlint-0.65.1"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "1692ae83a974b7a85f21d95d56029f0aabdb672084023b170e0c04e3f8da13d6"
   end
 
   depends_on xcode: "8.0"

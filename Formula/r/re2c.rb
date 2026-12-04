@@ -7,13 +7,9 @@ class Re2c < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "62668843971faabe04f45581916847a4bf2ac35f033e561ea07e66b00738afaa"
-    sha256 arm64_golden_gate: "a0a9457636b8ded11407dc23378f3e9cbcfee8700dc943d968754b575d14cf28"
-    sha256 arm64_tahoe:       "11e413256b8ce9f791e8709f60eef3953154825a687e7ddc00ff69735f9b474a"
-    sha256 arm64_sequoia:     "2b97c4a1267cceb5bebdcf944a8dec891754d8eb9af6839b2632e7434ff2905c"
-    sha256 arm64_sonoma:      "81b267aa538f0ad86ea8e0571acb272dc84256ea270c45c6252f359889b35013"
-    sha256 arm64_linux:       "46de8e0da8f10748a4bf37c40d8f0cb330a7f9df1ab605b86c39f1de62e2f45d"
-    sha256 x86_64_linux:      "e01d5ea8c54a70228807fefc24454a7cfc5db796b352ec796b2ab2a86d47f9fa"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/re2c-4.6"
+    rebuild 1
+    sha256 sonoma: "e0a9a8781e28d7ad2fbe67ef300c865f4dad1a94ab21a7c7fdf83b738d06cc40"
   end
 
   uses_from_macos "python" => :build

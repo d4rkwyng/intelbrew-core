@@ -3,8 +3,8 @@ class Circleci < Formula
   homepage "https://cli.circleci.com"
   # Updates should be pushed no more frequently than once per week.
   url "https://github.com/CircleCI-Public/circleci-cli.git",
-      tag:      "v1.21.0",
-      revision: "bec7a4261a5a8bf5805c57182c6823c47f263540"
+      tag:      "v1.22.0",
+      revision: "3fdbffc9fdea743d12bf33d8cef5eccd4ae80912"
   license "MIT"
   head "https://github.com/CircleCI-Public/circleci-cli.git", branch: "main"
 
@@ -14,8 +14,8 @@ class Circleci < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/circleci-1.21.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "74d14106b4c2e0697b1d6c063711c824ff6d950f70cdb5d853eb14049bfd58ef"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/circleci-1.22.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "0b88dc11349a9947eff44a7ae7a13fbf0b7a5df9ad71354cf6410eb8948f4fe0"
   end
 
   depends_on "go" => :build

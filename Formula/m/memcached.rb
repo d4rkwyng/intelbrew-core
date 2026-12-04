@@ -12,12 +12,9 @@ class Memcached < Formula
   end
 
   bottle do
-    manifest_sha256 "7618a232614f235160f7c5aa9456edae8c3e27a6f78741859117353d5118cb7f"
-    sha256 cellar: :any, arm64_golden_gate: "a891294e9915a060510cf9c68b5ee1a80acf0f82497ce6b37e6720aea0dba174"
-    sha256 cellar: :any, arm64_tahoe:       "aceb92e0e428380a13d240ac74a837fd8267cfc93936a9482798688ddfd82309"
-    sha256 cellar: :any, arm64_sequoia:     "0b40610fa5317580c3ba93928fbe59bf3c3e03a8cc01f0321795b0eb93aeefe0"
-    sha256 cellar: :any, arm64_linux:       "4fc96969479d5438c343c3635d81a168430110244e0118593f2ae9e2a9b22bed"
-    sha256 cellar: :any, x86_64_linux:      "69b2c7627da8734d527a78ab5afdf3fb3acbf964e70d8940a71bcf470786e3b6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/memcached-1.6.46"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "aa1615fbc4711bd15eda95e47c734bb70f6f094c06c52b7262b58da2ebfecd60"
   end
 
   head do

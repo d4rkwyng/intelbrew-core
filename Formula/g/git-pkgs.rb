@@ -7,12 +7,9 @@ class GitPkgs < Formula
   head "https://github.com/git-pkgs/git-pkgs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3e62a08118fee700c8fe6672a272b19e554b79173bcf549128e3091955e90560"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c8a3d0c480cc8553f9516f55994db008876b602bff4494c1d61a8eb41fbe7752"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c8a3d0c480cc8553f9516f55994db008876b602bff4494c1d61a8eb41fbe7752"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c8a3d0c480cc8553f9516f55994db008876b602bff4494c1d61a8eb41fbe7752"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "449f8868d964f527769ebc218fe4f91dc763e2a498f0c1e13554bfb75c1129b0"
-    sha256 cellar: :any,                 x86_64_linux:      "28cd7bbbe25f295cdc3f2855133b79580b780f39a6e25af67b7e5bd0ce1934c5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-pkgs-0.22.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0edb109aacdc803e74cc2bcc020c29766ed8bbf3a2aa0a45b73d310b2e047de4"
   end
 
   depends_on "go" => :build

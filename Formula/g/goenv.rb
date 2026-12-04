@@ -14,12 +14,9 @@ class Goenv < Formula
   end
 
   bottle do
-    manifest_sha256 "aefa4b0c98b4264fb2c42e36b3ed648caff1c2342899033bb18c1e91631e0083"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eb52a47a75ca2872c2958b0fda6174977292033e90477fcf72792f718485f4d5"
-    sha256 cellar: :any,                 x86_64_linux:      "271ad5dc89bd2aa9018e853aefc47164c203f580625efc576ede6aca08da600f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/goenv-3.2.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "649db27d1a3af57f50b3f1c1219c04817c5b9fa85b8666219733ad93f77e1ca6"
   end
 
   depends_on "go" => :build

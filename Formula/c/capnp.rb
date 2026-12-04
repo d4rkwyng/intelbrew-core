@@ -14,12 +14,9 @@ class Capnp < Formula
   end
 
   bottle do
-    manifest_sha256 "3b9990f0837d4494c7a30f1196f9c699b92eb78a2d6d4f04f6eff154793eb2f4"
-    sha256 arm64_golden_gate: "c93c4d469c9c1d622f27599c2d7db57a0fac4abfdd87a894f4876f625fca2d79"
-    sha256 arm64_tahoe:       "2cb6da9ca100911929078f9f17fd685f7d99d2f6177a6bef2ef49bc3a2acc641"
-    sha256 arm64_sequoia:     "c90ad45691676a76f0159fd4f2873036a4c27473bdfa850b00f5323d641f262b"
-    sha256 arm64_linux:       "38497a941782c5cc37c5c521985745cd9f25dfffd3e9ae68ea6244fc040271fe"
-    sha256 x86_64_linux:      "10155993c95adc1cc307148535255815e6a94e657325696033eb7d4291059f67"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/capnp-1.5.0_1"
+    rebuild 1
+    sha256 sonoma: "884dd2ee060bc6f14d122ce699c5960e2348ab3c824cf4a3dde5b7f346140b1a"
   end
 
   depends_on "cmake" => :build

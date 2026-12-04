@@ -8,13 +8,9 @@ class Sox < Formula
   compatibility_version 1
 
   bottle do
-    rebuild 2
-    manifest_sha256 "4ceffbfa4b071293d6208eb6e1919def6349e4e5e0b5b83a3bf6700b86481bff"
-    sha256 cellar: :any, arm64_golden_gate: "c2956a28433c90329ae94d2b2484273e252b14ed3fa4cba0e2b2742da3332cbf"
-    sha256 cellar: :any, arm64_tahoe:       "5e75dafeb3b3ee98d3fec57ddc6c7910b5c2af77de692062c90dd9e37282e592"
-    sha256 cellar: :any, arm64_sequoia:     "e7628b40fc8bef9273a2f7632cfc27ec34c8a6da03f3b59696992216d8f8e0aa"
-    sha256 cellar: :any, arm64_linux:       "57c25cb3b88b99ff56f11748d53a013e643865d4c074bd889b7abc6bd605d041"
-    sha256 cellar: :any, x86_64_linux:      "4f86b9ae7a1328854808e51516e92fa6b3d6c5a3823e8528669dfedf10882c87"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sox-14.4.2_6"
+    rebuild 3
+    sha256 cellar: :any, sonoma: "e6488537adfbc2030f911da13d221a5815c4cd3cc9e6cf86bcbc82d25f34c29d"
   end
 
   depends_on "pkgconf" => :build

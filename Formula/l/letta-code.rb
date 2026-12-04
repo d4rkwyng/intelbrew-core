@@ -1,17 +1,17 @@
 class LettaCode < Formula
   desc "Memory-first coding agent"
   homepage "https://docs.letta.com/letta-code"
-  url "https://registry.npmjs.org/@letta-ai/letta-code/-/letta-code-0.34.81.tgz"
-  sha256 "724a294d8c4dcbb2b5f8dcaf5769f6939fbb4f0f15fc2c9046a16651cc11b4b1"
+  url "https://registry.npmjs.org/@letta-ai/letta-code/-/letta-code-0.34.83.tgz"
+  sha256 "b76c865d67b2ca773a3aba5365fa971f78f2392f33391540a6ae578283db3a23"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "fdb850a251e205b437bce835d4bee933204691cbd554e8c28a54e221193ec420"
-    sha256               arm64_golden_gate: "1c13239fd895ccd89ee7f8db1c6483377cc61a4423632efe6e164e135d6f41e2"
-    sha256               arm64_tahoe:       "8608693e3b576cca40485dfea316b1a1b7bca18634b9ef42b8a2e08a9d6f73b5"
-    sha256               arm64_sequoia:     "643ca3e9982ccf0d538421010731173cb227ddc0b9e668f0cca9e7f0ec67872a"
-    sha256 cellar: :any, arm64_linux:       "61bb28c3ac6298d2cd0846c78096c193e78efb9389202c8f0a1f9cc119275799"
-    sha256 cellar: :any, x86_64_linux:      "926cfdde614279dedb324acd4578a1e4423975c13070731ed4c9f82a681c1e5e"
+    manifest_sha256 "693cb2f54cb938359c6c4f9cada0b2adee03d0698d28874de18bc9f9d55fa239"
+    sha256               arm64_golden_gate: "ab7595cb5a7a13cefe74a7f0e3e9a47311838a9e50fd3ea72c2c7d2e47f2141e"
+    sha256               arm64_tahoe:       "3417a1ced58af9f1f671059f61e48dba903ede79c89e20ab17eaaee64b2270fa"
+    sha256               arm64_sequoia:     "8a00782eb0ef643ecfb9a37b2e6693e2e2d9f000bcc2596f64f9f215d31cae8f"
+    sha256 cellar: :any, arm64_linux:       "f18bf79139887a092386bd94be97f6f48ae210afa6ae7ea397a1f76cd3de3e22"
+    sha256 cellar: :any, x86_64_linux:      "ea6c1ce292a361a513702be3965496d05b5959291a1e66919ea834564a00cc86"
   end
 
   depends_on "pkgconf" => :build

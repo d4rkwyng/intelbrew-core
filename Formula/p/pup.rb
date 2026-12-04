@@ -7,12 +7,9 @@ class Pup < Formula
   head "https://github.com/DataDog/pup.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bd275001a25a5f2b87beda7d93a67b3a1662be12e677bb313ee7956fff6d1a8f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5c9daf6de83cc5b930dfe72274e222f23a960b16c2c7c2a64ab1bab1a7214734"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1446ff30a096f4469625d8e577236dbc6bbcc0e6667fec02d6250280dd30a19b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2d72e2857854a9c55f27bdba2ebe6ac4b662a3e010174d0f3a03d4e7a5e1ee9f"
-    sha256 cellar: :any,                 arm64_linux:       "0f8d3dec9a18acc1d956712bfd479a4bc6fbfc27c8c5fbfca0dc3bf28ddd153e"
-    sha256 cellar: :any,                 x86_64_linux:      "46bf8275d0b26d27b91f6ea680571d004288733fbb5d978f40aa31e4fcc418f4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pup-3.0.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "a38c057d4face5611141f99c771201fb0a35bfbb7978465cf0a98f8a2ce8391a"
   end
 
   depends_on "pkgconf" => :build

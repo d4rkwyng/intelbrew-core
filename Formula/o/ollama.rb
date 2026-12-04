@@ -2,8 +2,8 @@ class Ollama < Formula
   desc "Create, run, and share large language models (LLMs)"
   homepage "https://ollama.com/"
   url "https://github.com/ollama/ollama.git",
-      tag:      "v0.40.20",
-      revision: "6d9b5e76be094a2c85afe29a4da29bed4cc2b20b"
+      tag:      "v0.40.21",
+      revision: "e0e730131950d51c7a75b4381237212d9d1652e1"
   license "MIT"
   compatibility_version 1
   head "https://github.com/ollama/ollama.git", branch: "main"
@@ -17,12 +17,8 @@ class Ollama < Formula
   end
 
   bottle do
-    manifest_sha256 "4d07a21907f887067fde6d34fe1409cbfc903f2dedf9c0219db9e24f09450ca6"
-    sha256 cellar: :any, arm64_golden_gate: "c6fbd486a894fa09ac2f5f6cae091a2ff396e3972d794d160177750fed829723"
-    sha256 cellar: :any, arm64_tahoe:       "02bf9bddd241527b299c576e3489b6ad5c9ed91ebdf2369c6a843b996c6061cc"
-    sha256 cellar: :any, arm64_sequoia:     "e0bab5000af46e23a3a96db3dd5fc837d34aa9fe7b9c6a67f0171fc9ff446ada"
-    sha256 cellar: :any, arm64_linux:       "2d95bb91a7cc7fc16cab4b97e12b97dae7a5d4edc3991d0e4250b3c7a32a5cd4"
-    sha256 cellar: :any, x86_64_linux:      "2b042b3b92b4062467f8d5583356ff85204a3062702452dd95d33fb20f8201ca"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ollama-0.40.21"
+    sha256 cellar: :any, sonoma: "64bcd19cb493d0234e956f78b857b4ee91985d524858ffac215f08faeb5a17a0"
   end
 
   depends_on "ccache" => :build
@@ -48,8 +44,8 @@ class Ollama < Formula
   # Pinned dependency required by llama-server
   resource "llama.cpp" do
     url "https://github.com/ggml-org/llama.cpp.git",
-        tag:      "b12910",
-        revision: "6d0716cff4966cb587c758b1c1baec13ee950fcd"
+        tag:      "b12973",
+        revision: "59b716523f1ba73be12a9f0f51eb4c072b7fa523"
 
     livecheck do
       url "https://raw.githubusercontent.com/ollama/ollama/refs/tags/v#{LATEST_VERSION}/LLAMA_CPP_VERSION"

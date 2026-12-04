@@ -3,18 +3,14 @@ class Pipenv < Formula
 
   desc "Python dependency management tool"
   homepage "https://github.com/pypa/pipenv"
-  url "https://files.pythonhosted.org/packages/a1/e8/2fa75b38fe6612762c68f4e14ec1eaa48b75c7df9675155bc0e8a9617409/pipenv-2026.12.3.tar.gz"
-  sha256 "a65721b1b0ba735d3c0291638fdd9fd43c326a96d7655c25422955e60a6ed261"
+  url "https://files.pythonhosted.org/packages/bb/1c/291199255b8558b9c2828d72dc0686d45b28c252966be7cf1566609c84d1/pipenv-2026.12.4.tar.gz"
+  sha256 "0699d5c6c46cd453ee8882bff67b0929ebb388882ebbadd85004672bc66465f2"
   license "MIT"
   head "https://github.com/pypa/pipenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "dca131b07c820650b5d71a781b962378e60b7055ebbfd6bbfde2d0df8715b45f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8c5e80885b2191332650db69ba55a779be8753becd3caf6db6ff2d986d098f30"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8c5e80885b2191332650db69ba55a779be8753becd3caf6db6ff2d986d098f30"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8c5e80885b2191332650db69ba55a779be8753becd3caf6db6ff2d986d098f30"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1e3164c9c38cf9bb0a768eaef6033249caacb9d61481b841525dbfff66cd4a99"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1e3164c9c38cf9bb0a768eaef6033249caacb9d61481b841525dbfff66cd4a99"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pipenv-2026.12.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "b3a04e852a36bae58eb23b33e94dabf49aa92017d998bdcb20a4135f26f89cf0"
   end
 
   depends_on "certifi" => :no_linkage
