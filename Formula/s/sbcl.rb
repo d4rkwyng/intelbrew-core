@@ -12,12 +12,9 @@ class Sbcl < Formula
   end
 
   bottle do
-    manifest_sha256 "0c1ab5dab5795fc345d55109987eb62346ae4fdfe63f37232c6a7bfb1d12ae17"
-    sha256 cellar: :any, arm64_golden_gate: "13af7a02f322968c178fe0f7121c4e55464f5f68d0c9173cf4a9ce1c2565b14e"
-    sha256 cellar: :any, arm64_tahoe:       "6c30caa5845495ff504772c986a0b5181e3523cd7c0e2c3c6557501bd5d5fa3d"
-    sha256 cellar: :any, arm64_sequoia:     "5042c055b7aeac27ff16432482e703bb2851694fa388b2cbb413ed5ba0321e52"
-    sha256 cellar: :any, arm64_linux:       "439bbf8a65a5130f8f481da8d939652f362fda15e5d889329bc33a1f6e2d5edf"
-    sha256 cellar: :any, x86_64_linux:      "a8e53abc4328dbab833a05391453d7a5345c1d94d0f28c13dadbc9da493243b9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sbcl-2.6.11"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "2136015104ef1c86bcb4c1700a0f6eace7dfbb37cb626724208e2da3f077d507"
   end
 
   depends_on "ecl" => :build

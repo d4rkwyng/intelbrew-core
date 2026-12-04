@@ -11,12 +11,9 @@ class Osslsigncode < Formula
   end
 
   bottle do
-    manifest_sha256 "2449eee4ec6ba767c91df00d4eacdcf407c6f6e41901b11a557448bf8ca45ad1"
-    sha256 cellar: :any, arm64_golden_gate: "2d9d1bcd279a494195c38dce1c3c2585cb8239f5da38a49cb2aa2fc35569e788"
-    sha256 cellar: :any, arm64_tahoe:       "91c6620c876665a0b56a703181e8abf1bd71dc882eae6a03bb893162b34b78df"
-    sha256 cellar: :any, arm64_sequoia:     "4f2440ddd206b5965ac9966a005049ea7fc26b720b8db344bd2a22fd892d77f8"
-    sha256 cellar: :any, arm64_linux:       "f1054b19cc4adaad8a2810c782709440bba87065fee999466266bd4e357b2689"
-    sha256 cellar: :any, x86_64_linux:      "afedd659d3f917faa012a5e4cab22cd732d3cbff29cc20921c8bd4a7beb62f3e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osslsigncode-2.16"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "4ed1cc2064a5b06a9ac6d9aa330ea8803b3fe9df5062dc51f9c73c4ac0c385e4"
   end
 
   depends_on "cmake" => :build

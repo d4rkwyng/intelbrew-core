@@ -14,12 +14,9 @@ class Lmdb < Formula
   end
 
   bottle do
-    manifest_sha256 "9e6d3b42e3ee6f0ba385b7793c9a3649cbeb57360685857a07a4df5d516019c8"
-    sha256 cellar: :any, arm64_golden_gate: "5ffd1112c811d8aa88ddd40bcea8b52c52d0c3f55213e1fb7851955ddb18e198"
-    sha256 cellar: :any, arm64_tahoe:       "4c99379ddea7824a8242cb27f48eb88d5a153ed542e08f801f72350a21e4258b"
-    sha256 cellar: :any, arm64_sequoia:     "a8731d3aaab26dfe955286301f2aef058e210f91b4fbe6da82dbdcc8e389cf92"
-    sha256 cellar: :any, arm64_linux:       "c816dde43ebbb4e52758ba0c7a97ac627c5ca06f2330499e2a57621cbd509b16"
-    sha256 cellar: :any, x86_64_linux:      "7159ef8774e484ab2b96b89d247f227549e8f07df2dc87d38752dc476c164dbc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lmdb-1.0.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "1a6d581bc8d884aaef603d88cfd125a5d571e2db7bd3f9a056655271afed9115"
   end
 
   depends_on "pkgconf" => :test

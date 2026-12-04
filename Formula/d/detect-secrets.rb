@@ -10,13 +10,9 @@ class DetectSecrets < Formula
   head "https://github.com/Yelp/detect-secrets.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "87efe36b799d3f5442331beff834b8c23718f050f12a28ddb78d1f5e9d203d78"
-    sha256 cellar: :any, arm64_golden_gate: "0ef04f26858a8d7592e83f41fd56f314b923ecaab18c8a2e0ffdf1a3290a113d"
-    sha256 cellar: :any, arm64_tahoe:       "437d77b2c669a347fa5d5058bd6fafaabec1c664b16ab7d6f120494f8f79f4ef"
-    sha256 cellar: :any, arm64_sequoia:     "bfaf53140bb7d49dbbbaeaed63990632219955ef839a164b56a0094d3f0d8ed0"
-    sha256 cellar: :any, arm64_linux:       "f4eb98dc1b067107f357402a53f7fdc2e3b89b54112dbe6c8866b90451da0b68"
-    sha256 cellar: :any, x86_64_linux:      "2b1dac317ca8c7edbb782831b3a7c144130375ad553767415e502228999ce4c7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/detect-secrets-1.5.0_10"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "b887085d0f3591edfe0d1816ddea3117a5f8d64e66b955797f11437030045ca4"
   end
 
   depends_on "certifi" => :no_linkage

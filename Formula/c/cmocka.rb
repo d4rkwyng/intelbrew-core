@@ -8,12 +8,9 @@ class Cmocka < Formula
   head "https://git.cryptomilk.org/projects/cmocka.git", branch: "master"
 
   bottle do
-    manifest_sha256 "95feabcd66c0fa9cb7343dc565954e7b2f33ddd51903cb32c0d7758e1931f79a"
-    sha256 cellar: :any, arm64_golden_gate: "bd26eda2485d0611d376d705b9d0e3f13098b5699be5a3278df3f0c871dbb4f7"
-    sha256 cellar: :any, arm64_tahoe:       "21b5ebbe72c3f9fc0790b6887bcb3724b38cc777d9466411112ba358cf71897c"
-    sha256 cellar: :any, arm64_sequoia:     "43568ffb0d4c391a17310ee6b0178103d7a4876be6ce96945cc2b22a15ef6a74"
-    sha256 cellar: :any, arm64_linux:       "6d820aac7adccc7cfbcdd695901fd9b5792a77b6adde9f5871e76cfa0d284859"
-    sha256 cellar: :any, x86_64_linux:      "477e52b565dc2b6ce2e786d83360cd709284600b486610d4985197d8bec9729c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cmocka-2.0.4"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "97cfd05fca6f380f9b01c55b269ea0609000766ba0a67f7b8a2263970f9e6f62"
   end
 
   depends_on "cmake" => :build

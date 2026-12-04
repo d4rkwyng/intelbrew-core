@@ -12,12 +12,9 @@ class UserspaceRcu < Formula
   end
 
   bottle do
-    manifest_sha256 "62e5cae02d0a2c14ee0e1a813b1ed3a0352ef888d498e045f7c15d71645bdad5"
-    sha256 cellar: :any, arm64_golden_gate: "68b34be21a66be2be09b09cf39dce0f85bc05be306093f1aded8190b3bd71b94"
-    sha256 cellar: :any, arm64_tahoe:       "a112628bb9224bd25d2485aa60a61280930b5667da277078726d4fe19972e067"
-    sha256 cellar: :any, arm64_sequoia:     "dbd1786c178ec2720fdedef306099c333843cfdb6971672711e9e38650bb3dd0"
-    sha256 cellar: :any, arm64_linux:       "75add8419e6127b41c9f16a910172bd0ae3a4c39a71353204736a613ee57d9df"
-    sha256 cellar: :any, x86_64_linux:      "e6740da2ad7f0accaa6992605ed6c5db2120d4be237fe54195fd9f278ed81800"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/userspace-rcu-0.15.7"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "a325a69353dd4e9ce5a35bf97631ff9761190fd3dd6d31641b47aadadb795bf4"
   end
 
   deny_network_access!

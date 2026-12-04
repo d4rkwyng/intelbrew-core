@@ -12,12 +12,9 @@ class ElanInit < Formula
   end
 
   bottle do
-    manifest_sha256 "1d4ea8f66a8f535cf054a74afa43a9e13ef421e60344999c8881fbfecc6248fe"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c81c23fd9cac77851d6db37e069ffa7da63a47f8e18daa0be8aeabd3f349f8d4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0bd450db0c092787371c229dc6169d58a2c04a34aefdde0f3ab4b7fefe7adcbc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2d548af7121d8cb94100440443987189f5fef4f766f3ec30611b2f7ecdfb9eae"
-    sha256 cellar: :any,                 arm64_linux:       "e2c51a17a100a53116b4b53326248e19accf08e0756c777edbe1bd5f2e7e8f94"
-    sha256 cellar: :any,                 x86_64_linux:      "f5a4aaadd7188aaed6511512c7e65ac15034009b726e6ac0479d905c73b5ebcf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/elan-init-4.5.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "52d7747182b947f75f0baa86e2976329f72d45c46574654a819397a7838c8547"
   end
 
   depends_on "pkgconf" => :build

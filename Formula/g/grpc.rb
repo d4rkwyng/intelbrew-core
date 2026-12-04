@@ -2,10 +2,10 @@ class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
   url "https://github.com/grpc/grpc.git",
-      tag:      "v1.85.4",
-      revision: "ee6c934222c4ad96bbec18845c4d8e8762983189"
+      tag:      "v1.86.0",
+      revision: "a7de7690dfd1a3d94cf77d36399b18f35cf94052"
   license "Apache-2.0"
-  compatibility_version 7
+  compatibility_version 8
   head "https://github.com/grpc/grpc.git", branch: "master"
 
   # There can be a notable gap between when a version is tagged and a
@@ -20,8 +20,8 @@ class Grpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.85.4"
-    sha256 cellar: :any, sonoma: "f364d40900ec9f5566c86b4c89161ba5d2dadfdc014ae6cc9ddfb66c6bf173d3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0"
+    sha256 cellar: :any, sonoma: "0aebd8f7a81857201d52efdf6a58714edb241ccb69e6c6d0d4edb2a1cb52e8b3"
   end
 
   depends_on "cmake" => :build
@@ -34,6 +34,14 @@ class Grpc < Formula
 
   on_linux do
     depends_on "zlib-ng-compat"
+  end
+
+  # Fix build with OpenSSL 4
+  patch do
+    url "https://github.com/grpc/grpc/commit/a4ce13edd2440357ed5e2bb1b01a8101252564eb.patch?full_index=1"
+    sha256 "bb69e2e95121e1c1fde93049b647ef4b0f1a1c813606deb10f615d425d5f0c45"
+    type :unofficial
+    resolves "https://github.com/grpc/grpc/issues/44051"
   end
 
   def install

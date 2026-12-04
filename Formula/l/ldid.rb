@@ -9,12 +9,9 @@ class Ldid < Formula
   head "git://git.saurik.com/ldid.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8584ed18c192b0bc5fcb8a5ffcb1c81d8dee7adfec809a3b83a6b75da3d363a5"
-    sha256 cellar: :any, arm64_golden_gate: "7c8799de0bd1159299e337f15d28dc7e53b6e3d1bc2c6b4525b2acc31a250ee1"
-    sha256 cellar: :any, arm64_tahoe:       "b1deffb6e575a4996e31cef6cbc56aa009f5eea67b73b437f6aea597198866a6"
-    sha256 cellar: :any, arm64_sequoia:     "bafb40af217fc882cb89890b1c8ec8943d006369ad8736d5d2e6533c209b282b"
-    sha256 cellar: :any, arm64_linux:       "28926ee4770d925d7d7d5712774169b5116b034ce42f2f81c3fff5005ef8d0dc"
-    sha256 cellar: :any, x86_64_linux:      "dc1105c33e228c1afeecffc04094ad9fb24f092bfa8f6a774277930c6878340e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ldid-2.1.5_2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "a09f3a964b33b5a84a31c6ffac19856d2dd73065131f492cdbc5d14b94df164c"
   end
 
   depends_on "libplist"

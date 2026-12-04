@@ -6,12 +6,9 @@ class AgentDesktop < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "c6cb836022f2a7b1d746d89fea52f8929b3ddc072b083acc29fb145ee0cda0a6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a998a06a19bffd77560b2449782f7a0e128fe3fa46b22842e0d6a87b64cb66a9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3077a4feb455783ec8978adc7a70ede8f45748d4812a9daa1ec0a9a185c428d0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "090f5afe34ded06a34573f97e080d69e8a7b1fe01a12e6c5e124ee5d472f04bf"
-    sha256 cellar: :any,                 arm64_linux:       "c80f446188df1c4e47f71aba8dc0617b86527e6b961ef3dbda5dd8b90635133c"
-    sha256 cellar: :any,                 x86_64_linux:      "e61337c0fc4fea6e33ee12c250cb08bceb2b097c46f1ba024e3d52967dc87d86"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/agent-desktop-1.4.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "e107febe99236e1e44fc7c3a2f2e35d14639a06223ab67703a8c1c9e736a1fb9"
   end
 
   depends_on "rust" => :build
