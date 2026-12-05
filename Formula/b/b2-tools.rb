@@ -8,12 +8,9 @@ class B2Tools < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "55664bc01dd208be46078c82992dabe5b0ae4924f217a737aad0b2b00c0e9f85"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ef8eed0577f96a9b86b8e4cf9f3055b614c0fc0aad650ba0e6c791354c38c74e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ef8eed0577f96a9b86b8e4cf9f3055b614c0fc0aad650ba0e6c791354c38c74e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ef8eed0577f96a9b86b8e4cf9f3055b614c0fc0aad650ba0e6c791354c38c74e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "382d6570b7c37b7acbe3735c4a6f1543c641226c5b8e9061c4d428d562bdcfb9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "382d6570b7c37b7acbe3735c4a6f1543c641226c5b8e9061c4d428d562bdcfb9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/b2-tools-5.0.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "f4ba722893a602f6ba22aeec0658d3ea23409a76281ba24bb6f0e289fc998c40"
   end
 
   depends_on "certifi"

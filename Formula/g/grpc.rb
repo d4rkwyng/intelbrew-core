@@ -1,12 +1,27 @@
 class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
-  url "https://github.com/grpc/grpc.git",
-      tag:      "v1.86.0",
-      revision: "a7de7690dfd1a3d94cf77d36399b18f35cf94052"
   license "Apache-2.0"
   compatibility_version 8
   head "https://github.com/grpc/grpc.git", branch: "master"
+
+  stable do
+    url "https://github.com/grpc/grpc/archive/refs/tags/v1.86.0.tar.gz"
+    sha256 "03d350c8823a82a01612032a564a98d98bf20755d66dbc23107a853c5517cf32"
+
+    resource "grpc-proto" do
+      url "https://github.com/grpc/grpc-proto/archive/dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f.tar.gz"
+      version "dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f"
+      sha256 "6aaa807572edfe307eaddc15161ce684d02d054e3fca36b38993efc85575ddfa"
+
+      livecheck do
+        url "https://api.github.com/repos/grpc/grpc/contents/third_party/grpc-proto?ref=v#{LATEST_VERSION}"
+        strategy :json do |json|
+          json["sha"]
+        end
+      end
+    end
+  end
 
   # There can be a notable gap between when a version is tagged and a
   # corresponding release is created, so we check releases instead of the Git
@@ -20,8 +35,12 @@ class Grpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0"
-    sha256 cellar: :any, sonoma: "0aebd8f7a81857201d52efdf6a58714edb241ccb69e6c6d0d4edb2a1cb52e8b3"
+    manifest_sha256 "b77b7c843913c6cd94c02debac9c3bda492e2a199b2a1a1497066b32b0a09a20"
+    sha256 cellar: :any, arm64_golden_gate: "58f56d42f4771523e3a3be38b91a26493c93a765ca07fac4baaeaad90ade773c"
+    sha256 cellar: :any, arm64_tahoe:       "99b01bb228befd6206a54816dda6f44df2aa5e025b2a5f15657a3c5fed82aab0"
+    sha256 cellar: :any, arm64_sequoia:     "0369d4043ffc3e58fe6e596649c10063dd8564376c5d0c2bea8f0faf423e4f18"
+    sha256               arm64_linux:       "e6aeecbe4904c099b9591d71b274f8693e348d114ade55a6b19a84b373128116"
+    sha256               x86_64_linux:      "219924a0b210397f0c370f9d84ad95db0fd5ea7e2aad72efbcc9628e38a1d400"
   end
 
   depends_on "cmake" => :build
@@ -44,12 +63,17 @@ class Grpc < Formula
     resolves "https://github.com/grpc/grpc/issues/44051"
   end
 
+  deny_network_access!
+
   def install
+    resource("grpc-proto").stage("third_party/grpc-proto") if build.stable?
+
     args = %W[
       -DCMAKE_CXX_STANDARD=17
       -DCMAKE_INSTALL_RPATH=#{rpath}
       -DBUILD_SHARED_LIBS=ON
       -DgRPC_INSTALL=ON
+      -DgRPC_BUILD_TESTS=OFF
       -DgRPC_ABSL_PROVIDER=package
       -DgRPC_CARES_PROVIDER=package
       -DgRPC_PROTOBUF_PROVIDER=package
@@ -57,7 +81,7 @@ class Grpc < Formula
       -DgRPC_ZLIB_PROVIDER=package
       -DgRPC_RE2_PROVIDER=package
     ]
-    system "cmake", "-S", ".", "-B", "_build", "-DgRPC_BUILD_TESTS=OFF", *args, *std_cmake_args
+    system "cmake", "-S", ".", "-B", "_build", *args, *std_cmake_args
     system "cmake", "--build", "_build"
     system "cmake", "--install", "_build"
   end

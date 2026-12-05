@@ -12,12 +12,9 @@ class Libsolv < Formula
   end
 
   bottle do
-    manifest_sha256 "8db34cf90a753124fca8aee041504102778f96e315ab3e56a8463c383dd15012"
-    sha256 cellar: :any, arm64_golden_gate: "d933d98120851fcb1fac9c504692f7cf75b7671d503d1a787bab8609a4c9b984"
-    sha256 cellar: :any, arm64_tahoe:       "dc1d87aa724eabb7ab33863e237780a69df6abbb428d78fe2c87f20f713f13f7"
-    sha256 cellar: :any, arm64_sequoia:     "0811abf8219416237a8844c232b9ca687b6e61e60659bb8a1bf11b24a8fad047"
-    sha256 cellar: :any, arm64_linux:       "80095151a802734054c80f180da6c7684cec7926bfc8f88207f341b1e720c056"
-    sha256 cellar: :any, x86_64_linux:      "bacbac6a30c878bfd1819dcf756f6ce7619fa3533eec3d81c33b391818ff81a4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libsolv-0.7.41"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "214b92b4e6ca4e42e8e8b84310084ec2f9828f72af1ca52bac90ffbb48a0cfc1"
   end
 
   depends_on "cmake" => :build

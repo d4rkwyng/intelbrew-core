@@ -12,12 +12,9 @@ class Less < Formula
   end
 
   bottle do
-    manifest_sha256 "435d61855d03efc7115e1324b89f504d98eb48e07f8a13b41fc32a3258b66cae"
-    sha256 arm64_golden_gate: "4424cbf3a1ce87d36b39ab1918bb5d871289f1e6e33a012bd9483f16fb4b82a2"
-    sha256 arm64_tahoe:       "4a25aee751a4c5a12886744cbaedd6d60ab039989f764f2e74591567097ebd55"
-    sha256 arm64_sequoia:     "1059c6f2cab177f99362517f59e249bd9fa33e8c417056c5acde2804f4861870"
-    sha256 arm64_linux:       "c2c82e6f10e8ece95d96a020bfdcb08d87775a1db4ea487a8b57a73867f700ad"
-    sha256 x86_64_linux:      "bbc93622a13a6aeae4640938a4fab6f5298d255c1f352b433ff288db2bb68cc5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/less-710"
+    rebuild 1
+    sha256 sonoma: "9424989c81d6cdafc0702dc07d4233f1f5cfba1f037a248abf17b15dcd5e378e"
   end
 
   head do

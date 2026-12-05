@@ -13,12 +13,9 @@ class Libmd < Formula
   end
 
   bottle do
-    manifest_sha256 "4452237ee2384a09b7ecb90072e13f360847125f89b57592184c1238db27a9bf"
-    sha256 cellar: :any, arm64_golden_gate: "366d28c7ac75b795b94100726d9a38e66c97b669f5609ace8c251f842b69efe7"
-    sha256 cellar: :any, arm64_tahoe:       "444402c6c05d552f31d5cd6acd6ea5654daa79b7d40d32d13aceeeb27e104713"
-    sha256 cellar: :any, arm64_sequoia:     "2e70abfbbe3959958db7befb2c8b218781214290717ec10d97dea6c3e82021cb"
-    sha256 cellar: :any, arm64_linux:       "64e7579f92d26396662dc6f7724c4d5837656ea7997a2c48e9d83ecdcb95f458"
-    sha256 cellar: :any, x86_64_linux:      "934faaf308977199217ed9d52185bea45a7426ab03b68f4f369d1c1583e59bdb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libmd-1.3.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "760892e638291f2333d4a67b86ae2f906c0f7465e18e95edaf29515d8a3178b2"
   end
 
   head do

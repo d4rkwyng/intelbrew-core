@@ -19,13 +19,9 @@ class Rpm < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "16ef2046bdab876fcc66900ee087d6b0359452787ee3403ce94361f63c300458"
-    sha256 arm64_golden_gate: "2b5916fb69a8e3c55701b74c7d67fe53eec5850363197a76abe21137c124995e"
-    sha256 arm64_tahoe:       "33d39e2d3e1481aafb3faccdd4a36062b06df14eb2f143bece294db6e4a6d47d"
-    sha256 arm64_sequoia:     "314f950d2cdbae36c3e790012232d44e29735ecab9d96f63e555c26444cc7f35"
-    sha256 arm64_linux:       "fe92215edd10c09329e6d38240544170a454e28a8e5994b5ecb762bc34f7e206"
-    sha256 x86_64_linux:      "2c0afb031c39a2a069094ba0f51bb36ee04011ee7f803e540ad708a1bf042d38"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rpm-6.1.0_1"
+    rebuild 2
+    sha256 sonoma: "5967c30fa2b8834deefb108449a5631c2e98443b948a0b3c66aa70a74d3e6876"
   end
 
   depends_on "cmake" => :build

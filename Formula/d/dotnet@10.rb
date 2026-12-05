@@ -15,12 +15,9 @@ class DotnetAT10 < Formula
   end
 
   bottle do
-    manifest_sha256 "ad38172d3533dce23f11b05ca4f09bb5f8cf0b14d5bd468c678a66385a0de117"
-    sha256 cellar: :any, arm64_golden_gate: "3b820aad1ba0859db5ab9b5cba4678f7eacc92862715c6c89a537e556dc83e4f"
-    sha256 cellar: :any, arm64_tahoe:       "a0846d2bd5c5577b3bb8c58e4b9b8a21a5ce96f0dad568c54e178faa5482ed2b"
-    sha256 cellar: :any, arm64_sequoia:     "157118d4c8d95d6cdd7552309e17dad712b2ceaeda8e6b5db053b7d8df4b1294"
-    sha256 cellar: :any, arm64_linux:       "8f509716a7b697be5ce25b6012ff6367e64e87b7bbfe605c4f8c10ddb008099b"
-    sha256 cellar: :any, x86_64_linux:      "3eb4b72e4e4984063ba55c0b50995de2580c3dab4fcee698972e959175aa2492"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dotnet@10-10.0.404"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "b18f7ccfcf984c79c3f2a094f0482755aa724ef5cc9bef0a3d788afe3423f60e"
   end
 
   keg_only :versioned_formula

@@ -6,6 +6,14 @@ class Croc < Formula
   license "MIT"
   head "https://github.com/schollz/croc.git", branch: "main"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/croc-11.6.8"
     sha256 cellar: :any_skip_relocation, sonoma: "fc5910550109056f6577f71aca02a0277c1865fb46d724e3e86366ed4c6f59ea"

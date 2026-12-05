@@ -16,12 +16,9 @@ class Miniupnpc < Formula
   end
 
   bottle do
-    manifest_sha256 "50e704db0d0da393ede94e28f4c74a036d77ad8fde1ffc3d058176ec226981e8"
-    sha256 cellar: :any, arm64_golden_gate: "0d7e9b9f0e5f0a30040ab7181f97e04644db48b378c717c88cee30e7ce1872bd"
-    sha256 cellar: :any, arm64_tahoe:       "159eb8471db7c3375b6670364111bcc21ad10f92d53b57eac77b0bb29ed6099f"
-    sha256 cellar: :any, arm64_sequoia:     "0d558e5433fcfdd53179c65082a62ba42abaa55b6589f76bb553e3927e6fba42"
-    sha256 cellar: :any, arm64_linux:       "1ba898dfa2c2a94ef77b0f6aac40f6ca87c7441fcaa269504681e04c3a2f8f89"
-    sha256 cellar: :any, x86_64_linux:      "51522e207314a8b2de82aeec4d4d929328247436c49aea8b28497233d7900fe1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/miniupnpc-2.3.5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "d844da17769bb0697bf43ac816a41436f17b4489298ff6a413badd3e0879268e"
   end
 
   deny_network_access!

@@ -18,12 +18,9 @@ class SpirvCross < Formula
   end
 
   bottle do
-    manifest_sha256 "4e4fb0159cf631e1692cff7f12dd400c0fe0fa31b058ea29057270501184ef9b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a62dcfc77bfc53b7c3801a3360591ce39cca2f8f417fe4a5f60f6bca698a455e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fbe28d5e8ec2373465870ee42a0c3ee145390748559a0542ddda8e6dd15d0555"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3bd332f91d03227a11522d36e33c58736ddae7fff83db42d838ad3181a447eda"
-    sha256 cellar: :any,                 arm64_linux:       "33a355d78320baf50422bea5c516713bfc882c3180ae929d276fafcbde0e02e2"
-    sha256 cellar: :any,                 x86_64_linux:      "f54eca64170f7c3e79511286405e6ba26b8d4ff23d496c5472773ee8cd74bb5d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/spirv-cross-1.4.363.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "65df0ec3d7b7fd12c89aae080141238080a45833fb4cf28e17a82ebc6a1c63b9"
   end
 
   depends_on "cmake" => :build

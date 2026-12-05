@@ -7,12 +7,9 @@ class Gcx < Formula
   head "https://github.com/grafana/gcx.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3f467de019cf7fb221e1bb0d02caecc7aabeeb8e0666e7bfcd0768916ac6ee90"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ca979433d465b22e5627c157b2a347514eb74064692908310c6d386bd2a45e8b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a847046488420b803eb018eb605ae1b93211b1e38b10d7e3c1361bc22299b84d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b84beb591f5a8e47acdf10759f35cb8235fd61c76196ab21e9a3fcec3f63ef31"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a52f9e9ec772efed6b76c563df823d59e5d97498aadc6e5ea5e5bd17ef395f71"
-    sha256 cellar: :any,                 x86_64_linux:      "f14960bda5105e9dc40b042c08dd8f79a7f38e0e7cb34f124cfdb8143a2f2177"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gcx-1.9.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "7261878e9905d78062a8e541b8fe352fbf1bc0afa40d35d3bb127d7795fb6c19"
   end
 
   depends_on "go" => :build

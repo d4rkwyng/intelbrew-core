@@ -1,8 +1,8 @@
 class Pango < Formula
   desc "Framework for layout and rendering of i18n text"
   homepage "https://www.gtk.org/docs/architecture/pango"
-  url "https://download.gnome.org/sources/pango/1.58/pango-1.58.2.tar.xz"
-  sha256 "342385b6ca3b7c73455d7c80a13b7dbe4489e00bc3bd4c5bd6ed4dce421e374a"
+  url "https://download.gnome.org/sources/pango/1.58/pango-1.58.3.tar.xz"
+  sha256 "bab2411e28bfa926997be9846761ca67f6eb333f57d3bd6ef27fc576f9a38aac"
   license "LGPL-2.0-or-later"
   compatibility_version 1
   head "https://gitlab.gnome.org/GNOME/pango.git", branch: "main"
@@ -16,9 +16,8 @@ class Pango < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pango-1.58.2"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "2bc8028ee4ab68b3680aeab50c718cb4b3293a3f98b0c4ddc1677ba00cf4b48e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pango-1.58.3"
+    sha256 cellar: :any, sonoma: "944b738de6c23f9340f7511c8c4fe9ca3a3e61f184c0ccdcd95050ac580bfbf7"
   end
 
   depends_on "gobject-introspection" => :build

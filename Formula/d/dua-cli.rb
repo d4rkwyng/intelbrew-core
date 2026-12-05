@@ -1,8 +1,8 @@
 class DuaCli < Formula
   desc "View disk space usage and delete unwanted data, fast"
   homepage "https://lib.rs/crates/dua-cli"
-  url "https://github.com/Byron/dua-cli/archive/refs/tags/v3.1.0.tar.gz"
-  sha256 "6ec2375fe0fbddacb464215a7029bbe9898c6b78ae182229660e3c3c729a6966"
+  url "https://github.com/Byron/dua-cli/archive/refs/tags/v3.1.1.tar.gz"
+  sha256 "772c589e0c7b016446b2261849d4b9d629197bd37193d2ca62935f145a54143a"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,8 @@ class DuaCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dua-cli-3.1.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "d9c7f4178dfba35cf35a5bc84d09e189d3b637888a06d897feb94da77fd47be4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dua-cli-3.1.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "96c0a2a39cde5a6389246cc90e4695fefa7d9b80e399cccccb1fb7c08263a94b"
   end
 
   depends_on "rust" => :build

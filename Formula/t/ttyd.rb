@@ -9,12 +9,9 @@ class Ttyd < Formula
   head "https://github.com/tsl0922/ttyd.git", branch: "main"
 
   bottle do
-    manifest_sha256 "55da807db1d0f21feeb585598f3b97607ac5f9e8f609919d154f05e9bfad7312"
-    sha256 arm64_golden_gate: "c12c23ab10ea0ca8de625359fba6964aed32f2c67b3794459a68e83984dd106f"
-    sha256 arm64_tahoe:       "cea9d6cddc179d6219e21ed19dddf4b6c51895696e957999c5655c6f40a9fdf1"
-    sha256 arm64_sequoia:     "e074e9140fe2e77d597dfb53b841e0c49aa9e48b9f168ac6e9f69ab17f2f9f5f"
-    sha256 arm64_linux:       "b2c46232a6a319ba24099a4cb38cd895681fa13204f5d06ff636d73c416da23f"
-    sha256 x86_64_linux:      "a646eda3acd22047ed2b590c12b8977f027b10ae6e07c15e305757abd19187d5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ttyd-1.7.7_15"
+    rebuild 1
+    sha256 sonoma: "1d1296826ecba43a87d6173f82b8f6886fb25bbe70123bc6218eb726933b94da"
   end
 
   depends_on "cmake" => :build

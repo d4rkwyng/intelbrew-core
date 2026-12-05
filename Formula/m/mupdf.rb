@@ -13,12 +13,9 @@ class Mupdf < Formula
   end
 
   bottle do
-    manifest_sha256 "a96537f85740200d4477597d8824c2c6c51678c8b0000d0dff15b42684de27b8"
-    sha256 cellar: :any, arm64_golden_gate: "9f468890b31b6d70ec1731d8101cb8bd70ef55d4e85dd586a8a9f4fbe5e42633"
-    sha256 cellar: :any, arm64_tahoe:       "c20b39c28ced27d53b3452884faabacba4f85353d084a284e77aebc61d73ac1e"
-    sha256 cellar: :any, arm64_sequoia:     "aafde4689f6b40e1ac44bb3386e71f020f124df5e12acde49db33041cbb49a54"
-    sha256 cellar: :any, arm64_linux:       "bf9ee4e349ed07d425ef5d707f28d691b96f0a15078abeddcb7fd919a2451f62"
-    sha256 cellar: :any, x86_64_linux:      "36cba2dc8f8cca7d1ead4d98aa0ba2474e763cc84d5c2544323c686ac954ecc6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mupdf-1.28.7"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "1563c118531fde77a843eb5a701f4998e62a84a554328183f33d17c86bff779e"
   end
 
   depends_on "llvm@21" => :build # Clang 22+ issue: https://bugs.ghostscript.com/show_bug.cgi?id=709448

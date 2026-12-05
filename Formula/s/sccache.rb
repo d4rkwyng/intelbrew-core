@@ -1,8 +1,8 @@
 class Sccache < Formula
   desc "Used as a compiler wrapper and avoids compilation when possible"
   homepage "https://github.com/mozilla/sccache"
-  url "https://github.com/mozilla/sccache/archive/refs/tags/v0.20.1.tar.gz"
-  sha256 "1568b19b3e9bcf911986670dbf92264100974319ddde0b1ccaeecfa82b953632"
+  url "https://github.com/mozilla/sccache/archive/refs/tags/v0.21.0.tar.gz"
+  sha256 "9c4e1b4f0da88a35b4018141d8331535b538a662027d8138b39d1f8099df7027"
   license "Apache-2.0"
   head "https://github.com/mozilla/sccache.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Sccache < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sccache-0.20.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "33b3943e2ffcc90b96c3732362b8ec275b6c0f1f621440789f873142e6394373"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sccache-0.21.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "54e34f4e9279bf7efb59e31a2b22173ae2b96d4df7b20362aff935a836282cf1"
   end
 
   depends_on "pkgconf" => :build

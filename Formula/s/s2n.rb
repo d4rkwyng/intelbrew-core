@@ -1,8 +1,8 @@
 class S2n < Formula
   desc "Implementation of the TLS/SSL protocols"
   homepage "https://aws.github.io/s2n-tls/usage-guide/"
-  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.14.tar.gz"
-  sha256 "8a8b87b890de23c980aa31925241b52ee3fa49167f7c72bd6762e5d43d5fa892"
+  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.15.tar.gz"
+  sha256 "8d93bfed9299d912b9b3720336782d60ec0f96949f9664bc4da527756f740bb3"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/aws/s2n-tls.git", branch: "main"
@@ -13,8 +13,8 @@ class S2n < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/s2n-1.7.14"
-    sha256 cellar: :any, sonoma: "82a7bbd04f6ae56ec3b8100fe72acb43a02b23f17ea379ff7b10161ad0e7da26"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/s2n-1.7.15"
+    sha256 cellar: :any, sonoma: "f2324c6eab627aae4366e97200bc1f71bc914b292916a03171b343dd8b68cf0d"
   end
 
   depends_on "cmake" => :build
