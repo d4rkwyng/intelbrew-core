@@ -8,12 +8,9 @@ class Groff < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "f53a60948b51e757d658ea3e5d790f219184ff76f7941833213debdbdebf212b"
-    sha256 arm64_golden_gate: "ea2d8950c93c1e203086905878ff6f277e8faaf4fa45e4da82e98d7b8d16d492"
-    sha256 arm64_tahoe:       "68e14746516c3e7381cf92b3b3402421c407ae552cfacfa97953921343c5d91d"
-    sha256 arm64_sequoia:     "831040cedb3140fd0293677be39198e162211db7bc40aeae5c8b9844b9f756d0"
-    sha256 arm64_linux:       "a267648fd295b705e90feffa7803e91953c976c791d2c8fadb0e22181bf31fd0"
-    sha256 x86_64_linux:      "c62748d70e2c9565f1b41388308ae80e823d6b1ffe493220b07548c3859a6e67"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/groff-1.25.0"
+    rebuild 1
+    sha256 sonoma: "844bf6bf495db399e2818f2b84168ced4bd24071bf5bbcd1919d969fb397df4b"
   end
 
   depends_on "pkgconf" => :build

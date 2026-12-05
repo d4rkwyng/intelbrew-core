@@ -7,12 +7,9 @@ class Tfmigrate < Formula
   head "https://github.com/minamijoyo/tfmigrate.git", branch: "master"
 
   bottle do
-    manifest_sha256 "79deaa17fd4537937f0a908ba1aa3e53e3d2b03a6d5ae8edeb948f32d019090c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fcdf0d825c18afec4c69ee35b9eb3c703bb94fa42f330ebf1f918d154bd6eedd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fcdf0d825c18afec4c69ee35b9eb3c703bb94fa42f330ebf1f918d154bd6eedd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fcdf0d825c18afec4c69ee35b9eb3c703bb94fa42f330ebf1f918d154bd6eedd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a6124225b046f4f93b341eed5dbd25e75046f8191cd69d9d20838bd407d54c8c"
-    sha256 cellar: :any,                 x86_64_linux:      "e4f8c139e611603338636066dc8c63ab5169c835c15ccbebb12efcf92f38a5b1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tfmigrate-0.4.6"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "72d43c1bb6dfe85c59c04ec851f34c89e82b2c025c94363179adf36e80435259"
   end
 
   depends_on "go" => :build

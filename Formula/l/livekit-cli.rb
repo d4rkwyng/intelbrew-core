@@ -13,8 +13,8 @@ class LivekitCli < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/livekit-cli-2.20.2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d3116ffd4848739174ad442e9227d959ddb9ad0082e137dadf5f95f555fcc682"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "6c0956a8fcee1adec3fbfc801ab5d77e2a5c5141396708bc15b1fd794dfb202f"
   end
 
   depends_on "go" => :build
@@ -30,8 +30,6 @@ class LivekitCli < Formula
   def install
     ENV["CGO_ENABLED"] = "1"
     system "go", "build", *std_go_args(tags: "portaudio_system", output: bin/"lk"), "./cmd/lk"
-
-    bin.install_symlink "lk" => "livekit-cli"
 
     bash_completion.install "autocomplete/bash_autocomplete" => "lk"
     zsh_completion.install "autocomplete/zsh_autocomplete" => "_lk"

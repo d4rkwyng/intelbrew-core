@@ -10,12 +10,9 @@ class Repo < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "4831cbeb31a51c60fd8ba6d2eb74f2108a1c2e384cc467ce9526024d7bf9daf5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2f7bc41ee0fb39a970d59309859847a3d9a45b826fb678bb5884e1083df0e906"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2f7bc41ee0fb39a970d59309859847a3d9a45b826fb678bb5884e1083df0e906"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2f7bc41ee0fb39a970d59309859847a3d9a45b826fb678bb5884e1083df0e906"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "73698f0c246d724491ca99f15d4d4e52ecae81d67567bb01d355732108220e00"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "73698f0c246d724491ca99f15d4d4e52ecae81d67567bb01d355732108220e00"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/repo-2.74.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "2342aa0b4f11de0b363aae0899e59b21bdc39d70a6d8dfe06b5b3f0c6759fae3"
   end
 
   uses_from_macos "python"

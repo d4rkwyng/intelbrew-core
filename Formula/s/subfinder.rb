@@ -7,12 +7,9 @@ class Subfinder < Formula
   head "https://github.com/projectdiscovery/subfinder.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "8d1bd7723b616dcad69cd3654cb1dff34135c735d995e6d44e2b401d4d9baa13"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a4756202a9368f5dddaf42f745805abf4aeb518114d04995dacb000b869611d1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "64c7eaaff7b8189c5d902f902a46a11fb34863422596d3cf97738b8ce2f02038"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cdfe1219db008f349083ea0dd9137270aa420fbbc67ac7bf3c74f78482e0afc0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "024d4395e47a92a8c137edfdad1d0dd6219a3aa37f3879a0ee3c6a275b01887a"
-    sha256 cellar: :any,                 x86_64_linux:      "c24d5c7cb5a6a93b321f0c97581cca30e4ef27b49dd879b3021a14de263726cf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/subfinder-2.17.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "db143eb2414abceaa2824186deb04477b13640a76d28dc7de5413a5d0491a5f2"
   end
 
   depends_on "go" => :build

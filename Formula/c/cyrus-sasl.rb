@@ -9,12 +9,9 @@ class CyrusSasl < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "82720433564b45d3a15866f041fea2c64b763d29a37ae7b5d41cda3160b374c0"
-    sha256 arm64_golden_gate: "244e8389554db8ee28e01455456a62e72e18f006430ad95536609a1db4fcd090"
-    sha256 arm64_tahoe:       "f852e28532a0e63209f6704134adf775f2df531753d507ab4c9e2babe6543a3c"
-    sha256 arm64_sequoia:     "16e3956c0ff2617a467953aa8591b55cee40c0285d3a3fa59ce0d439c471ba58"
-    sha256 arm64_linux:       "ac7aaa2c5a23febd8db9e9585a0ef9e828fcf5cd508320c3d741a6240ddcbefc"
-    sha256 x86_64_linux:      "c79e51a24f74445d5ffd93ef531ddf9b86b97ba3ad756c7c9a59a11408aaf5ce"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cyrus-sasl-2.1.28_4"
+    rebuild 1
+    sha256 sonoma: "22fb04ffb7a288cd45d503c2c8452a2f76500d2645dc29af65c65238b6bb6062"
   end
 
   head do

@@ -14,12 +14,9 @@ class Kubescape < Formula
   end
 
   bottle do
-    manifest_sha256 "3b6f08bddede9771475a063bc838f13760e66bd7a3f8d72a1793d16fc765ede9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "98f40da9781e119fe779810a0e93b0c4bc0b3bb758eab75bbd38b2f897a1b51f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2917b68fac65ef3001948b79fd36501019824d0a8ae891e0d0350fd8ee6ec4c4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "39e3f78e2c0d4e688454962d26b27bb45908234a591ec5dd59ae03d5da9a2fe8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ca79c323111aab8455bc30f813f30964f05bab316a7d9802d6af62b431750fda"
-    sha256 cellar: :any,                 x86_64_linux:      "ac44f267498062340b0159ccf1d2017710fd21a9d906f36d5efc5df6350e69a1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kubescape-4.0.21"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "2cebc5234ac5ce2ab09e3052fb8a05574c35ca4b54cf18d60fd92e2f605a6ff4"
   end
 
   depends_on "go" => :build

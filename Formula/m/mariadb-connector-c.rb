@@ -26,12 +26,9 @@ class MariadbConnectorC < Formula
   end
 
   bottle do
-    manifest_sha256 "42221b5441a0614f2748e003fa21a9438cefa0cc2a61a8324d8eaf60f393a2a6"
-    sha256 arm64_golden_gate: "ddf397ca3f6fc16c8a0e2e07327de560a767712afdd3e95e0b08cde122580347"
-    sha256 arm64_tahoe:       "87595e0874db22f73ce3851878ef6a1b1c245329483ab62bfea941192effefaf"
-    sha256 arm64_sequoia:     "17f850c2acfc88296813e47293805498c8138f9bc1bb2d8818602619445cf674"
-    sha256 arm64_linux:       "bd5e3301918492e473d4210569792505e8e22b47c7df86e7883a3edd209fe4ff"
-    sha256 x86_64_linux:      "8589a8b0b96508903ecb3f5b95cbc6a59353a9d1c80a1b9274ba5dc8b1adb450"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mariadb-connector-c-3.4.11_1"
+    rebuild 1
+    sha256 sonoma: "5c29683ef14f23f5a6f0167d647a1a9a960cc37ce61e87bb2886f8a86671b7fe"
   end
 
   keg_only "it conflicts with mariadb"

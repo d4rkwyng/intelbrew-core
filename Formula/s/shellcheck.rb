@@ -12,9 +12,9 @@ class Shellcheck < Formula
     sha256 cellar: :any, sonoma: "6f11284946b75748cd6e0957b12df58fd9b4c65eca8fa386ad9f3d0e354a3f81"
   end
 
-  depends_on "cabal-install" => :build
-  depends_on "ghc" => :build
-  depends_on "pandoc" => :build
+  depends_on "cabal-install" => [:build, :no_linkage]
+  depends_on "ghc" => [:build, :no_linkage]
+  depends_on "pandoc" => [:build, :no_linkage]
   depends_on "gmp"
 
   uses_from_macos "libffi"

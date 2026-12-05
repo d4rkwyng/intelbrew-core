@@ -7,12 +7,9 @@ class Woff2 < Formula
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "bb61e19eff57083dede561511b7fe27f4367a34d9cc9cadbba5bdf9b1891e6e2"
-    sha256 cellar: :any, arm64_golden_gate: "c72c8afb883533fa8fef8935718644e1b1e98f862e85bf825854794a2fa4c7d8"
-    sha256 cellar: :any, arm64_tahoe:       "d49490d725f628777be566ca7b21049a4e1f42adf56eb9a5c7881938befa288d"
-    sha256 cellar: :any, arm64_sequoia:     "2f09668d21d91122f2acbfeb7df5b781e15f57c085f0da6ffcb0de6d32e700f6"
-    sha256 cellar: :any, arm64_linux:       "b84c34c0df514ef91cc8230355a00547c38ebb3db29cf5c1da15067e54b6bb74"
-    sha256 cellar: :any, x86_64_linux:      "cbe5b8f1ca5b9787ad499523e66c3f10d912fa305aba0020718b45ac947e21f3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/woff2-1.0.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "9729d34c721c7b93a19278dea89359aad447aea2c0a8e6b06263ef55e9547ea4"
   end
 
   depends_on "cmake" => :build

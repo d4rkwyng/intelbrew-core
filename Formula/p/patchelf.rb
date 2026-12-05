@@ -12,12 +12,9 @@ class Patchelf < Formula
   end
 
   bottle do
-    manifest_sha256 "4f63fbc71f59e772ce2f9379a95d85bd6f5b505a36e5fb2e803d733a6dcfd701"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8f785866740a9c4010ce961214e5fd8734be9369d06d1282adb75da699322799"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f5adbf0b87fc96a767414bbed42dd2dac926d6a6340a9148f50835ba727b6660"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ce4c7e8ae70eb6dca9823a6682be92d3a9caa5d9f0a105991e021b00092f553a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "94c77e6b38123091609f83bdc2d47533335c915d31d935f44c18a85ef7208bab"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6cc97c2a1de234017bcd54cb3d12ae95b36e3b5be9a0dfb6b5b276879ca7d9cc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/patchelf-0.19.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "444bd5580b5e7536478d1bdd5b01b8340245f901fd383f3403108b9cfda72bca"
   end
 
   head do
