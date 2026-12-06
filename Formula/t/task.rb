@@ -13,12 +13,9 @@ class Task < Formula
   end
 
   bottle do
-    manifest_sha256 "4cf4bc4fe04f37362260c79feb77d96bbffea86388a44d1c8c0a49cb5e067196"
-    sha256 arm64_golden_gate: "f4468b0306e1c9d46b866f2e17d7aa52c1a23862052a7bce8ff8f7e734cec4c4"
-    sha256 arm64_tahoe:       "a421f78fdbc6aa60fd93478e05d43d611b58fcfc5a21b701bb3867a91ef3ef7a"
-    sha256 arm64_sequoia:     "088c6c5d85755ff6356726ba2400b72e20c0bc27dd8d46ff20f082397dff2010"
-    sha256 arm64_linux:       "4c5c98cb80620e466dc2190ed9ca10d0131546976b190adc6822c7748fcc5d23"
-    sha256 x86_64_linux:      "6121a4b57df4034801e45b6bcc2ccfcf8a987e8f143054fa0b2008ed0c9b585a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/task-3.6.0"
+    rebuild 1
+    sha256 sonoma: "cdf004daa64009a9932c9eb06af601e23debbc4db20974ac05bf024f05ecad4b"
   end
 
   depends_on "cmake" => :build

@@ -4,7 +4,7 @@ class Micromamba < Formula
   url "https://github.com/mamba-org/mamba/archive/refs/tags/2.10.0.tar.gz"
   sha256 "396cf6c08f16ecbc0a98b45a3f14469911aa2f6dda9c3b4ca98d010cea017835"
   license "BSD-3-Clause"
-  revision 4
+  revision 5
   compatibility_version 1
   head "https://github.com/mamba-org/mamba.git", branch: "main"
 
@@ -16,9 +16,8 @@ class Micromamba < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/micromamba-2.10.0_4"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "f10e6e172cfe19a231047271b0c5b65eae5fa534f41d4356c3e79902653e1a23"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/micromamba-2.10.0_5"
+    sha256 cellar: :any, sonoma: "4cb1d79fec0395f440268dc604342f4297a0bd57fe79e02855b2a86e708733d4"
   end
 
   depends_on "cli11" => :build

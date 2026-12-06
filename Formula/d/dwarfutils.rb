@@ -1,8 +1,8 @@
 class Dwarfutils < Formula
   desc "Dump and produce DWARF debug information in ELF objects"
   homepage "https://www.prevanders.net/dwarf.html"
-  url "https://www.prevanders.net/libdwarf-2.3.3.tar.xz"
-  sha256 "bde13d1c49be6f2467326a6e0b3919247471455d16eefc3c6be26c7d4baca36a"
+  url "https://www.prevanders.net/libdwarf-2.3.4.tar.xz"
+  sha256 "099e338ee44e4e34817c8ecce5a88c591dc03a60abeb86f9180f0b89357821a8"
   license all_of: ["BSD-2-Clause", "LGPL-2.1-or-later", "GPL-2.0-or-later"]
   version_scheme 1
   compatibility_version 1
@@ -13,9 +13,8 @@ class Dwarfutils < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dwarfutils-2.3.3"
-    rebuild 2
-    sha256 sonoma: "b5c59c71ed8f93317617707af6d1ad9e28ae8717fa618dfff7560b2597edd08d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dwarfutils-2.3.4"
+    sha256 sonoma: "a24810cb67c2d87efb60d9f6acff5606e06ec83fb562d07a824f919399895cc6"
   end
 
   head do

@@ -1,8 +1,8 @@
 class Mole < Formula
   desc "Deep clean and optimize your Mac"
   homepage "https://mole.fit"
-  url "https://github.com/tw93/Mole/archive/refs/tags/V1.75.0.tar.gz"
-  sha256 "120a3ebaf9102a64c1ae12ee1fd3bac34db2b6380ac58993dafb2c18c5862594"
+  url "https://github.com/tw93/Mole/archive/refs/tags/V1.76.0.tar.gz"
+  sha256 "a16274ee1bdcc2f62150fd40a41c5bde32780c9070231ed57348b48fb2039301"
   license "GPL-3.0-or-later"
   head "https://github.com/tw93/Mole.git", branch: "main"
 
@@ -15,11 +15,11 @@ class Mole < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mole-1.75.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "71ef67612014fbce07f00b1219b913301554a37eb220262929657c0c7d5aa385"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mole-1.76.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "e3ba9b5976586470b8e5e8f12b701c31bb39d9d4659f22b691a51202b0f2f9f2"
   end
 
-  depends_on "go" => [:build, :no_linkage]
+  depends_on "go" => :build
   depends_on :macos
 
   deny_network_access!

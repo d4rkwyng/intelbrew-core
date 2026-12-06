@@ -14,12 +14,9 @@ class Openimageio < Formula
   end
 
   bottle do
-    manifest_sha256 "cb6885c69405da4950810cb1d33e9c2462f5a9332e72584369289f5020d18654"
-    sha256 cellar: :any, arm64_golden_gate: "2dda99e3e0ed9a5830e5d7deff57cadad5cf2c7d6d85aa0a7172df00ca995cd5"
-    sha256 cellar: :any, arm64_tahoe:       "47532d60bdfdd913d7d58cc2d095efba50966da16bdb91b55756ea99acfa1623"
-    sha256 cellar: :any, arm64_sequoia:     "be5b75f3a463949a1ab091d6d63d12d4758fdde25a206dfec6d1dc716597c174"
-    sha256 cellar: :any, arm64_linux:       "0e9a3108b58b1a41f06ba9025b82d3e0ee13bd4bfb3fa219c2b1d57de77248ae"
-    sha256 cellar: :any, x86_64_linux:      "7c7b969786b99f0a503676d97795eab5c09a04e79623be4cf5e994309b3f518a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openimageio-3.2.3.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "1b68fdca802e74e0b02c0f023b7015c3daae2c3f88755fc02b7ff9f7581dd80f"
   end
 
   depends_on "cmake" => :build

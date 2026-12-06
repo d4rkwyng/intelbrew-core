@@ -4,6 +4,7 @@ class Lldb < Formula
   url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz"
   sha256 "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
   license "Apache-2.0" => { with: "LLVM-exception" }
+  revision 1
   compatibility_version 1
   head "https://github.com/llvm/llvm-project.git", branch: "main"
 
@@ -12,9 +13,8 @@ class Lldb < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lldb-23.1.7"
-    rebuild 1
-    sha256 sonoma: "6bda2239b15425a33b6ddb6fd52060f508cb060500c57f49193c3a187ec0a6df"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lldb-23.1.7_1"
+    sha256 sonoma: "af5eb411dc91004ab9f6aed42dbb2e5e90e9d6863095200f5baf7a8eca09b56c"
   end
 
   keg_only :provided_by_macos

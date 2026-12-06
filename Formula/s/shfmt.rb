@@ -12,7 +12,7 @@ class Shfmt < Formula
     sha256 cellar: :any_skip_relocation, sonoma: "c67c2610cc605df3947f1985bb995ec8b2cc01792b17d979bd23f6693a9c28c0"
   end
 
-  depends_on "go" => [:build, :no_linkage]
+  depends_on "go" => :build
   depends_on "scdoc" => :build
 
   deny_network_access!

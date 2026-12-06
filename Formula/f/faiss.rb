@@ -12,12 +12,9 @@ class Faiss < Formula
   end
 
   bottle do
-    manifest_sha256 "f32a6691cfa925700b799195bb2093acdb50229bf59e9bd2f73ee4610ba642ed"
-    sha256 cellar: :any, arm64_golden_gate: "9bce01ac6c21d21034e18e154bdf3974526278688a8e559a86adfc53a5f501b3"
-    sha256 cellar: :any, arm64_tahoe:       "1367eeb32f06b5b35f5624fa54b55aae1d41129922c0fbf1871c5d61d32ec9a0"
-    sha256 cellar: :any, arm64_sequoia:     "fd420265628ffcac1d9d081472fcadc67512eeeb6f5166205d29eae4e7d85ff2"
-    sha256 cellar: :any, arm64_linux:       "8c35b884b3c34b05d5df511d04ffcb5316c4d556ad16ab22b2e30195df5a7544"
-    sha256 cellar: :any, x86_64_linux:      "b784887888fdd32a355599b49abd0d4e00d210537f1f137a435ba4bd16801caf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/faiss-1.16.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "66fc115007379b76aba005929de8b3b54449cf084adee88188efe12e3155c930"
   end
 
   depends_on "cmake" => :build

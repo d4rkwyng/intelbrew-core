@@ -7,12 +7,9 @@ class GoParquetTools < Formula
   head "https://github.com/hangxie/parquet-tools.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4a32a71637e5d9db3db0022241ffd94f956cfb9f196e1bb1b4dbad6abc3c7697"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0627a2e61541b059bd596866f1d23b2d09749009d9387b9d9f5ea6379f9af18d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0627a2e61541b059bd596866f1d23b2d09749009d9387b9d9f5ea6379f9af18d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0627a2e61541b059bd596866f1d23b2d09749009d9387b9d9f5ea6379f9af18d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d9ecba6ffda1149aa0e9c3dc25fc6f867143884f072ee2a7dd4ef10603a38b88"
-    sha256 cellar: :any,                 x86_64_linux:      "e91dbcda97c6bbe48bd87572fcbcfcaa006c532efc3236e7ea96ead834901e8c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/go-parquet-tools-1.58.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0f4568d210674bef12e976c3e586db03c87f475fb1af7e464404ed8ea2d20f4d"
   end
 
   depends_on "go" => :build

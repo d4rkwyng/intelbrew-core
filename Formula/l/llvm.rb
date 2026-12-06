@@ -2,6 +2,7 @@ class Llvm < Formula
   desc "Next-gen compiler infrastructure"
   homepage "https://llvm.org/"
   license "Apache-2.0" => { with: "LLVM-exception" }
+  revision 1
   compatibility_version 2
   head "https://github.com/llvm/llvm-project.git", branch: "main"
 
@@ -23,8 +24,8 @@ class Llvm < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llvm-23.1.7"
-    sha256 cellar: :any, sonoma: "e0781d42dfb17a7e4d81b54c3684a56d76cb79154e703e3d496629ac26583e68"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llvm-23.1.7_1"
+    sha256 cellar: :any, sonoma: "a49c7928a4d7feca92999cdbddf92e2cff341961df48223352eac252353eacf5"
   end
 
   keg_only :provided_by_macos

@@ -11,13 +11,9 @@ class GitXet < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "60c8929b9a101af3675a711e64f0986b6ffeeba6715d1044ecc578ae56789fff"
-    sha256 cellar: :any, arm64_golden_gate: "00a4ff72f704f5acdf38b43eb14501d5bb7383f33523f582582a262a617220ef"
-    sha256 cellar: :any, arm64_tahoe:       "91b3c6e5e9ba6482d854737066467323555636a7604a7efb0653ea5cb28adfc1"
-    sha256 cellar: :any, arm64_sequoia:     "fd965e43ac38be4e2a6a5c11ef44ad2a825b4194336f4e2f64337a7996564049"
-    sha256 cellar: :any, arm64_linux:       "1e82e7d933142b32f569609d66d80f0d7500b781175a7b91dca9a4970889cecc"
-    sha256 cellar: :any, x86_64_linux:      "472b4c171be575980c172078675a14ebd2c440599e51659a18cec2b17d4ea90d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-xet-0.2.1"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "75927489b3ba46b4f0973c71c132f7ed3ac55f896261a6f6757d06dc77971e5e"
   end
 
   depends_on "pkgconf" => :build

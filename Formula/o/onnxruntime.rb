@@ -14,12 +14,9 @@ class Onnxruntime < Formula
   end
 
   bottle do
-    manifest_sha256 "e794c081758c9ea17ebab8fac481df17651275e013fce551e1243671b507adea"
-    sha256 cellar: :any, arm64_golden_gate: "756dbf106ccd54b45c01fe5f80458b949a5e8e1a036576447a9be0298db88bbb"
-    sha256 cellar: :any, arm64_tahoe:       "4d1a1a90456c57cb4ec6a8a2aabaef4ffe14995dde54de10a0c75e9ee21e0135"
-    sha256 cellar: :any, arm64_sequoia:     "5cea3fb7fbef84304e8cc945fc47914e9daadf79bd7dd397980b973e1960abb5"
-    sha256 cellar: :any, arm64_linux:       "d2e28a3de14cf34dffdc6a070ac6e8147f8824ab1cd71a23971bb9eb17704b0b"
-    sha256 cellar: :any, x86_64_linux:      "b97424995489b5279bd3480d5d72ac0e07f4a95817b189f4f0bd637adb479510"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnxruntime-1.32.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "9b51d5e2a709d26c542bcec7a835754b82a60bdd2583d52c2fe16c3c5f099365"
   end
 
   depends_on "boost" => :build

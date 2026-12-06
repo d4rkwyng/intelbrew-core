@@ -7,12 +7,9 @@ class Sslscan < Formula
   head "https://github.com/rbsec/sslscan.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ccf3020efdec59e3e379367167553bb812dceaf67a73681f7061cbb369234894"
-    sha256 cellar: :any, arm64_golden_gate: "5affa86ca299cf3baf966cd8db948146ab031aedec56d6602682be0714c8f862"
-    sha256 cellar: :any, arm64_tahoe:       "1876b6c059d4dbb162e7461215aaf849b1e9cd85d0fb27ddda329b5b1f345cf8"
-    sha256 cellar: :any, arm64_sequoia:     "96ed176e6d46c69085bb57badaf1eebb1cc19a4b4b60630e3965a2f8e578a2da"
-    sha256 cellar: :any, arm64_linux:       "c854adf8b2d6d4e822f5555bcc8aedf964d63c499b589ca722e17f2cb5db8dfd"
-    sha256 cellar: :any, x86_64_linux:      "1afed49f567a604c638cff4b9828570add06febe8305a924aa7e374ab00c9b00"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sslscan-2.2.4"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "ea633b5d6b90a11aaa8a41877129fb3616ea6707978837a69f3fa268e7dcb6e7"
   end
 
   depends_on "openssl@3" # TODO: OpenSSL 4 issue - https://github.com/rbsec/sslscan/issues/361

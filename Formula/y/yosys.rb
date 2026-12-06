@@ -8,12 +8,9 @@ class Yosys < Formula
   head "https://github.com/YosysHQ/yosys.git", branch: "main"
 
   bottle do
-    manifest_sha256 "9cc89bf41b6516278f1c9e4912d40a4358f37bfc5c1cdd55b27dbb825c6e773a"
-    sha256 arm64_golden_gate: "653a24453a8b9125c352ab55d14c1703b4210b1c2f29c94e7b871f7c06a2b07d"
-    sha256 arm64_tahoe:       "4032409cfb47e6d0d6b35eeb19a16c3d010797923a7a206d1ef30dd5df289ca3"
-    sha256 arm64_sequoia:     "033dd90b9d15446fdd177f848624309cd372e2f70862e45e7395274e7bccea66"
-    sha256 arm64_linux:       "d2cce338a3f6787e14f2691108ef038625a9b3f9e21fb72d2a6f58dd830449bf"
-    sha256 x86_64_linux:      "221ee545f384691d422c18e85ac7c740f4513359a0f2a1f65dd9905b50e9af41"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/yosys-0.71"
+    rebuild 1
+    sha256 sonoma: "511279679c8e1701bca057281bf223fbdfcf6829cc5b5c9752f918f224a840d1"
   end
 
   depends_on "bison" => :build

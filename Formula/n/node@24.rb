@@ -4,6 +4,7 @@ class NodeAT24 < Formula
   url "https://nodejs.org/dist/v24.23.0/node-v24.23.0.tar.xz"
   sha256 "762120ef4b869f99a4225f6b5c469a6f62e103569b4888ae0f56da82e14b404e"
   license "MIT"
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -12,9 +13,8 @@ class NodeAT24 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@24-24.23.0"
-    rebuild 1
-    sha256 sonoma: "f56de7d23fc6b698b96975eca09c833245c0ec2b4c38af04948eb2dceed43d0f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@24-24.23.0_1"
+    sha256 sonoma: "05f5b5e57693af74efc71449f3ca379c627de0039d953d3905bb201f329f3acd"
   end
 
   keg_only :versioned_formula

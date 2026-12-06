@@ -8,12 +8,9 @@ class Pylint < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    manifest_sha256 "fc94ce661ba74706a22720cf827a5650a23ef53cb06e1e64501e41b3e9335283"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9bab08beac5e6cda6f2964f54395cb10f5e0dcd415f9731c106e1666533d9509"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9bab08beac5e6cda6f2964f54395cb10f5e0dcd415f9731c106e1666533d9509"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9bab08beac5e6cda6f2964f54395cb10f5e0dcd415f9731c106e1666533d9509"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "034e9459077d09d1ddc0cc3b53123c3509cf2ba94746aa9d24cbf408ad32af54"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "034e9459077d09d1ddc0cc3b53123c3509cf2ba94746aa9d24cbf408ad32af54"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pylint-4.1.5"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "4c72329d348453e4d0072be205612c6ceb74b6be8f4863b63d9434f9ffbbb1ee"
   end
 
   depends_on "rust" => :build # for `isort`

@@ -7,12 +7,9 @@ class Sheldon < Formula
   head "https://github.com/rossmacarthur/sheldon.git", branch: "trunk"
 
   bottle do
-    manifest_sha256 "5ad7f7d6737b0fa7e0f995b6688b6c7253df913e1c29908f18334904325ccaad"
-    sha256 cellar: :any, arm64_golden_gate: "017709a7c956508c294ec350219f1011f36ec571f680a907a193d8121b21d41d"
-    sha256 cellar: :any, arm64_tahoe:       "18ab771fc9e241497734d50929ee2efb44f3d7b432dcb053f7c858f8d90a2b7d"
-    sha256 cellar: :any, arm64_sequoia:     "e6326b0108cb63f81ecb3ca6f763838101fc56f048538dbde7c4b7e694036a33"
-    sha256 cellar: :any, arm64_linux:       "982e0013f722a38d1808f95b548901040fa85931acb00e96b6c8f6c3e5f6ca1b"
-    sha256 cellar: :any, x86_64_linux:      "fcb2197587bc82de863e61763bc478a8d6053f824f75b8494642949488557fb3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sheldon-0.8.6"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "e433e9421236dede36e4583fbe0b572c98590466ed38f39b18a9682ba1746d9c"
   end
 
   depends_on "pkgconf" => :build

@@ -4,6 +4,7 @@ class Groonga < Formula
   url "https://github.com/groonga/groonga/releases/download/v16.1.8/groonga-16.1.8.tar.gz"
   sha256 "1aa4266e548fbafd65d5e481b6e536755c9ef48c8f6b6ed7240192edd015a0cb"
   license "LGPL-2.1-or-later"
+  revision 1
   compatibility_version 1
   head "https://github.com/groonga/groonga.git", branch: "main"
 
@@ -13,8 +14,8 @@ class Groonga < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/groonga-16.1.8"
-    sha256 sonoma: "ebc2fabd94c06aaba8b8df56382a4afc2db434659263b1842a7382a9ae8ead97"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/groonga-16.1.8_1"
+    sha256 sonoma: "ae6bebc93ec73075d9d1ef6f61f7507313506ba48a7075b9e14bdd1800c1947d"
   end
 
   depends_on "cmake" => :build
