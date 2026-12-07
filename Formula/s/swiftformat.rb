@@ -1,14 +1,14 @@
 class Swiftformat < Formula
   desc "Formatting tool for reformatting Swift code"
   homepage "https://github.com/nicklockwood/SwiftFormat"
-  url "https://github.com/nicklockwood/SwiftFormat/archive/refs/tags/0.64.7.tar.gz"
-  sha256 "1ab244207e2d15dbfbe61646be26513fa9060799792fb44ce0a180845fc8d971"
+  url "https://github.com/nicklockwood/SwiftFormat/archive/refs/tags/0.64.8.tar.gz"
+  sha256 "587b2d2eb33da484bc5d7649f5953bb622528bd3540e1aec84d4c19550617976"
   license "MIT"
   head "https://github.com/nicklockwood/SwiftFormat.git", branch: "develop"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/swiftformat-0.64.7"
-    sha256 cellar: :any_skip_relocation, sonoma: "4eb39db15becf533479d77dcfc1d041dac317647913e6f6465f85729f42035b6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/swiftformat-0.64.8"
+    sha256 cellar: :any_skip_relocation, sonoma: "14489af9c7794f144677bdb295542ad4864fec0330e7361ba240eb1bb9001609"
   end
 
   uses_from_macos "swift" => :build

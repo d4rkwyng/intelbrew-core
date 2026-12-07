@@ -2,8 +2,8 @@ class HelmAT3 < Formula
   desc "Kubernetes package manager"
   homepage "https://helm.sh/"
   url "https://github.com/helm/helm.git",
-      tag:      "v3.22.1",
-      revision: "d6c1a0e4027caa6abc7892e7ea9f0cda7447baa3"
+      tag:      "v3.22.2",
+      revision: "408a02119ceab973b89c93f17bd2b00400dc9ae5"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -13,9 +13,8 @@ class HelmAT3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/helm@3-3.22.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "dcda654b29e33f6ea21260aef8b52042685e7b84011f216090fd7ef15d7efd7a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/helm@3-3.22.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "2451a2e69bbfe6e1fdf6dc84ba63b85196e044f5c4cff5de5406cf84da84af13"
   end
 
   keg_only :versioned_formula

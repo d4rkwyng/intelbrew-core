@@ -17,13 +17,9 @@ class Julia < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "79413fb53d2bf76d7d33dfea09db633b662797976623a2659e861833294277ad"
-    sha256 cellar: :any, arm64_golden_gate: "a42109fc93eae5528c6d43177bbb452d0c0bb6d58c60521cfbe81bbd37192c84"
-    sha256 cellar: :any, arm64_tahoe:       "7e2b9925ba19c5aa80c7c698c19f613adf2e697cb7fc1d6c5d7c04acfe8e2dc2"
-    sha256 cellar: :any, arm64_sequoia:     "5d2b265e53d298c6ed6e0748cec21d73fe105b334d1854da25a7fbbadf8cebc3"
-    sha256 cellar: :any, arm64_linux:       "29f6c5af85601e1807bc1c8f3a7a85a9f97f0cca636b4a192bcdfb41b61f11cf"
-    sha256 cellar: :any, x86_64_linux:      "85ae6d9383dc2e8c972bf2b45211d52066122a53b276e1c8f84f53d8a48e43fc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/julia-1.13.4"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "99ec4449ee36e21c9d52f99499a58e9e64ca9bce92942fd14430fe3d71aaf27c"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM

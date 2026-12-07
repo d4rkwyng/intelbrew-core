@@ -1,8 +1,8 @@
 class Topgrade < Formula
   desc "Upgrade all the things"
   homepage "https://github.com/topgrade-rs/topgrade"
-  url "https://github.com/topgrade-rs/topgrade/archive/refs/tags/v17.17.0.tar.gz"
-  sha256 "098028f8ce381142d52aab7823c2a7d1ee208c11ae53bbc8b0bfc587d9813643"
+  url "https://github.com/topgrade-rs/topgrade/archive/refs/tags/v18.0.0.tar.gz"
+  sha256 "402d297a44b72b7d55e095df159386ece843751ff60168e141d839679c1de11e"
   license "GPL-3.0-or-later"
   head "https://github.com/topgrade-rs/topgrade.git", branch: "main"
 
@@ -14,8 +14,8 @@ class Topgrade < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/topgrade-17.17.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "9c5dd5f6b625cddbf93ea3fe40515c420c474951295fcaa76380a226a3ffa1a9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/topgrade-18.0.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "35337fba3df8fba42899b60d7c9147bb2454251753061d56b6bb3865993c3a01"
   end
 
   depends_on "rust" => :build

@@ -15,12 +15,9 @@ class Livekit < Formula
   end
 
   bottle do
-    manifest_sha256 "1766e951a9a97440e8cd18faeb5ea54e4672a67aefbe6f51b513ff0e9c1c6fbd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "daf3423e06b1ce7881dd4a9d476d4bfea72855bd235e2c8f8acb3160d10a4478"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ba586eebd42a04aa93caf13f2ec639226e7b7b80687ebe1a581d48a43714c339"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1268330c7264fcc1626f673f5abb8cb1a1691344ac171f1941014c45fe4da214"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "48d8393509b82aeb5155918242520140929733210f93a6b94eb297d051691f1a"
-    sha256 cellar: :any,                 x86_64_linux:      "c521d05c4efe11b138d35cbf609b900cc3a4d5e47d0729bee978c7004cdd7f40"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/livekit-1.13.11"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "630f9d6312f93d838def64024000f9df97935a4a5a537524a3d9dfb63eedee55"
   end
 
   depends_on "go" => :build

@@ -7,13 +7,9 @@ class Openlibm < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "c38091e2c33dbe85e22f86df23d3254620f04b5651a802c8fa03dade5c876c0b"
-    sha256 cellar: :any, arm64_golden_gate: "00ac0e24b2cebd94903caf33e0726cd32134bddd943b3412403f3b8e287bc91a"
-    sha256 cellar: :any, arm64_tahoe:       "609b5d04e458eefa10f8db06a8b93c4abe876ee8165b0ed3bc4e4917be80ee9a"
-    sha256 cellar: :any, arm64_sequoia:     "0af5df82bd1ba0f2aff8ab11de68706bc4c64a921625a1c5203361b332845293"
-    sha256 cellar: :any, arm64_sonoma:      "31a5803f82f0f0d07f241d39834e640dc0440bfececc0d58fe00ac45c9cd7d6c"
-    sha256 cellar: :any, arm64_linux:       "0dfb4f0544a19cbbfcf1f29fba79ee6103cd393810da14048188cf47ab075da2"
-    sha256 cellar: :any, x86_64_linux:      "4924638ac4d74c1e4717d843e6132ac4b37f3a88fcf99f9a5c2f79946b89e5b7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openlibm-0.8.8"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "d4621319d5e4f71be1fd0d3c0c1ca6fb7d65b284cb7b7c9475779481ef8fbd53"
   end
 
   def install

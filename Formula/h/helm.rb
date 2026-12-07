@@ -2,15 +2,15 @@ class Helm < Formula
   desc "Kubernetes package manager"
   homepage "https://helm.sh/"
   url "https://github.com/helm/helm.git",
-      tag:      "v4.3.2",
-      revision: "8346aaa55e7161f7c547212d0a87f01367976727"
+      tag:      "v4.3.3",
+      revision: "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/helm/helm.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/helm-4.3.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "28d60b75e6b5a25815e4dd3b076414ecaf117a54f3b7ffa2e29de3d8467c73f8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/helm-4.3.3"
+    sha256 cellar: :any_skip_relocation, sonoma: "4d1890ca0714255b81935879512c7841ce9414e02350adbc2a80129ed8765787"
   end
 
   depends_on "go" => :build

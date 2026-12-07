@@ -4,10 +4,10 @@ class Exiftool < Formula
   # Ensure release is tagged production before submitting.
   # https://exiftool.sourceforge.net/history.html
   # TODO: Upstream temporarily uses SourceForge due to issues with DreamHost. Check if they resolve this
-  url "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.65.tar.gz"
-  mirror "https://exiftool.org/Image-ExifTool-13.65.tar.gz"
-  mirror "https://cpan.metacpan.org/authors/id/E/EX/EXIFTOOL/Image-ExifTool-13.65.tar.gz"
-  sha256 "bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01"
+  url "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.66.tar.gz"
+  mirror "https://exiftool.org/Image-ExifTool-13.66.tar.gz"
+  mirror "https://cpan.metacpan.org/authors/id/E/EX/EXIFTOOL/Image-ExifTool-13.66.tar.gz"
+  sha256 "be9c8de50a16c122b19737d3793db9c4b8846aaaa6443f75ad358e3b405e3acc"
   license any_of: ["Artistic-1.0-Perl", "GPL-1.0-or-later"]
   compatibility_version 1
   head "https://git.code.sf.net/p/exiftool/code.git", branch: "master"
@@ -19,8 +19,8 @@ class Exiftool < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/exiftool-13.65"
-    sha256 cellar: :any, sonoma: "eca0d1a51f0c850a2ed31c77aeb89cff6b0760f77188fc6f059d2afc9c7ed2dd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/exiftool-13.66"
+    sha256 cellar: :any, sonoma: "b718054e113171d0701a14c3d6939748a409fef49cb0c9823e7d977f53904810"
   end
 
   depends_on "brotli"

@@ -14,12 +14,9 @@ class FfmpegAT7 < Formula
   end
 
   bottle do
-    manifest_sha256 "957ac450dcadef7c7ed29850f42e8f0f354a656dfe2be1a8a27b6d3808725c7c"
-    sha256 arm64_golden_gate: "0a265ad5f7b5401437e2b815a5b8e9a67c6d0d4b123b15bb39d71256671ea378"
-    sha256 arm64_tahoe:       "88ff4773065b2cd48429b8eb3cb3b1fd53a45b7e493fd60345c0d223e8466874"
-    sha256 arm64_sequoia:     "07e55eca027ca0d945c421c441b9416b2458328ae5fffc09200a849c6a77010d"
-    sha256 arm64_linux:       "3c7099706c7245a36c2e1f90280d53948094e651576a7aacc182370102380104"
-    sha256 x86_64_linux:      "5f143ed889df0f5e9f3b6d016a5f4e60a7c656a745bb982d341eab1528bd4994"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ffmpeg@7-7.1.6"
+    rebuild 1
+    sha256 sonoma: "d7b9a3579be3ea35ea7d8cab3a62e7e463a9b0114ba4e3d6d758130a7a8984b8"
   end
 
   keg_only :versioned_formula

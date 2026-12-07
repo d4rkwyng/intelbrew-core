@@ -27,13 +27,9 @@ class Stockfish < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "acf77f01044ab4163cbd6db7ab843e2d7e3c6c3cf7ef3773b9a22a7a51b4e3ba"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1d8feeb40839678eacfd6a8afbc6d1b077ae4f690c0266f772ad48660a4ea85f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ed9abf25a13559c8c171dd4956998da30e46be61c5eb1642f91686af8b7cf60e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17f082147af64d5b5f53cec7f368b39e2716cfe38556f890146510e2557e44ac"
-    sha256 cellar: :any,                 arm64_linux:       "beefac0079e9ac5bc76b3791f7c70a4ac5d6b8c2d8a06a60da37f4f21f335aed"
-    sha256 cellar: :any,                 x86_64_linux:      "fd5c4e86f30f72837e1a65b01cd40ca029a1ec3c6d849a89d772965fc4be11c5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/stockfish-19"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "42fcf5d0f36c67b483e89fd1e4b681277319aceee6bb0ea95d1ed39e92be190d"
   end
 
   deny_network_access!

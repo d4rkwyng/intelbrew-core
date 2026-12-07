@@ -1,15 +1,14 @@
 class Miller < Formula
   desc "Like sed, awk, cut, join & sort for name-indexed data such as CSV"
   homepage "https://github.com/johnkerl/miller"
-  url "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz"
-  sha256 "2c0ff011198f5a5a18bfa5b12d0858116bf1d4c20c3c905a2b829f18d19c0989"
+  url "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0.tar.gz"
+  sha256 "708dccaf6f4772f497888e2a1646fa337231aeaf0f922e6a5d7faf78bd504b60"
   license "BSD-2-Clause"
   head "https://github.com/johnkerl/miller.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/miller-6.23.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "dafccffd916ceb8c5dd6cd48e6eb510106b1c1a09ec3c7c29f86c785745d6e77"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/miller-6.24.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "3f4e9c80760ebb30e85b1a267fde31f06a15f850c2ede6bf6302064039216d47"
   end
 
   depends_on "go" => :build
