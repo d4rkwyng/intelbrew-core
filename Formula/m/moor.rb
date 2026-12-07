@@ -7,12 +7,9 @@ class Moor < Formula
   head "https://github.com/walles/moor.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a8a45ee2db088ef8fe2db2a928c5b5db375763fd69805331870aca2d5044592d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "364074128945b0e3fff3fd0f8ece94d99e836b28bef20b4fe065fd761d9ae250"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "55308c3e7251b92aa31d6360cad2d934239d5acbfe8b850fd11b9a3debe3e522"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/moor-2.19.9"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "e2c8d405491413605ee48fb0f000756c26475bc50a46bc641343764cac8d0808"
   end
 
   depends_on "go" => :build

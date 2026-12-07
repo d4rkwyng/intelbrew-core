@@ -8,12 +8,9 @@ class WakatimeCli < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "c924d5be248cb0f2d4766c5da3e54308224f3d87af20a6e5a8382ceac25d1119"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4b1ee21e0160316b220da54eb1bec3f47dfab8b4ead008557cadf1d5c2f19c73"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4b1ee21e0160316b220da54eb1bec3f47dfab8b4ead008557cadf1d5c2f19c73"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4b1ee21e0160316b220da54eb1bec3f47dfab8b4ead008557cadf1d5c2f19c73"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ecf45d475617ca5cb8bae36bf3d2de424c7e330f4a9935cbd8f49e679f4af942"
-    sha256 cellar: :any,                 x86_64_linux:      "7a9876760117a5115a6dcf058b34f1d6394927f8ac1ad4c101055b7996326ae1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wakatime-cli-2.28.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "aaec056c0a1eadc4474e9588d0fba02289cfb52a3273d8ad5dcfbbda00322cd6"
   end
 
   depends_on "go" => :build

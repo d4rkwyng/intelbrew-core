@@ -7,13 +7,9 @@ class Tea < Formula
   head "https://gitea.com/gitea/tea.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e67f9ec8ef0fe3f23408df2d3b6aa808d6f1653e85eb496f509f9d4f9ff2d1a3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "677a799772b1a4fbf7c2c226cdd42e7c9ab836b1cdeacdc32b266c15f44b70e5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "677a799772b1a4fbf7c2c226cdd42e7c9ab836b1cdeacdc32b266c15f44b70e5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "677a799772b1a4fbf7c2c226cdd42e7c9ab836b1cdeacdc32b266c15f44b70e5"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "677a799772b1a4fbf7c2c226cdd42e7c9ab836b1cdeacdc32b266c15f44b70e5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fcf3de9e67696dbcd4f9c2c4a51277e70bbc997c75d50c44faa0f507df1814fc"
-    sha256 cellar: :any,                 x86_64_linux:      "4c745d0d25e85a93f11252ec997fa4326c015813a678c4ddbb2ba81846f007d7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tea-0.16.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "b882ed6987573125ac86f3df202e8dbffe9ca2c085c7cce2593ad801f5ed451d"
   end
 
   depends_on "go" => :build

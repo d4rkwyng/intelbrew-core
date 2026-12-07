@@ -7,12 +7,9 @@ class Akamai < Formula
   head "https://github.com/akamai/cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7f770856b6972775bfda6da8c03bbeddea2bfff1cdeb1e3fd39dcca3c53cf95d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c359067b64ff126a1d8b136f6f348d53857c42e3570c972be87e5cd08b155af9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c359067b64ff126a1d8b136f6f348d53857c42e3570c972be87e5cd08b155af9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c359067b64ff126a1d8b136f6f348d53857c42e3570c972be87e5cd08b155af9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "383615d46ec13498b0732dd513b412121983bbd677ecc565740c3b1a3b4598d3"
-    sha256 cellar: :any,                 x86_64_linux:      "6c999d303372298ae485fff5c56d4b2e0bf4f196f44e98652a68da4f68f33715"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/akamai-2.0.6"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "fe3a87ba867c894a4600943fd21e101c469b9c88e5bc5d0f8d5f4fe4783339a6"
   end
 
   depends_on "go" => [:build, :test]

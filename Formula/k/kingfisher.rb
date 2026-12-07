@@ -7,12 +7,9 @@ class Kingfisher < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "a6c36b8d357660bccaa8c2beb3ff365d9db994d075cab73944c8f57bd36653c1"
-    sha256 cellar: :any, arm64_golden_gate: "3ff341205d3061f5d515edf8a69ee2a66360e1c21582c6a12f0557f0f219cf22"
-    sha256 cellar: :any, arm64_tahoe:       "a96cce444ed7d814adb381d7b839b71974ace60dbbbca0a26951d9d2d0e24af8"
-    sha256 cellar: :any, arm64_sequoia:     "fe5fb44e1a45dc5d366ff1bd69cf9bece6a739261b6bc9e2676e4ac283cfb142"
-    sha256 cellar: :any, arm64_linux:       "9c82dcb53e93c6e3c7092be271a63867c896d61c1083eff88275f43e2d361cea"
-    sha256 cellar: :any, x86_64_linux:      "c0c4ceccb1cb853eb4408162e809e8e5aea27eb18820b950d8dd03e827991597"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kingfisher-2.20.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "72f9dedae5ed70da7c0020fa03d6c0062646fc9e526388ea51e386a2e1435896"
   end
 
   depends_on "pkgconf" => :build

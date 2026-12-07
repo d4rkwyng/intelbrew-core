@@ -8,12 +8,9 @@ class Mmseqs2 < Formula
   head "https://github.com/soedinglab/MMseqs2.git", branch: "master"
 
   bottle do
-    manifest_sha256 "769dfbbe4e837405c778432819d2d90cf5a6c49ca3aea51bc84c8dc94ac12e50"
-    sha256 cellar: :any, arm64_golden_gate: "0a24675d526cd2c32b1308f7872c56aee60ab046128fb82da873afd76142c741"
-    sha256 cellar: :any, arm64_tahoe:       "e33fb37c717acc84d9e87afce3706f62c09a3003b320ace871ca2802895f8e23"
-    sha256 cellar: :any, arm64_sequoia:     "72e6dec3ff417b83bed14c0b2a395d0ff3b0105e8364bc279d87e00f4f13cfae"
-    sha256 cellar: :any, arm64_linux:       "2377220c3964c52375a2c7be8dee24c8da3bed63326927a1c7772a3893d049da"
-    sha256 cellar: :any, x86_64_linux:      "b312c5feb28653f8b851302add8d7d20ad504897fa07f79d1ff6e909f3a47637"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mmseqs2-20-ae60e"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c4c33ce6ff3156f9f13250c5037064a69660e4d0db02359bbef1d4a4a847de63"
   end
 
   depends_on "cmake" => [:build, :test]

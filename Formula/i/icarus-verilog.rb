@@ -16,13 +16,9 @@ class IcarusVerilog < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "cee5ca3af7c30cf36e730f9cb74853017f21a69459dd5249d7df8dfead656ba6"
-    sha256 arm64_golden_gate: "de6f721fcebd0ab67e29fc79de453070923656103260720973c96151de5f2d54"
-    sha256 arm64_tahoe:       "0c26b4d54f2a1264a7b9105345192f303ffaa79e7e164cf705baa3c2df275871"
-    sha256 arm64_sequoia:     "97e471a63c9695bdca2c6eee0926806c0fd145badb541b705f38431793de8b68"
-    sha256 arm64_linux:       "150345153865a080048abedf7de640c392375cb169a694a9fda7910133816e26"
-    sha256 x86_64_linux:      "d4c34b63ee3b8f2e6286fb71e4f4ba116e5d0e5142a0fdd499250a022607de3d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/icarus-verilog-13.0"
+    rebuild 2
+    sha256 sonoma: "7bf113d8dd8c2e75bc5ce146d005ac8f7ee63acda775f7a1b887bec3109a5685"
   end
 
   depends_on "autoconf" => :build

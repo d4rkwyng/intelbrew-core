@@ -9,12 +9,9 @@ class W3m < Formula
   head "https://git.sr.ht/~rkta/w3m", branch: "master"
 
   bottle do
-    manifest_sha256 "540746efd13e1307fa415c2ce7f112123fa89ebd316fe39f7cb668feaa382345"
-    sha256 arm64_golden_gate: "e6e1ef7d78315e84a9511f4cce13565b1871e9c8fa10b98d474ddf41414aced7"
-    sha256 arm64_tahoe:       "9bee09446ab7db97ed5d8ae4fc5e45f7c54b6b1a310b2ba1dd892eaa0abe6afc"
-    sha256 arm64_sequoia:     "7afe20edd0af171e1808170cf2c1203ed8c8723952ddc8a52e78e89c6d99715a"
-    sha256 arm64_linux:       "461e5b40f8ca09fd34e64acaf0f24c0891a800cd428a38a532ccb88c86dd207a"
-    sha256 x86_64_linux:      "e93e73210b7b2d44fbff89a9f2b6cce2dd72de64028a17cfcff0a4decc7845f1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/w3m-0.5.6_1"
+    rebuild 1
+    sha256 sonoma: "6051a91ff5f1eed1425b9580b01a688d7ef239c81eeb12c96199f7f0af977a98"
   end
 
   depends_on "gettext" => :build

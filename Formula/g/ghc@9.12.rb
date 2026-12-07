@@ -15,12 +15,9 @@ class GhcAT912 < Formula
   end
 
   bottle do
-    manifest_sha256 "e378576767a6b5152aed3e8765dff169a38eb9002b8be3285a2fb7f15b570fae"
-    sha256 cellar: :any, arm64_golden_gate: "e2c23f3f66da5105a223973127cccbc7c390026dd82f8a312aaad25916b3a48b"
-    sha256 cellar: :any, arm64_tahoe:       "b77c10e1ebf331a8a90c022f1eb3578c18c9f841fc736e47f50ca51f98da51b9"
-    sha256 cellar: :any, arm64_sequoia:     "1611dc3f9cfb311161482efad812660eda84fd14cf0c30e482c02c28730a0fe9"
-    sha256               arm64_linux:       "8629b6af9428b10fa30d79c772b4c8170e5f02c83448b8704d1b6ca8a199186c"
-    sha256               x86_64_linux:      "99e0f11fa78962b4003b2d55ce52fe5c54c15e102e4c811f78d15c0994e7f978"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ghc@9.12-9.12.4"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "7740ead24349b169ab02623249829d843a887a5aefb7d928313f47c0689ce52a"
   end
 
   keg_only :versioned_formula

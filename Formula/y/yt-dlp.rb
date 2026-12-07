@@ -9,12 +9,9 @@ class YtDlp < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "42e915623261aedf10097d5b8fe13f7a57be9545d38a0d9f52a1f6eb3a2f659a"
-    sha256 cellar: :any, arm64_golden_gate: "7eded12d706102028e0093d7a63137f66950ef5f88dd8cabc6bb0d9d0642b6ba"
-    sha256 cellar: :any, arm64_tahoe:       "1424f152e6e2600ef2875d6f2db466e00f61af0fe6357f6b3cdfa20080e5f54d"
-    sha256 cellar: :any, arm64_sequoia:     "cf5d41c0ff46be2fb59e2359d71123952b149a0d0a6f0b620904e7dc0a33942e"
-    sha256 cellar: :any, arm64_linux:       "f910663162f597a428108bb066ae61819c6a97c51fa9e890bb04359b75f528d4"
-    sha256 cellar: :any, x86_64_linux:      "2de60281f905df96740478d86f497a933faf9b2c07f5697a20b42e4d9a916ef6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/yt-dlp-2026.12.6"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "25832f2bb19758a6cad54cf3d33d988b9cad620262a699470a8e04ff9afc2496"
   end
 
   head do

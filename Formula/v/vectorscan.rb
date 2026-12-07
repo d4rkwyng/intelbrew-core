@@ -8,12 +8,9 @@ class Vectorscan < Formula
   head "https://github.com/VectorCamp/vectorscan.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "047c2858352065f1b49683bcdc862fd6019d514a9786819b17d4f751709927cd"
-    sha256 cellar: :any, arm64_golden_gate: "be51d7a3b1140b8a673aa6c6da9c9f48e0ad81cb42e056f4f2589b61724c5b87"
-    sha256 cellar: :any, arm64_tahoe:       "df6b7e60803aba7c1f10e2f05628a5e4302b85e39954df64a29f184c89493f11"
-    sha256 cellar: :any, arm64_sequoia:     "4bf3e1e734efb30d41e0a1ed42eee43538860ef56eb0500cdaf30a0d6bbc1254"
-    sha256 cellar: :any, arm64_linux:       "9ff3ff25f30ada840226a47367c41a716271ce86de4167f8f62fe95c03f01f04"
-    sha256 cellar: :any, x86_64_linux:      "338effe7bba5a5308f57e3b2f2520220d54097c2632ceb17a31bed796ba93743"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vectorscan-5.4.14"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "14924e4388aa5416c83eb497370c419c1025c4c3a8c83ea48121e0e00ad4d55d"
   end
 
   depends_on "boost" => :build

@@ -7,12 +7,9 @@ class NagaCli < Formula
   head "https://github.com/gfx-rs/wgpu.git", branch: "trunk"
 
   bottle do
-    manifest_sha256 "c96933c7851c10907de24f13afe83f84f27a51dbbb7b50069a8971dad4d5d7e4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6e099102e7dcef20e7499de13ea394533dd2a0c39dcae60e81c843b3b4909e8c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1e89f4ce361f61fd11c2be367b595b3a6cb4c3c9f9b23d715b9c6fc9f20ec234"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cf116856ba2b62dc391953dda3f1c18f53aac0261747d3ee2f7d8e30912b6821"
-    sha256 cellar: :any,                 arm64_linux:       "5b5fdef24fc2d2e70301fd2688b7df660bc48e50cabbeddf51263b075bb9eaf9"
-    sha256 cellar: :any,                 x86_64_linux:      "610aba08dc850f0e1767e928a948cbbe0c111a38210a0c34d73001798801e9f2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/naga-cli-31.0.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "3c8814239eaeb6e5ba5e862efc2186973138e9829e8eb93eb64795bc6dc07548"
   end
 
   depends_on "rust" => :build

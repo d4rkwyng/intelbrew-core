@@ -12,12 +12,9 @@ class Postgrest < Formula
   end
 
   bottle do
-    manifest_sha256 "e059c36a38f1c110965109df0005eff8309fdbd29230a306f46643b1ae2ae57e"
-    sha256 cellar: :any, arm64_golden_gate: "d9d4a5be017dc44fe7d34a3cea421a6650f9e34a9139d7f2a5317634e678914a"
-    sha256 cellar: :any, arm64_tahoe:       "c33d7a29bcdc9c3cf908c7bc7d6b6e86e3eaf8f20a54abc46fc71633ff818ce9"
-    sha256 cellar: :any, arm64_sequoia:     "d147e7c682764c27a9b676de693aaf3d4066103e5066ae8433ec545a063b00d7"
-    sha256 cellar: :any, arm64_linux:       "bc970ede173b15abb44b4f8cc6fdf559d8d5b6fbf3c4de01ee2e202648199cc9"
-    sha256 cellar: :any, x86_64_linux:      "55312811144b46913d6b4f2a424bce38f32af8f7936faaa30409a3780a1d3cc8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-16.7"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "66d57f7968cfc3f57f21d7828ff820d4e17d9fc3dfac532ac72c5ceeef3b2d08"
   end
 
   depends_on "cabal-install" => :build

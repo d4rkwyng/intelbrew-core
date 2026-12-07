@@ -7,12 +7,9 @@ class Doggo < Formula
   head "https://github.com/mr-karan/doggo.git", branch: "main"
 
   bottle do
-    manifest_sha256 "77a287ef998245813ae209b80dfe9105fd61743067bbf6200bb0b7000c38049a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dae82f090bc5602ac931bcd42e2e5b03316d83067124fc8b6214b78caee00d19"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dae82f090bc5602ac931bcd42e2e5b03316d83067124fc8b6214b78caee00d19"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dae82f090bc5602ac931bcd42e2e5b03316d83067124fc8b6214b78caee00d19"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2dd0006d0639aee6597c36d144e256d1760cb47f8a30430117e599dc849f0cb3"
-    sha256 cellar: :any,                 x86_64_linux:      "cb52ddb5b5db603f6e7fae7c554d89861e9d2a0c40279a5d15eccf928aafa24c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doggo-1.4.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "ba5bd460970a77db30df1d7e1382701aa6fb7d56e19643ef86042edbb96962aa"
   end
 
   depends_on "go" => :build
