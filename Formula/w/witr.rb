@@ -6,12 +6,9 @@ class Witr < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "e5a05ac90f1b3a4c79d6023a71c87f69a753eacca4c6acdcc5a5e50a04e75264"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f84a523a463634acf8e4aad5290d2ebf1550c381b55bccd405046767430cf42"
-    sha256 cellar: :any,                 x86_64_linux:      "d67046931c73171f57874cd3164ef1d6f2c3c2ad1c5e42727a222f4bcaccac69"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/witr-0.4.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0034ebf2c6559753201f8f0d261ebd051a64671f484c101c08ebc733d61fcfe2"
   end
 
   depends_on "go" => :build

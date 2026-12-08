@@ -14,12 +14,9 @@ class Torchvision < Formula
   end
 
   bottle do
-    manifest_sha256 "cc5290a35cc7358268d5e06e79335b93babbac8b8b05acbdd0433d35bfcf6dca"
-    sha256 cellar: :any, arm64_golden_gate: "10c15095557a303c6f6cde6a83c16c312d58dc62c2f237de949c93d58bc2840b"
-    sha256 cellar: :any, arm64_tahoe:       "5dce5499367aa2e0985ad7af8362049e6af6fb96eb3c8265e0a78bc024d5782b"
-    sha256 cellar: :any, arm64_sequoia:     "6f113ea6ec64a534270a350fee315de61f0545389ab6aff3ccb8e319237fec27"
-    sha256 cellar: :any, arm64_linux:       "4ac8b218384d1063bd0fcd5472108161b6c084a31e58188570fc00ed2d66135c"
-    sha256 cellar: :any, x86_64_linux:      "6dca73880fa0a1941652d7b56b3bb945758d420234960c8fbd1f082098adbfbd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/torchvision-0.29.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "af6bd8843fb1bdd4b6807c0c82b1ec88be310881128173a56bc973419ce3e74e"
   end
 
   depends_on "cmake" => :build

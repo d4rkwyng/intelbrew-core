@@ -3,8 +3,8 @@ class CurlImpersonate < Formula
 
   desc "Curl build that makes HTTP requests look like they came from a real browser"
   homepage "https://curl-impersonate.readthedocs.io/"
-  url "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.1.tar.gz"
-  sha256 "ee0f75e167c8ec5758a0d19f464334f069e9fbdaedc9fd085f2c777ac913f5cb"
+  url "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.2.tar.gz"
+  sha256 "9f8343a4f43f552e25bfbaee609d1d84257aec47ead58828667fd0eaa88d9bd7"
   license all_of: [
     "MIT",
     "Apache-2.0",
@@ -18,8 +18,8 @@ class CurlImpersonate < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/curl-impersonate-2.4.1"
-    sha256 cellar: :any, sonoma: "58a375142d8683ffe9ef9875e44fa77f2da2255c20c58eccc8a4cb1054815d26"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/curl-impersonate-2.4.2"
+    sha256 cellar: :any, sonoma: "7077e6914a6a62ce768367fe8bd2aa5cbda9b2aa7c0909d14497f2be28f8ffa7"
   end
 
   depends_on "cmake" => :build

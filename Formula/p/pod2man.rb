@@ -12,13 +12,9 @@ class Pod2man < Formula
   end
 
   bottle do
-    manifest_sha256 "5becbec7b7fcd99e3802786cfdc59448ba6a4c83e5d98fff7d37b247de801ac5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3d208af3aedeb2139a4f1580f4115266e27849058c5aff53be2af97a98a8863c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3d208af3aedeb2139a4f1580f4115266e27849058c5aff53be2af97a98a8863c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3d208af3aedeb2139a4f1580f4115266e27849058c5aff53be2af97a98a8863c"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "3d208af3aedeb2139a4f1580f4115266e27849058c5aff53be2af97a98a8863c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "10f3eae739afacfc36189ddf27a9c44b68f7debffe082588169796060cc762c7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6e10d72fb170c0c3863547e2d62c549b48a5cc4fedafb5ff97a2fac7b246f923"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pod2man-6.1.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "83731de064c7c3a2b0e5a196db26625407e872e82715ef1444f781645c51a16a"
   end
 
   keg_only "it conflicts with the pod2man that ships with Perl"

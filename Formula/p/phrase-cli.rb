@@ -1,8 +1,8 @@
 class PhraseCli < Formula
   desc "Tool to interact with the Phrase API"
   homepage "https://phrase.com/"
-  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.80.0.tar.gz"
-  sha256 "01f7546efdf876b1bc334c361d338417f480ef11723ed87159d520b984d98dc1"
+  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.81.0.tar.gz"
+  sha256 "b1bf743c7382a81a3c23e8de89f6a33866c295cf4a4c140e7db2e21f395bc47c"
   license "MIT"
 
   livecheck do
@@ -13,12 +13,8 @@ class PhraseCli < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "8b7291f853007ad73ca09ec6bfef7e8b6f311026cdf9cf50492cb728ce254f85"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a9ccee90e4bdf280a51aaa9423f85add2b3cdbe8cdbdca84672e5ae88efb4e1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8f26e5888f7555401866e1fb7a36e74932b7bcfefcbd169eb5eeaf16482403cd"
-    sha256 cellar: :any,                 x86_64_linux:      "977e68b1569554b0d1eebfd3937022accd88eb6417e104ad340aa7776ddf8659"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/phrase-cli-2.81.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "0cdc5af91d5bdd252a189216925b952b21cc2a4a2144c90b9192441bb63e52b5"
   end
 
   depends_on "go" => :build

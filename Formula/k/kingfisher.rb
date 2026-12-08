@@ -1,15 +1,14 @@
 class Kingfisher < Formula
   desc "MongoDB's blazingly fast secret scanning and validation tool"
   homepage "https://mongodb.github.io/kingfisher/"
-  url "https://github.com/mongodb/kingfisher/archive/refs/tags/v2.20.0.tar.gz"
-  sha256 "c0ce20db798567a78e4ffd32d2b06d8fbb377565c024a73934dfbdc1010d60bd"
+  url "https://github.com/mongodb/kingfisher/archive/refs/tags/v2.21.0.tar.gz"
+  sha256 "8e0c8691f2aeff7af3f10c7827e39215485a6e78fcf2b610b4d22be75a76e396"
   license "Apache-2.0"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kingfisher-2.20.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "72f9dedae5ed70da7c0020fa03d6c0062646fc9e526388ea51e386a2e1435896"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kingfisher-2.21.0"
+    sha256 cellar: :any, sonoma: "0af29dd133e792d3452aca704ad8db18c4c22719b633a51812304e9110ccf7e6"
   end
 
   depends_on "pkgconf" => :build

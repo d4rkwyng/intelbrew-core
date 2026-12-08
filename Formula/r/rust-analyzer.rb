@@ -2,14 +2,14 @@ class RustAnalyzer < Formula
   desc "Experimental Rust compiler front-end for IDEs"
   homepage "https://rust-analyzer.github.io/"
   url "https://github.com/rust-lang/rust-analyzer.git",
-      tag:      "2026-11-30",
-      revision: "ba291236b586462d48adc87b4744e1499f68212b"
+      tag:      "2026-12-07",
+      revision: "ab4c80c6aaef780c7f046b53bf5ecb54be4715ea"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rust-analyzer-2026-11-30"
-    sha256 cellar: :any_skip_relocation, sonoma: "f66293a1c998cf97cb1c3d895a699cdd2d6f87873106044952fa5ab9a4be95e8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rust-analyzer-2026-12-07"
+    sha256 cellar: :any_skip_relocation, sonoma: "e81a6ac01b17b2dc515853721cb18af16aa41f9ef4f26ee4a7328fbbf218b9ef"
   end
 
   depends_on "rust" => :build

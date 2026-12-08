@@ -1,15 +1,15 @@
 class Lima < Formula
   desc "Linux virtual machines"
   homepage "https://lima-vm.io/"
-  url "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.0.tar.gz"
-  sha256 "436ace830cb3e8fa512e0157a220bd8d6f826aef789c3f26d2984f0ea1e3c2ea"
+  url "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.1.tar.gz"
+  sha256 "5749c82356f6e6daedd1490b56ec74351df724789ba81c80eaee5b2e0e96bb99"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/lima-vm/lima.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lima-2.3.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "8b2e12a2728e660acb1f4f0ef2ec081596d2ff7f5c65d5195f02ea678e172ea0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lima-2.3.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "0a67637bacfbb7c89e44b7deeccd6e8475ee1487402401f2e3492d7314eb1836"
   end
 
   depends_on "go" => :build

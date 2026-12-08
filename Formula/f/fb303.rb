@@ -1,15 +1,15 @@
 class Fb303 < Formula
   desc "Thrift functions for querying information from a service"
   homepage "https://github.com/meta/fb303"
-  url "https://github.com/meta/fb303/archive/refs/tags/v2026.11.30.00.tar.gz"
-  sha256 "05b0e206c6774c9c90962a9c8e8e4d4e820a0025fccd8bbca3d6dce0e53b186f"
+  url "https://github.com/meta/fb303/archive/refs/tags/v2026.12.07.00.tar.gz"
+  sha256 "20760f2b314ffba3badda72045b826009a5cf5ebf2273da89e66d2c3aa4caa42"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/meta/fb303.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fb303-2026.11.30.00"
-    sha256 cellar: :any, sonoma: "0ef6d95659b028f1fb69169e6dd7b38f2cd58bdde87d78910e3bf0e2b9a8af86"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fb303-2026.12.07.00"
+    sha256 cellar: :any, sonoma: "079e3c475ea5d148cfaf99672a00f78f1ea125b2562cac75f7887075ae872d65"
   end
 
   depends_on "cmake" => [:build, :test]

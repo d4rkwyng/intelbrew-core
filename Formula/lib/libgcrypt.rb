@@ -1,8 +1,8 @@
 class Libgcrypt < Formula
   desc "Cryptographic library based on the code from GnuPG"
   homepage "https://gnupg.org/related_software/libgcrypt/"
-  url "https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.4.tar.bz2"
-  sha256 "d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e"
+  url "https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.5.tar.bz2"
+  sha256 "e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd"
   license all_of: ["LGPL-2.1-or-later", "GPL-2.0-or-later"]
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Libgcrypt < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgcrypt-1.12.4"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "a94c76e54f8bf6be18ddb0173f72b5dfa8856d43a9e1ee3626f847b6971100b3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgcrypt-1.12.5"
+    sha256 cellar: :any, sonoma: "899a4a6182fe2e3c462521783a25b2bc197605b25eec65e58f8aa79c64ade45b"
   end
 
   depends_on "libgpg-error"

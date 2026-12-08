@@ -9,12 +9,9 @@ class Black < Formula
   head "https://github.com/psf/black.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f99897951d546fe5505d322fcc3304887371f9ca943cd65f66e653713ab4af2d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "66442de4cf62be78b666c6e11fd50a6613974aa773185fb78d54d51625e51b8b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ed9cbaf60ef0d0c803fbcd534b6df6c4e0ba7012f37eeddac4139d916271a11a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2590495ea3e6f176c4547dc02b80ecbcae6dc1171cb7833eb92444ef8e9a9b07"
-    sha256 cellar: :any,                 arm64_linux:       "d5577d1c7553afafb66bb23f7d085cfac58ef731b2bfdabdab14cdb5bc3ef184"
-    sha256 cellar: :any,                 x86_64_linux:      "1e00cbde6fb0c7d8aef070ef1a46ee53b4c31fc59eef858e8254c29a0f23234f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/black-26.12.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6b1c8b307469b4c2e5a17e4d673942c1a5d7ed373bb9c0c82fbeeccea3b58c09"
   end
 
   depends_on "rust" => :build # pytokens -> mypy -> ast-serialize

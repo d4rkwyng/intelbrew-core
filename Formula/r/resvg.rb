@@ -1,16 +1,15 @@
 class Resvg < Formula
   desc "SVG rendering tool and library"
   homepage "https://github.com/linebender/resvg"
-  url "https://github.com/linebender/resvg/archive/refs/tags/v0.50.0.tar.gz"
-  sha256 "ea6629ecaf8ae523aaa42b23217db7fdbed5d4bb070a2574af0d01040195beb1"
+  url "https://github.com/linebender/resvg/archive/refs/tags/v0.51.0.tar.gz"
+  sha256 "ea1217acbbc07a5260ebf824503cb75d4080493485235cbe67f97e7921b076ba"
   license "MPL-2.0"
   compatibility_version 1
   head "https://github.com/linebender/resvg.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/resvg-0.50.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "f73a35afe9fc0c7922dbec0b5fe6cfc38445d2bc63901a5aec5bb5d5ee1f87be"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/resvg-0.51.0"
+    sha256 cellar: :any, sonoma: "04e2f197fa67b39f09a7d231791ab96f39e1c463ecceeefe135b81eb7f3b192d"
   end
 
   depends_on "cargo-c" => :build

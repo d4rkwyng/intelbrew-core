@@ -13,12 +13,9 @@ class Itstool < Formula
   end
 
   bottle do
-    manifest_sha256 "a2a38deda37690d19470ad1c726fb80073fd9d85a78bcc77d0360cb2ac535c3d"
-    sha256 cellar: :any, arm64_golden_gate: "a31dcf345f29a0fd0fcfc1d6cf0c34bc7e7482f87349f458acdd8c54b0dfcc85"
-    sha256 cellar: :any, arm64_tahoe:       "798b7493e61251f654eeef9e0d2b83be3a320e2e61c4d812315a8c9febb57d5d"
-    sha256 cellar: :any, arm64_sequoia:     "88fb9fd3d60d99ccfef02dafc07ec1dab2fd420c5b9a0e1720f9cfecb357ce3e"
-    sha256 cellar: :any, arm64_linux:       "87b1be0ca0cf01f2aecc766040c560754fd0c217e49c23210c55f6fa48fcd4e1"
-    sha256 cellar: :any, x86_64_linux:      "1997de57a1e67740115325154dc6b3e06e878a2f4397dea354dbd531c6a93bf5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/itstool-2.0.7_3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "5577005cb5c6c3479f771ce86a756f917bf7aed39c7f195245df7f166055f36e"
   end
 
   head do

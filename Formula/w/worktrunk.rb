@@ -1,8 +1,8 @@
 class Worktrunk < Formula
   desc "CLI for Git worktree management, designed for parallel AI agent workflows"
   homepage "https://worktrunk.dev"
-  url "https://github.com/max-sixty/worktrunk/archive/refs/tags/v0.83.0.tar.gz"
-  sha256 "66d22decd0484defc701c4df2ac141f8b000fb17bbc9e8b2d9f12d00f456ec20"
+  url "https://github.com/max-sixty/worktrunk/archive/refs/tags/v0.84.0.tar.gz"
+  sha256 "3fa4051e393b5c23d7f518db51435251ff7d9c9627aab1a499f322d582a143d4"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/max-sixty/worktrunk.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Worktrunk < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/worktrunk-0.83.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "4735906e2e85f6453cf3d213c852e9db87e35ab3b88a73dd401f32c1412c9df9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/worktrunk-0.84.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "29d2b2418f08d0547bd3e07d900f44f85de9769ed45481cbfc899d336d59dcee"
   end
 
   depends_on "rust" => :build

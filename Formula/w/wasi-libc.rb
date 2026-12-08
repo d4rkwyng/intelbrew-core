@@ -29,13 +29,9 @@ class WasiLibc < Formula
   end
 
   bottle do
-    manifest_sha256 "cc1ddf9f4c50241568eb8b94ff61b97e730ac2c0190a9a26a113728eda630aef"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1b7d1b3f8492a5982a0d26655ba75afbed1b823abad3adc794f2873537b0911f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b5e53927e23f5981de6b3efafffc42dc6656f8b19f2c53013474a0a97edb6528"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5e53927e23f5981de6b3efafffc42dc6656f8b19f2c53013474a0a97edb6528"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "b5e53927e23f5981de6b3efafffc42dc6656f8b19f2c53013474a0a97edb6528"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8366085c21d11ba0f45a84cfce10038c733538736a259c6de5f9058d46662989"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8366085c21d11ba0f45a84cfce10038c733538736a259c6de5f9058d46662989"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wasi-libc-34"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "afe2ba5dc2565762b21bb7dfec72aaa81de93e561009c5016fac1f36b9acd80e"
   end
 
   depends_on "cmake" => :build

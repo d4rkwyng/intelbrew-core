@@ -10,13 +10,9 @@ class PythonMatplotlib < Formula
   compatibility_version 1
 
   bottle do
-    rebuild 1
-    manifest_sha256 "1f5fd6c7bc7357a21d236979c820373278d71691152b347916cc0365f724c874"
-    sha256 cellar: :any, arm64_golden_gate: "cf7c50426b19581dd31233b58c3234566da59d3c419fd37568d2f5ad4d04e4c3"
-    sha256 cellar: :any, arm64_tahoe:       "7fd471f2dccebc96a0f3baa35075c7865fe140a32649313bb7a57b29ab08e6a0"
-    sha256 cellar: :any, arm64_sequoia:     "63172942e9ef3b5afd6ba916a611a90a4de2fdb53dd4e68dbcc8e526dfdaf6e7"
-    sha256 cellar: :any, arm64_linux:       "0c30f93da63f7a179ea0f072bc6a513eea225866ee7d3b26a23a11474d0cb28f"
-    sha256 cellar: :any, x86_64_linux:      "f476b95c43594b706abd902875a55d8bb741ac23c816b6e364d97d1653e933b7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/python-matplotlib-3.11.2_1"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "2e033ca1d6ce911b12123f3c0ba44fa2cb93e7081e12ba30286f8c0fab7bbbd9"
   end
 
   depends_on "cmake" => :build # for contourpy

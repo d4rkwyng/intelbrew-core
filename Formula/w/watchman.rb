@@ -3,14 +3,14 @@ class Watchman < Formula
 
   desc "Watch files and take action when they change"
   homepage "https://meta.github.io/watchman/"
-  url "https://github.com/meta/watchman/archive/refs/tags/v2026.11.30.00.tar.gz"
-  sha256 "d0be46e5ee247dffe69422cfa39dc0dd02302d99c0fcde844b5568886adfcf2e"
+  url "https://github.com/meta/watchman/archive/refs/tags/v2026.12.07.00.tar.gz"
+  sha256 "db054110dfc52bad70f80dd4f34189d4492666be6a34316658f28002b94fa31d"
   license "MIT"
   head "https://github.com/meta/watchman.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/watchman-2026.11.30.00"
-    sha256 cellar: :any, sonoma: "d5c872de66cc6f3cb5be5663e1f109017a7e26702c00080b54864cc064d6d07a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/watchman-2026.12.07.00"
+    sha256 cellar: :any, sonoma: "da782750e44781f9e1406d7989f5d29a18824db426c028116f0652f5fa51e18a"
   end
 
   depends_on "cmake" => :build
