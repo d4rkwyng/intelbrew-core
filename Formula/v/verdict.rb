@@ -24,6 +24,8 @@ class Verdict < Formula
     system "cmake", "-S", ".", "-B", "build",
                     "-DBUILD_SHARED_LIBS=ON",
                     "-DVERDICT_ENABLE_TESTING=OFF",
+                    # Intelbrew: verdict asks for cxx_std_11 but needs C++14 constexpr; Apple clang 16 gets gnu++11.
+                    "-DCMAKE_CXX_STANDARD=17",
                     *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
@@ -40,7 +42,7 @@ class Verdict < Formula
         std::cout << verdict::tet_inradius(4, coords);
       }
     CPP
-    system ENV.cxx, "test.cpp", "-o", "test", "-L#{lib}", "-lverdict"
+    system ENV.cxx, "-std=c++17", "test.cpp", "-o", "test", "-L#{lib}", "-lverdict"
     assert_equal "0.211325", shell_output("./test")
   end
 end

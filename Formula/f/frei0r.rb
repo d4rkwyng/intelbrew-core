@@ -1,15 +1,14 @@
 class Frei0r < Formula
   desc "Minimalistic plugin API for video effects"
   homepage "https://frei0r.dyne.org/"
-  url "https://github.com/dyne/frei0r/archive/refs/tags/v3.7.1.tar.gz"
-  sha256 "5543917de48d2e8cc2fa02794240a3613447d00458bc2cf606aef20f4b8da515"
+  url "https://github.com/dyne/frei0r/archive/refs/tags/v3.8.0.tar.gz"
+  sha256 "e5b76f9ebe9b087117edcc51583920277f6b9676563838a215a5b8ae82d1d8b0"
   license "GPL-2.0-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/frei0r-3.7.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "1a109973ad2c458761804c190a1b5e0e0acd7d0fde48722e4a771468049e04f6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/frei0r-3.8.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "91c8c5969455be8b8cf421ea8d8e1052d72668cb4d24bcb0ee4904b7e3f1dc1d"
   end
 
   depends_on "cmake" => :build

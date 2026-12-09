@@ -1,16 +1,15 @@
 class Usage < Formula
   desc "Tool for working with usage-spec CLIs"
   homepage "https://usage.jdx.dev/"
-  url "https://github.com/jdx/usage/archive/refs/tags/v7.5.0.tar.gz"
-  sha256 "85131fc0a2a55e7756b46d543b80a6531ec211f1921d4694cfba7b64ed7cf8b6"
+  url "https://github.com/jdx/usage/archive/refs/tags/v7.6.0.tar.gz"
+  sha256 "df408e5e904475af2f0bc83f535bf5ebf042a47af4faab2372bf2da928201371"
   license "MIT"
   compatibility_version 1
   head "https://github.com/jdx/usage.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/usage-7.5.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "8d9eabd33d22dcf469cd5cc05ede2c9faa80d6f7a1bf39ef48d680e6942d39f6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/usage-7.6.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "55f05a63a53a49d6a778a74588dc8d99f8f2e2d6bbfc9b45a4279a1d4bd69b53"
   end
 
   depends_on "rust" => :build

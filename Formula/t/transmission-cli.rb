@@ -1,8 +1,8 @@
 class TransmissionCli < Formula
   desc "Lightweight BitTorrent client"
   homepage "https://transmissionbt.com/"
-  url "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz"
-  sha256 "86e7aa020cdf64826447034bc85f4d3b7c848d8c0891d9dc9b9fddfb2c805d22"
+  url "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz"
+  sha256 "187b86e72850fad36d0cc29ec8a7e7983668c497c674c09247be881efe386105"
   license any_of: ["GPL-2.0-only", "GPL-3.0-only"]
 
   livecheck do
@@ -11,9 +11,8 @@ class TransmissionCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/transmission-cli-4.1.4"
-    rebuild 1
-    sha256 sonoma: "3cf65c708cef128ade2d21a75f39728a1a211ff06659a8590871f7078da44fb2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/transmission-cli-4.1.5"
+    sha256 sonoma: "74928c0c9cb542d09e1c2ee0c2da25a6c66eb6fa215f5359961a550c69a4381a"
   end
 
   depends_on "cmake" => :build

@@ -1,14 +1,13 @@
 class Pgvector < Formula
   desc "Open-source vector similarity search for Postgres"
   homepage "https://github.com/pgvector/pgvector"
-  url "https://github.com/pgvector/pgvector/archive/refs/tags/v0.8.7.tar.gz"
-  sha256 "cac0b10c360f05b2d521200105ba3697e773d4cd3731f5a915a7e37ebe0bea85"
+  url "https://github.com/pgvector/pgvector/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "4c51677b5620bce4544f06b34e354805ce05662be58927ae6119ce54c4d15952"
   license "PostgreSQL"
-  revision 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pgvector-0.8.7_1"
-    sha256 cellar: :any_skip_relocation, sonoma: "224039eb869b779aa7af93d9be262a6dde3792fa5eb699d22af173f1ea31a1fa"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pgvector-1.0.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "64bbc986417dfed3589948ce646e6eac0757a4a773ef5a379b808ad58b1e1e90"
   end
 
   depends_on "postgresql@18" => [:build, :test]

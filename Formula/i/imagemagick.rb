@@ -14,13 +14,9 @@ class Imagemagick < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "33f24e42df7e1ff1203b96554e365a900a0cc53c7ad623f032f2ca16ac3a8ada"
-    sha256 arm64_golden_gate: "94814227d626f27c5fa015eea537ea0c45cfda4dbc4b4c3ed1c3b96b70354be9"
-    sha256 arm64_tahoe:       "6a87299f0e51ff8e9bf87d9a854aa6e8f657ecb3c550c4f2bd8aa71db4793983"
-    sha256 arm64_sequoia:     "4bcf85a748445bd6f57076833e27e8678f87e1ecbafd9c2465b0bb578098feb8"
-    sha256 arm64_linux:       "15c01468babb7d711236c3677a4d1f3ed2e3fa83881f8ede789fd1045b61fadc"
-    sha256 x86_64_linux:      "aab7be477c51a94971ddc41f7b534f648f5599b2bcf7c4a3a6894aa0c3dae6b7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/imagemagick-7.1.2-36"
+    rebuild 2
+    sha256 sonoma: "8bc0ec7fa06df300358b38c0f249e9cd8f06d10c98c0bab4b967666241c9fd5e"
   end
 
   depends_on "pkgconf" => :build

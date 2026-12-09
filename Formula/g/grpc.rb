@@ -35,12 +35,9 @@ class Grpc < Formula
   end
 
   bottle do
-    manifest_sha256 "b77b7c843913c6cd94c02debac9c3bda492e2a199b2a1a1497066b32b0a09a20"
-    sha256 cellar: :any, arm64_golden_gate: "58f56d42f4771523e3a3be38b91a26493c93a765ca07fac4baaeaad90ade773c"
-    sha256 cellar: :any, arm64_tahoe:       "99b01bb228befd6206a54816dda6f44df2aa5e025b2a5f15657a3c5fed82aab0"
-    sha256 cellar: :any, arm64_sequoia:     "0369d4043ffc3e58fe6e596649c10063dd8564376c5d0c2bea8f0faf423e4f18"
-    sha256               arm64_linux:       "e6aeecbe4904c099b9591d71b274f8693e348d114ade55a6b19a84b373128116"
-    sha256               x86_64_linux:      "219924a0b210397f0c370f9d84ad95db0fd5ea7e2aad72efbcc9628e38a1d400"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "b415dca0c684ffde1790402858c5587b4dea074af9b952018949eae442a7f63d"
   end
 
   depends_on "cmake" => :build

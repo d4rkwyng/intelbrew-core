@@ -51,6 +51,8 @@ class Sentencepiece < Formula
               "['#{shared_library("libsentencepiece")}', '#{shared_library("libsentencepiece_train")}']"
     sentencepiece_site_packages = prefix/Language::Python.site_packages(python3)/"sentencepiece"
     ENV.append "LDFLAGS", "-Wl,-rpath,#{rpath(source: sentencepiece_site_packages)}" if OS.mac?
+    # Intelbrew: setup.py pins -mmacosx-version-min=10.9, which Intel honours; abseil needs 10.13.
+    inreplace "python/setup.py", "-mmacosx-version-min=10.9", "-mmacosx-version-min=#{MacOS.version}"
 
     system python3, "-m", "pip", "install", *std_pip_args, "./python"
 

@@ -63,6 +63,14 @@ class Freerdp < Formula
       -DCHANNEL_RDPEWA=ON
     ]
 
+    # Intelbrew: the SDK here is macOS 14; mac_clipboard.m uses NSPasteboard.accessBehavior (15.4) behind a runtime check only.
+    inreplace "server/shadow/Mac/mac_clipboard.m",
+              "static void mac_clipboard_log_access(void)\n{\n",
+              "static void mac_clipboard_log_access(void)\n{\n#if __MAC_OS_X_VERSION_MAX_ALLOWED >= 150400\n"
+    inreplace "server/shadow/Mac/mac_clipboard.m",
+              "\t}\n}\n\nmacClipboard *mac_clipboard_new",
+              "\t}\n#endif\n}\n\nmacClipboard *mac_clipboard_new"
+
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
