@@ -14,6 +14,8 @@ class HowardHinnantDate < Formula
 
   depends_on "cmake" => :build
 
+  deny_network_access!
+
   def install
     args = %w[
       -DENABLE_DATE_TESTING=OFF

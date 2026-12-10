@@ -1,8 +1,8 @@
 class PythonTkAT315 < Formula
   desc "Python interface to Tcl/Tk"
   homepage "https://www.python.org/"
-  url "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
-  sha256 "f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+  url "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+  sha256 "c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
   license "Python-2.0"
 
   livecheck do
@@ -10,9 +10,12 @@ class PythonTkAT315 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/python-tk@3.15-3.15.2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "48fc5c8ad0d1efb3b3e824729831e36151af089f7a81cb35622472a669203b29"
+    manifest_sha256 "55d33ef6375491c8711dbdb8731184547427790247fce33f2bd617aa578a173c"
+    sha256 cellar: :any, arm64_golden_gate: "cdb778b6606a813f062271e08d5c9e49dd6661eb28c34aa20bbca1355da5ce97"
+    sha256 cellar: :any, arm64_tahoe:       "948bcfb6bf0e5e8ba874e118037d4a3a3512110683456ba2f0637378a9cebca1"
+    sha256 cellar: :any, arm64_sequoia:     "22da43741a78c39cfa3da51498bba80d5b8d4520c786ee5294ff04794f6fd184"
+    sha256               arm64_linux:       "ba4db0817dc64dcbfec6135bcc584bbebe74eb632d9dcaae39242e3fb68229f3"
+    sha256               x86_64_linux:      "7f253731cdfcd1f9f32fe76ab80270f938e70a019dabda94c5e1d67a31b81564"
   end
 
   # https://devguide.python.org/versions/#versions

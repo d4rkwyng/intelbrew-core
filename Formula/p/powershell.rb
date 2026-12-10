@@ -2,8 +2,8 @@ class Powershell < Formula
   desc "Command-line shell and scripting language"
   homepage "https://github.com/PowerShell/PowerShell"
   url "https://github.com/PowerShell/PowerShell.git",
-      tag:      "v7.7.0",
-      revision: "5c95ed61735c05eb99543aabf196529b5f267602"
+      tag:      "v7.7.1",
+      revision: "abbce1456961d285e94183bc2e0a243a5cf3fa79"
   license "MIT"
 
   livecheck do
@@ -12,8 +12,12 @@ class Powershell < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/powershell-7.7.0"
-    sha256 cellar: :any, sonoma: "0cd6dee793cc726bc707ff287ab2d55faa6718ca76a109a2f89c9a080eece451"
+    manifest_sha256 "920e058766608b5bb5b4958ff6eeef996f5c278f54c35e64f499a22996db1148"
+    sha256 cellar: :any, arm64_golden_gate: "852c08d0d8156d9c800b2114c24cb0c83944b0918a560a0b04e4b2791d5367b6"
+    sha256 cellar: :any, arm64_tahoe:       "e47fbe82973dfc1a0c54b927ac9376280c3f563c2b6f4f9e183cedec419bc688"
+    sha256 cellar: :any, arm64_sequoia:     "dad0a09c431f2fdc6d8ae0f511aec8b0a0660b5caa14049af455b7dc7d260ed3"
+    sha256 cellar: :any, arm64_linux:       "25b869be7b40eb8d5ccf489845d0f4c6d714a89232985aa5d0c55b65bec4e867"
+    sha256 cellar: :any, x86_64_linux:      "6e7602908e52296af1b4881fcbe849494510cb14a64e18f01d55a27ed9a0e09f"
   end
 
   depends_on "dotnet"

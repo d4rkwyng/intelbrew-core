@@ -12,12 +12,9 @@ class PythonAT314 < Formula
   end
 
   bottle do
-    manifest_sha256 "1d7cba767ea36a579cd4c529e0f1e3d7c8f29e0d5d992fb7198cf85b2a6911a1"
-    sha256 arm64_golden_gate: "affab7bdf3697889c65d1fbc87d2d3496e6dabbe96262b05be1d9a0fbe4e0c76"
-    sha256 arm64_tahoe:       "6949386339be1ff96183cdf1ae32e90082ac22ab5cab4d093ec2537bab478c32"
-    sha256 arm64_sequoia:     "561e40cfff6708475f6259fae8b9ed6c6ef0d16cf7197d07b3d33090bfa449ff"
-    sha256 arm64_linux:       "1ebe92cce83ec35c60541239876d9151b4d41c24ffe83c23706d7c8334410b60"
-    sha256 x86_64_linux:      "bcb240cd453fb81105d48f10633a293553128bd1a2523ab0c51994a01ea5dff8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/python@3.14-3.14.11"
+    rebuild 1
+    sha256 sonoma: "e1596d404ef900ab011c117a12e1e65273b6c2fa8ade1f1d85dbd0214c9f3586"
   end
 
   # https://devguide.python.org/versions/#versions

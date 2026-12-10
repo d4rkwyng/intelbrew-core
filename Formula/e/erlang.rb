@@ -3,8 +3,8 @@ class Erlang < Formula
   homepage "https://www.erlang.org/"
   # Download tarball from GitHub; it is served faster than the official tarball.
   # Don't forget to update the documentation resource along with the url!
-  url "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_src_29.1.3.tar.gz"
-  sha256 "44d8ee7f0964537ddb328fe2f6307d3338c3fdd1b2826938d490907771ba70d2"
+  url "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz"
+  sha256 "b5d2a40c3503c0f2e930e69eb349b50cdf6a52dbcbc56c7efc8c0942dd27d0b1"
   license "Apache-2.0"
   compatibility_version 2
 
@@ -14,8 +14,12 @@ class Erlang < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/erlang-29.1.3"
-    sha256 cellar: :any, sonoma: "587729dd6ea703deb06a01c78afc840ab84ce36eedf4d52b6ba4c0d35b877a28"
+    manifest_sha256 "7212532e3c1bf29703c0c0b14a9eb32cca361d1398993733c7593d757d03f33b"
+    sha256 cellar: :any, arm64_golden_gate: "ddc3e9022db0cfb46c621551a0e593d1aa4b781924d20e28ab63df9c5f5bc7da"
+    sha256 cellar: :any, arm64_tahoe:       "eaba121b8fbc3d60c0cd8dd4fb3d6ebbeec763933a86c3fa04c305b068aba679"
+    sha256 cellar: :any, arm64_sequoia:     "63321312d8b71a763a126faab3296fc912bb0ae67104abebeb669fa84e9efce8"
+    sha256 cellar: :any, arm64_linux:       "bde14e29334fe3e7dab38c1c37f9bd0998c1b771e58dfe6221ef2fe74a94f703"
+    sha256 cellar: :any, x86_64_linux:      "5de67fa04d4ad0ba744eb2d35114bb9ac980d29a6ba6388e04d10b00fa0b7442"
   end
 
   head do
@@ -38,8 +42,8 @@ class Erlang < Formula
   end
 
   resource "html" do
-    url "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_doc_html_29.1.3.tar.gz"
-    sha256 "b83e6b0542a7e1308b9fdbf959c591849be37d395c15d9a778ee101ba5046006"
+    url "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_html_29.2.tar.gz"
+    sha256 "e1d21f40b61bbb220eca35e76f2b6054398495da49c2b071e8b0f5fbc3b34739"
 
     livecheck do
       formula :parent
