@@ -11,12 +11,9 @@ class Glab < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "906fd916693e06c2df2a0f10e721d6a764e5e066290f7055300565289e79527c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b738eee44c75109103689e19de5b18c1b4630185f57f38ebe3953aef82b3756"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b738eee44c75109103689e19de5b18c1b4630185f57f38ebe3953aef82b3756"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b738eee44c75109103689e19de5b18c1b4630185f57f38ebe3953aef82b3756"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d17aa1be8979f5a5b1fcba6d8037316f9d31b4e971c8eda53bd08207d71f82e3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "43a8eec73b11a3fc0aa1a2c25f3f9e4d705d35c551321e4a3d85e75735449abf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glab-1.138.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "8a11e0e975585a982c2077c7f20b4cb70c7a1f6c8f7f6277b277bb314e7c7c97"
   end
 
   depends_on "go" => :build

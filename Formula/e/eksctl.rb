@@ -8,12 +8,9 @@ class Eksctl < Formula
   head "https://github.com/eksctl-io/eksctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e3a33cd735785bebe90a4f9e780e8b789804487cc4793a2a0ef4cf9c84eea8de"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f5275de01e089d17b16936d0a5947372981f4eeea9034513700476ac8702860a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "61797d7f110d4ea3308f6d4120b23cb2b691724ff2e601a0cd0964ac1a40402b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d4384813697f8b75a5edee85f0a6ec4e3c24b9074a1f7af4c9d5e3a0fc0a8bef"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e006f461d58be46cc628bea6da060780b4ae48542f1610edf3dcb8df4dc4bd61"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c3c62dd10e41677fd48499f3bc9696b259c25890a33f46181d5b2fd46cc6b65f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/eksctl-0.234.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "e52bd4be822c14cd13549513e3f10bc01d8a8be3f5c26ee7727a690fb18e13a4"
   end
 
   depends_on "go" => :build

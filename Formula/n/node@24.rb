@@ -12,12 +12,9 @@ class NodeAT24 < Formula
   end
 
   bottle do
-    manifest_sha256 "f209fde40a9729b5d470680680f96273b9b653d5d5096b69cf023d2c958e7872"
-    sha256 arm64_golden_gate: "45cc281f9aa0f091bb8d1c607fbb9cb1f5a796b0c2854141a997beb352494bd5"
-    sha256 arm64_tahoe:       "3048ec1f801f62d66b05000b00ad2f6bf8c69c482078f8e93594abf5718b6b65"
-    sha256 arm64_sequoia:     "99f409d001a12cd64f1a1d4aa95d4d55113f7886457fbeac40e6bf8f2e8bdd94"
-    sha256 arm64_linux:       "e69cd10fcd07c678dd76e1829cebc3754271df8c21bccd4d7ced2073a5428084"
-    sha256 x86_64_linux:      "7b5a17c26b73b07cfcda0edddff74bc24f81a66bc35da0156b7d9f589670c687"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@24-24.24.0"
+    rebuild 1
+    sha256 sonoma: "ffc29c433e2433a43fc89ba38fd2c823a065444a6647309f92d0ef93b7108bd7"
   end
 
   keg_only :versioned_formula

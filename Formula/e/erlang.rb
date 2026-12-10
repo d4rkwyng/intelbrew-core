@@ -14,12 +14,9 @@ class Erlang < Formula
   end
 
   bottle do
-    manifest_sha256 "7212532e3c1bf29703c0c0b14a9eb32cca361d1398993733c7593d757d03f33b"
-    sha256 cellar: :any, arm64_golden_gate: "ddc3e9022db0cfb46c621551a0e593d1aa4b781924d20e28ab63df9c5f5bc7da"
-    sha256 cellar: :any, arm64_tahoe:       "eaba121b8fbc3d60c0cd8dd4fb3d6ebbeec763933a86c3fa04c305b068aba679"
-    sha256 cellar: :any, arm64_sequoia:     "63321312d8b71a763a126faab3296fc912bb0ae67104abebeb669fa84e9efce8"
-    sha256 cellar: :any, arm64_linux:       "bde14e29334fe3e7dab38c1c37f9bd0998c1b771e58dfe6221ef2fe74a94f703"
-    sha256 cellar: :any, x86_64_linux:      "5de67fa04d4ad0ba744eb2d35114bb9ac980d29a6ba6388e04d10b00fa0b7442"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/erlang-29.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "29d4a739d96f73afa896e90730a5bf39809c8555657b42b8b0374ed0fda7b932"
   end
 
   head do

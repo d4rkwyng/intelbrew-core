@@ -12,12 +12,9 @@ class SwiProlog < Formula
   end
 
   bottle do
-    manifest_sha256 "7efdfa5efcf0f845ad675e5509915f2e06ca0b37b0d2d25ec8c9e215e18db133"
-    sha256 arm64_golden_gate: "6820a9e15c908536f1c72338626c028772bbaaac956ccd77732fa2422be5c166"
-    sha256 arm64_tahoe:       "599fc09cab1fb0a0fd757fcff42558d4bc6ae7b5dc6d316940ad179a2759a16a"
-    sha256 arm64_sequoia:     "6739ea8eafed9ded4e50073b9e3ff4fe047c398666e8be4699ac82221c5b126b"
-    sha256 arm64_linux:       "87997c857e842e9c77c1811a9662fc53a31dfca8058916138df22e98e13361f4"
-    sha256 x86_64_linux:      "1ef56b845b20743b806baee7dd0146ca6dbf54ad3cbfe2da1e7a174808927b02"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/swi-prolog-11.0.2"
+    rebuild 1
+    sha256 sonoma: "3fe6769ee86cbaa8b24b221fbaffc915a0ccc3f52e167eb95b84e5ee49a930f0"
   end
 
   depends_on "cmake" => :build

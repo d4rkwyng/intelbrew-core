@@ -13,12 +13,9 @@ class DartSass < Formula
   end
 
   bottle do
-    manifest_sha256 "130ce542435937dcbf155471d7ef58fec263ab711067b92981fc5d676e7edac0"
-    sha256 cellar: :any,                 arm64_golden_gate: "71dc8c5a557afeebcb2454642babbbe8d29d03031f4e0df1b37f269a90e08235"
-    sha256 cellar: :any,                 arm64_tahoe:       "3112f31eb61466a8eefd7727e5d110d157a3d0cdb4a849d5a9124eacdddda8c3"
-    sha256 cellar: :any,                 arm64_sequoia:     "99f2891731c430032ee6840d7a09ca35031e1656b1244b8e860d2fcddab5bd3e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "52a3757652c282a17c96d7737b613b70dc9b435b1526a18b9d8394689ad157bc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4ec6a1c0f609c6a1213a0101defecc2cb12bb364a26232980a5e2438cd00262a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sass-1.109.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "4f7dc35b010217df5a98d07f5ca8582789c085801f415dbfc0065a0746ae3fc3"
   end
 
   depends_on "buf" => :build

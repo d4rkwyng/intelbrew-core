@@ -9,12 +9,9 @@ class Poetry < Formula
   head "https://github.com/python-poetry/poetry.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ac3c68c438d92ac01473c9c987ad5fa21b5f1d919a884b0fcdded7aedabd2b59"
-    sha256 cellar: :any, arm64_golden_gate: "293e63dc4d3c95172f9abc607a9ca55d84e1d07047a061104086fe1cc0eaa007"
-    sha256 cellar: :any, arm64_tahoe:       "fac62b2ce3e9166583670faf0199c7199e25ffe6349ef84dabf2d060706c44f0"
-    sha256 cellar: :any, arm64_sequoia:     "b4b13486e1486799d0648c7d647d4d94ab7e585588aca00042eef839bbcbe5da"
-    sha256 cellar: :any, arm64_linux:       "8aedc374c8c541d25359bbed50289058c4b11f5fe959bd9356ea90d221ade897"
-    sha256 cellar: :any, x86_64_linux:      "5195d79c417e6dc67e7148fe639adf792b8a6b99a58bc85dac9ee5e128454729"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/poetry-2.5.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0e31c111ca73118a1b0b9eb6b6e8c46d69c9e8027c95860ec9ea26cc97c71f74"
   end
 
   depends_on "cmake" => :build # for rapidfuzz

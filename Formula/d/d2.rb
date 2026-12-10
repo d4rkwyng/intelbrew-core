@@ -7,12 +7,9 @@ class D2 < Formula
   head "https://github.com/d2lang/d2.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bd38a3e974c713ef423e38ea0d5878986f4fcc962de892b419f160178f85f110"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "965b9e91f9210f430fa70b6295fc46d751f10d48c3976144525a80877ad2936b"
-    sha256 cellar: :any,                 x86_64_linux:      "8c0f638ea885d72a127ad8f2feabf63bde14604bc0de866d348dadea051605ae"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/d2-0.11.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "27fbbcd5d7eb73286ed08e9601b479cccb72a7169b1402fbeec16ec99326dd20"
   end
 
   depends_on "go" => :build

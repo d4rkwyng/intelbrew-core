@@ -12,12 +12,9 @@ class NodeAT22 < Formula
   end
 
   bottle do
-    manifest_sha256 "836e1df9058675fbf1d95c83b5abdb46832b7d8f2413a7110a01aafa28e68ca4"
-    sha256 cellar: :any, arm64_golden_gate: "1c8e14c5080e6ad75fc9e324c94235052f4e99ffcfadf93eb8b3584033916a4e"
-    sha256 cellar: :any, arm64_tahoe:       "6cd40925d9784585a829570be6ab732afbf91368767647f47f3c258655963e4d"
-    sha256 cellar: :any, arm64_sequoia:     "67b158d558f70266e2d69b257b480447d07317dbda11092d8e7806b8f471fcf8"
-    sha256 cellar: :any, arm64_linux:       "3432e8c99f5983b82ff59f1dba219b7a2195ec585dfd99d71f42f14d6327fb98"
-    sha256 cellar: :any, x86_64_linux:      "1aeb1212443dd8d0cc3af25915daaa1497ff4865baad0336e7fa52a927aed2f2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@22-22.24.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "698a4129b57817f4945ec4c90b0d645560e8bf459362b3277552b92e689dd865"
   end
 
   keg_only :versioned_formula

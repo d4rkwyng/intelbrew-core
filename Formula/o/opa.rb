@@ -7,12 +7,9 @@ class Opa < Formula
   head "https://github.com/open-policy-agent/opa.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ad28bc2582f4ce88122231edf32c887dd2732011b555f105d5f95b74dec11c6f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "18a5bdafafa91daafaf8cdb2441eef93a28bde20faac82378b148c054906bed9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "59e3dbd39495bba4d8728ae98f7b70a9c5cae2a415ad6884fc57a3ceec765eec"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a926ede753a9aaf701de939a1bda4928c8ec8450eeaf875637921fc36cdd0be7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1eb58e0e7781b4e96fd88234f856b85e12e78fbc6ae234d55e249940c6d381e6"
-    sha256 cellar: :any,                 x86_64_linux:      "4cfa35a2985f49d39c7c081d34575fb226e4813aee15574e2412693e2a1367ca"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opa-1.23.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "c608bd6247e21849bc1493aaa48d0b5200753769819f15d605d02e9f957a704b"
   end
 
   depends_on "go" => :build

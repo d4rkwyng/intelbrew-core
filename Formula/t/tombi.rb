@@ -12,12 +12,9 @@ class Tombi < Formula
   end
 
   bottle do
-    manifest_sha256 "fd04442a3b1eafd2f9f30864170d1e417faa0b569ac3105017761344c68b9bfa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8709b3357b52871b41f8c95c1620d0a4e84fa113b577b60c4686432b55fe5831"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "aa882b979d599e23467fdfe0d5cc19a88aa1b6ec8cb9f7838015177672d40ef1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "725c36fde83f4794c489b827aa29a8f28395809f11f208c6994466221849bf6f"
-    sha256 cellar: :any,                 arm64_linux:       "bbf7866350422d10f514bb30f4b6517e135dbab319d9bd9bb5159249b94d456a"
-    sha256 cellar: :any,                 x86_64_linux:      "d5f273cc94c73c04e4f6d2d1242ec9177015ce49187f4e311a247d0488b7018d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tombi-1.12.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6689357ae18245dd8e98e0248a488799e11be24eaaefc222cea2d81107cbb212"
   end
 
   depends_on "rust" => :build

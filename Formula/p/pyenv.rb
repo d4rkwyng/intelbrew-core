@@ -14,12 +14,9 @@ class Pyenv < Formula
   end
 
   bottle do
-    manifest_sha256 "8960d8c307e59f77a081aeba902a749fef0b3a988b646a328a4d4c16fabf06ac"
-    sha256 cellar: :any, arm64_golden_gate: "c70d6dc39b04cde4c1dd77b296a755f1e5d9b0b1e59d12d0957ee4d914574f4e"
-    sha256 cellar: :any, arm64_tahoe:       "2ab551e1726e7d4b512568b41adaeb0385767c22ab8788975021d83176be41fd"
-    sha256 cellar: :any, arm64_sequoia:     "953dd450a56d3bd9e84e92faaba860451d6e6adaf372a570986a40d4091367b1"
-    sha256 cellar: :any, arm64_linux:       "fd906d6da8d5f80882330da12536c4c378bade746abe1cfc5fac03abe3640ead"
-    sha256 cellar: :any, x86_64_linux:      "75433cdff8faea68d5a0bc94d3834479f7c74ed6d944d49bb89a74025cb7a047"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyenv-2.9.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "5eeaa491541fa149e7be3c30354b45da0ffa40e895a896f42dea439c66a0b10f"
   end
 
   depends_on "autoconf"

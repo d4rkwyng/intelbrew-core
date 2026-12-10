@@ -12,12 +12,9 @@ class Temporal < Formula
   end
 
   bottle do
-    manifest_sha256 "3da1b15a665349ece4b09d3baf600acb7357005fda4e4beb791ac3f39660c55c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b07df8554aca05e2ba75535e4e7fbbe55ef4dba7e7c474fcaf751d1db5250066"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c6ca8004dcb61418c7e289c4d99fe1cb66d9b9658166416b1059a2b8ba0346fd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "689b6e0271c47cb3217b1d4f4d0b9f40873cebc30a21af9144959dee9a8fe923"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bce673627cc602fb7464d7042e19b232014a3b4cb064b0fb4d8e0f027b664757"
-    sha256 cellar: :any,                 x86_64_linux:      "8f119495d927a882d4998ef94dd86067eb737794231f63e53f9f99d0a9d29986"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/temporal-1.10.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "dbaa2b47450d6801b2209ebf7a87b0fda66ebfdd7300138ebad9c6a10b94e72a"
   end
 
   depends_on "go" => :build

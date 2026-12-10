@@ -18,12 +18,9 @@ class Flyctl < Formula
   end
 
   bottle do
-    manifest_sha256 "d94d87c10b0d669bcc6438eb1009dcb23e4b466c4a1035590a15a1d31172ff02"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad42a6e33e5eaff3d53f64deda960e702f1c84a417973af261e6c98b03648ff6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad42a6e33e5eaff3d53f64deda960e702f1c84a417973af261e6c98b03648ff6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad42a6e33e5eaff3d53f64deda960e702f1c84a417973af261e6c98b03648ff6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "527f33d2c0ee2463c526c3bd2eb86e986dc8d778e53bfe63dd4d6fe93f5ce439"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7891726b3c1cb252679d99a30acfc6af7c339477a75da522a8d4e0b279e11c07"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flyctl-0.5.30"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "576c89678d06ab6d636ab5fc4d96dc3bb54c8d5207f074c650537e093cf76418"
   end
 
   depends_on "go" => :build

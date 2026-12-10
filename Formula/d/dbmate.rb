@@ -7,12 +7,9 @@ class Dbmate < Formula
   head "https://github.com/amacneil/dbmate.git", branch: "main"
 
   bottle do
-    manifest_sha256 "243a59b2e13c729240eebd8f27bd922bac04abfbce915793b7683c5f44c08b45"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e83801c4dc10b954e6ea5dd7d17f1f53f8023d9b013ec6ae0bfe583ffcb17f92"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "944baf2a67d45f9cbb35f9e74d4f7b80bccbba79d26508c90a498f78cffaaebc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f77c59dfbebe7dfab01feeff8f970a6f81c54717a94bd555c07a403ee2ba53d4"
-    sha256 cellar: :any,                 arm64_linux:       "1ad11d80418e2acacb8296d6857f6f0beda402a3975b1fae2e38b4d71d97fb2a"
-    sha256 cellar: :any,                 x86_64_linux:      "b63f26826b8bb7edc0d0baa221e4f5b3221f4384ccdaab513b73115c2b94c832"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dbmate-2.39.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "d682a1d7beeaf242ab78d2479362f4fb8a2540adbef245bc404a8db0aadf3ad2"
   end
 
   depends_on "go" => :build

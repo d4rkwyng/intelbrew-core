@@ -7,12 +7,9 @@ class Doctl < Formula
   head "https://github.com/digitalocean/doctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "42b0a7d807d69f6c6a8ceb1bff62292bc7518f6b6bad46399ffc8118ed5a648d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bfa1e3656e36957c033da956813ac28bde61283de6aa84ba54844884b0da29db"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bfa1e3656e36957c033da956813ac28bde61283de6aa84ba54844884b0da29db"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bfa1e3656e36957c033da956813ac28bde61283de6aa84ba54844884b0da29db"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4cc5756692d696dfe5cc4bc03213685d21598751c3873de19f9fad6c1f86fbdc"
-    sha256 cellar: :any,                 x86_64_linux:      "4ed013f85cc428aa8e1ddeffd7c1064db3fa852982c2e31f0f63eca7fe081d08"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doctl-2.16.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0efb530095fb176c64c6cd6c168a939ec0be293655227ed86d69619c2b4c0b3b"
   end
 
   depends_on "go" => :build

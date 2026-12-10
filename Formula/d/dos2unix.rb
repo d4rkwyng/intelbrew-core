@@ -12,12 +12,9 @@ class Dos2unix < Formula
   end
 
   bottle do
-    manifest_sha256 "5f5b89d5a1ddeccd376c59a7f9e837d0a5031a17858b0cb39de9ef3ec961e40a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0063c8b61a3b817ec6e20d92b7ab7185daa1e5a41e464662ad88a1a0bfc988cd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "43f6fa8a16bda494bf7ddd5464d79a642ae909dde46b7e9002c4d83f4650341a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6f56e19e6bcaf5b1089e25d3e83270c9e74d9b18b846589689b42d706ba5bb4f"
-    sha256 cellar: :any,                 arm64_linux:       "b9499b927cd65a5ebd93c170ed294737559336f15c90c5916c6fdd2dd97fbc75"
-    sha256 cellar: :any,                 x86_64_linux:      "e52dd6fa8b6148f3b2950bd818286b8c242020af157b10ee6d8844c14292b665"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dos2unix-7.5.8"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "d9d896b0ebe918b64f8d6ef454066fb9109040547630587ce97af6b45ab8172d"
   end
 
   deny_network_access!

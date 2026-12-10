@@ -15,12 +15,9 @@ class Nginx < Formula
   end
 
   bottle do
-    manifest_sha256 "b43adc991da60642ee304d37d44e782fbdbc3b8bd80e1a7deaafa9b76e202192"
-    sha256 arm64_golden_gate: "286a07f09ee4f5bd556c6a638d8fd66943615f82551cce19c841d63eb6627a3b"
-    sha256 arm64_tahoe:       "49b395ff82ebf72ba8f9515aebdfe91d810ac7d546fffe761b61d0294c88eb6b"
-    sha256 arm64_sequoia:     "00cb7cc0086a1d318740b84020207177dc7c2a92783422732c535a9869c153ec"
-    sha256 arm64_linux:       "add9c1eac69363feac203709a44f44dde923c3783dfa6f6ce9b4938bfa924b30"
-    sha256 x86_64_linux:      "bc92f70ed39143a3f2c959571cf39714cb91ebace85537b20371f851df07f761"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nginx-1.31.11"
+    rebuild 1
+    sha256 sonoma: "e4def24f9c997a5e59942d67816fc5b9fc42d9e0d4382f2f27cf5d992ed67922"
   end
 
   depends_on "openssl@4"

@@ -14,12 +14,9 @@ class DockerMachine < Formula
   end
 
   bottle do
-    manifest_sha256 "6330aa3fadbde3304790c928ed01497c964e3409b85be9efc6d93dc3139eb99b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bba16ed4cd460e611c814fc3946ff5486ff5d5ab3e96e35587b2aa5b724d103e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bba16ed4cd460e611c814fc3946ff5486ff5d5ab3e96e35587b2aa5b724d103e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bba16ed4cd460e611c814fc3946ff5486ff5d5ab3e96e35587b2aa5b724d103e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "441e8af103a706def65b9e9345f433f593440eb9a82eca6bf57f7ee6fcf16c71"
-    sha256 cellar: :any,                 x86_64_linux:      "e05758ac3b5943c17d2e7e56595b4e659679abb7be5e5ac15bf9666b6e880477"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-machine-0.16.2-gitlab.70"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "3ad7efc5b531bec7eacaf5bb59b9fa5c95e93b5a7cf17da8713364777323f6f4"
   end
 
   # After Docker ended support for original docker-machine[^1], we have used

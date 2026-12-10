@@ -16,12 +16,9 @@ class Unbound < Formula
   end
 
   bottle do
-    manifest_sha256 "fdff741fc36b1e85480110ef2f4a95bdab1226d2a3b3987523bc80ab8bd34747"
-    sha256 arm64_golden_gate: "ed673ebdb3de870834b3c4bc822169e33e99f52ea0d2749423d262dffde771d1"
-    sha256 arm64_tahoe:       "7d17044a640ec80cc5c7edd6dbd9d7f61e5dc9a522599d6784cb16a329f14f6f"
-    sha256 arm64_sequoia:     "f75ca4004203ced3f71be48cb6966818d54b27f3003a2a31fdbba3b180c49a1b"
-    sha256 arm64_linux:       "05161b3f9984b4c9136dc62dffbdb050912d4b730655c57ebf89162a9d093ad0"
-    sha256 x86_64_linux:      "7ed2df9c17f5385c5db842096e0c8a995b04857e3d7cbf8047f17264b37ef99a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/unbound-1.26.3"
+    rebuild 1
+    sha256 sonoma: "c279f969c5466eac99f3c790a95a57e43afb86d93321e4c37dd0e52481756b74"
   end
 
   depends_on "libevent"

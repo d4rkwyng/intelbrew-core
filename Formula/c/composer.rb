@@ -12,12 +12,9 @@ class Composer < Formula
   end
 
   bottle do
-    manifest_sha256 "556e026c6c7066ef684f995a3a83bd64c074552dbf0084e1e6ee30d8504482bb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c4db4f6b0c271b39c4ff487c9b8993215ecb8cc2e7073233c42790dce2825550"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c4db4f6b0c271b39c4ff487c9b8993215ecb8cc2e7073233c42790dce2825550"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c4db4f6b0c271b39c4ff487c9b8993215ecb8cc2e7073233c42790dce2825550"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "339e7ea275c625b4c2e07ea08ed4b8e34e5abc61ef01f3467406ed9ad595d734"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "339e7ea275c625b4c2e07ea08ed4b8e34e5abc61ef01f3467406ed9ad595d734"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/composer-2.11.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "73d3ad419575afffd3f6c720ac1aa550c4cac44b9b11bdd78eb2e6d302c9415b"
   end
 
   depends_on "php"

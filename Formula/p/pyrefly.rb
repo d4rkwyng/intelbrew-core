@@ -7,12 +7,9 @@ class Pyrefly < Formula
   head "https://github.com/pyrefly-org/pyrefly.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f102e992cbb954cd16710d509c5a49da9d7601d72033a524e3015fc016c0e8e9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "19aa0cf4e005d95b330a3f6f51d9f2a0352fb0bcec8373e030b3e3d79f813aaf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bb9275232de9f74bc06d2aa1987b7b9e391d2c99b9666ee852bd7a4af0c8448e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bb3d3ee2a00128ac879ff1158915a2257faf2b03a76695a5557d4085932cbcba"
-    sha256 cellar: :any,                 arm64_linux:       "7189ad1766618421e3bd0e21464f8195b3a6198e2e57a30105a14b54495b652d"
-    sha256 cellar: :any,                 x86_64_linux:      "ec4025cdca649d95751615c43819f5c8e02b93295c295056efec05b2f49fbde5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyrefly-1.5.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "0084b2cb6dbce3aa447a12c78015b336127a23542d3e799d6e0ba80ed5997533"
   end
 
   depends_on "rust" => :build

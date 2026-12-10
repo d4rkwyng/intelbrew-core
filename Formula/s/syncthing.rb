@@ -12,12 +12,9 @@ class Syncthing < Formula
   end
 
   bottle do
-    manifest_sha256 "25bec5f4fd9158f285daeb96e5b80dc858f8c4fb2339637eff56126bf56322ed"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dbc62ee5b9c4d3ecc8c3c1fb12d86ac15e8f81471b11481fa5128bb580f7cab7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "949160d7f9be523d1fd6002b24b6faf07bb212dfae2d6ceb47521d8507e0341a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "33d3bb6dec7e994830640317c4dcd876b4f6a92e845089e322fb5ff9fa4e46b0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "53d811b7925ad76b05cb602b3e737227be684617e2d8b297fe20d3f8aa31d298"
-    sha256 cellar: :any,                 x86_64_linux:      "8590358a93b2e8048296df789dd6636f2b375e6cece0c455da52f616de418608"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/syncthing-2.2.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "de3e7c265aaa224db9937b23b96480ea40baee61a2755688f7c105877ff1b809"
   end
 
   depends_on "go" => :build

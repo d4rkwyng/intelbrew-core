@@ -6,12 +6,9 @@ class FreshEditor < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "1c476d2f7760920dd824408bc02fc96f4f41858f56daf72e94a49db82cc6c402"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3acc91b64564fc80f2913aa8b5312016d2771bb3f52bbdb7b6b0413069ad6fe4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fe107a706ae23a406637d388b08fccbc4b69081a832028a91439f9aa5afee658"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cb2f3887255d5d451a268c3ff91b025376d8ef0f9f7ba78e31ecbc3789bdb523"
-    sha256 cellar: :any,                 arm64_linux:       "bdfe6f66b0f71d4d5344e061e6224a4b5073f61eacd5d8f37a08313e3fbd6e0b"
-    sha256 cellar: :any,                 x86_64_linux:      "69e8961a09f0b6668a8dab1346b7b0af3439715e5db7c8267941f345c48d31b8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fresh-editor-0.5.11"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "e39a4af5d70fa53c82d794fb7f07623af6e2cf1e629b63b496f5bb61aadcab02"
   end
 
   depends_on "rust" => :build

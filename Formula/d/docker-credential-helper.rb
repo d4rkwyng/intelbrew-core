@@ -7,12 +7,9 @@ class DockerCredentialHelper < Formula
   head "https://github.com/docker/docker-credential-helpers.git", branch: "main"
 
   bottle do
-    manifest_sha256 "12fe545070e3fe3930d0b9cdd609df9a4c8f4277620e31abb2446b53ee07a5b8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "400b4ed9158ab4e7fe66efa23fc3b0f7c137ff12dba231cad2341f38d11ed66e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "26957a8a6977750d17015e7793110d02a228462897adcf9809c6ce62970945c6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "71dc7901fb610942ee76ad8f0297e2bb0d69acd6bccd393959812b3aea9adc2e"
-    sha256 cellar: :any,                 arm64_linux:       "9d7b8ae12d55dcc6641188cfdbf646d4af71e3c40e781f864d6dd42904fe7091"
-    sha256 cellar: :any,                 x86_64_linux:      "5f109a341be75414b7e10d7c5a8aaa4d4fd7a667243359a8fe614942098acbee"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-credential-helper-0.9.14"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "2c019d592bd836df49b56fca98b9adf755ad3ef3c650b50a885b02f8344c569c"
   end
 
   depends_on "go" => :build
