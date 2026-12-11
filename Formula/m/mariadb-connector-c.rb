@@ -2,11 +2,10 @@ class MariadbConnectorC < Formula
   desc "MariaDB database connector for C applications"
   homepage "https://mariadb.org/download/?tab=connector&prod=connector-c"
   # TODO: Remove backward compatibility library symlinks on breaking version bump
-  url "https://archive.mariadb.org/connector-c-3.4.11/mariadb-connector-c-3.4.11-src.tar.gz"
-  mirror "https://fossies.org/linux/misc/mariadb-connector-c-3.4.11-src.tar.gz/"
-  sha256 "521c0712e9291fa96558df9e2ff431376a3a79329f13751896b694cae12765b4"
+  url "https://archive.mariadb.org/connector-c-3.4.12/mariadb-connector-c-3.4.12-src.tar.gz"
+  mirror "https://fossies.org/linux/misc/mariadb-connector-c-3.4.12-src.tar.gz/"
+  sha256 "212f15c99175e4b167c765576bec69f893809099957f78fca29b4f1b921c09d7"
   license "LGPL-2.1-or-later"
-  revision 1
   compatibility_version 1
   head "https://github.com/mariadb-corporation/mariadb-connector-c.git", branch: "3.4"
 
@@ -26,9 +25,8 @@ class MariadbConnectorC < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mariadb-connector-c-3.4.11_1"
-    rebuild 1
-    sha256 sonoma: "5c29683ef14f23f5a6f0167d647a1a9a960cc37ce61e87bb2886f8a86671b7fe"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mariadb-connector-c-3.4.12"
+    sha256 sonoma: "78560bf7b76b17f488e22db37c07d1f6ffe50c1359e11716e8d57a134baffe0e"
   end
 
   keg_only "it conflicts with mariadb"
@@ -43,6 +41,8 @@ class MariadbConnectorC < Formula
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     rm_r "external"

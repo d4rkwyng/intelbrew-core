@@ -1,15 +1,14 @@
 class Mpd < Formula
   desc "Music Player Daemon"
   homepage "https://www.musicpd.org/"
-  url "https://github.com/MusicPlayerDaemon/MPD/archive/refs/tags/v0.25.1.tar.gz"
-  sha256 "09d6c39590f5661018a9a9355b1cd2c229655e793bfdf9bb64356f306ce77fcb"
+  url "https://github.com/MusicPlayerDaemon/MPD/archive/refs/tags/v0.25.2.tar.gz"
+  sha256 "54c5f1187e1ad76f759832149db00f048aea58c00b9f0add16b43dd9da254259"
   license "GPL-2.0-or-later"
   head "https://github.com/MusicPlayerDaemon/MPD.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mpd-0.25.1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "833d467fec81c520a589e56cba66fc35de9daced5bcd5329ae1a61985ac7f27f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mpd-0.25.2"
+    sha256 cellar: :any, sonoma: "0aa7295660b1e7cf6451e2e116c70617409920a31ef9f96c92255053d581ccfa"
   end
 
   depends_on "meson" => :build
@@ -66,6 +65,8 @@ class Mpd < Formula
     depends_on "systemd"
     depends_on "zlib-ng-compat"
   end
+
+  allow_network_access! :test
 
   def install
     if OS.mac? && MacOS.version <= :ventura

@@ -1,15 +1,14 @@
 class Taproom < Formula
   desc "Interactive TUI for Homebrew"
   homepage "https://github.com/hzqtc/taproom"
-  url "https://github.com/hzqtc/taproom/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "8339e2fc4d16c144392961bb5ea1dd100b9b97aeefacdf35b6a4ca70108f39bf"
+  url "https://github.com/hzqtc/taproom/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "4d19091704f61b6b3a2f68cd53ee8bd6cc2fc41700655b0851f486d85a6d9402"
   license "MIT"
   head "https://github.com/hzqtc/taproom.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/taproom-0.8.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "199fc4eade9d9e7a6fb973dbb2bd7427fa5a2e93f4886d354abcf239b3a3f10d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/taproom-0.9.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "e09d8e844f56c1cecb734ca391439bc8c9d7f507c2a2f17f78bf3090013a49b1"
   end
 
   depends_on "go" => :build

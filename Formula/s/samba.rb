@@ -4,8 +4,8 @@ class Samba < Formula
   # option. The shared folder appears in the guest as "\\10.0.2.4\qemu".
   desc "SMB/CIFS file, print, and login server for UNIX"
   homepage "https://www.samba.org/"
-  url "https://download.samba.org/pub/samba/stable/samba-4.25.2.tar.gz"
-  sha256 "d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26"
+  url "https://download.samba.org/pub/samba/stable/samba-4.25.3.tar.gz"
+  sha256 "c16093f019b82c36b18e261d7719e6ccb3a9cbe4c86da3c94f2474f7629f0f34"
   license "GPL-3.0-or-later"
   compatibility_version 2
 
@@ -15,9 +15,8 @@ class Samba < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/samba-4.25.2"
-    rebuild 1
-    sha256 sonoma: "1734ea2aedd024f91e2f85fa4e1afc1b3079a309b545c7a845ece6afd04d3d0a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/samba-4.25.3"
+    sha256 sonoma: "9d2aa210c2096e6e6e3a3948111fd2b06ee2ec2e663557cc0dc4b9f80c838f2f"
   end
 
   depends_on "bison" => :build

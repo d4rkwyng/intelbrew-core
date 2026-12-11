@@ -1,8 +1,8 @@
 class Cliproxyapi < Formula
   desc "Wrap Gemini CLI, Codex, Claude Code, Qwen Code as an API service"
   homepage "https://github.com/router-for-me/CLIProxyAPI"
-  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v8.1.19.tar.gz"
-  sha256 "aca15cb4774df6c6eb93667b36c7a322099a83d249ea5283131caaf6370fd2fa"
+  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v8.1.20.tar.gz"
+  sha256 "928610ce734a4addab983f072bd95a787ff59f5756b08bae9024add84992e544"
   license "MIT"
   head "https://github.com/router-for-me/CLIProxyAPI.git", branch: "main"
 
@@ -13,9 +13,8 @@ class Cliproxyapi < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cliproxyapi-8.1.19"
-    rebuild 1
-    sha256 sonoma: "378891a4e8f7b83b792ef4845e31d2791788bc70ef1ac9f9971ae0a3d3a30adb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cliproxyapi-8.1.20"
+    sha256 sonoma: "31e03b419affa8a732f6f5d2fef632b7497c3d09654f88a50b3e30fe846a4cba"
   end
 
   depends_on "go" => :build

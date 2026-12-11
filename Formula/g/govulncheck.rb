@@ -3,16 +3,15 @@ class Govulncheck < Formula
   homepage "https://github.com/golang/vuln"
   # git checkout needed for buildInfo support
   url "https://github.com/golang/vuln.git",
-      tag:      "v1.10.0",
-      revision: "ef4cb2f7cae47fe3e21fc596455f694951867b29"
+      tag:      "v1.11.0",
+      revision: "039e9e7ff8de846d324f0c5d818718b35cb10194"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/golang/vuln.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/govulncheck-1.10.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "e2053d691dd894c63128ac103fe6d81e0450a2ea3ac369fb81fdffc0491fc767"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/govulncheck-1.11.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "7b1de0265c661f3568f9a0066ee029ee46f39f9c24be3cb0a1c973aa686a55bf"
   end
 
   depends_on "go" => [:build, :test]

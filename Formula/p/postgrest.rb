@@ -1,8 +1,8 @@
 class Postgrest < Formula
   desc "Serves a fully RESTful API from any existing PostgreSQL database"
   homepage "https://github.com/PostgREST/postgrest"
-  url "https://github.com/PostgREST/postgrest/archive/refs/tags/v16.7.tar.gz"
-  sha256 "592fa299711b0024de3201964b6965ed71db11ecad6e138b9ce741f15d90c188"
+  url "https://github.com/PostgREST/postgrest/archive/refs/tags/v16.8.tar.gz"
+  sha256 "892403ed2f61cfa4bf457fcd0ad8ec399f5b89cdf18109ad6f9b092a2416053d"
   license "MIT"
   head "https://github.com/PostgREST/postgrest.git", branch: "main"
 
@@ -12,9 +12,8 @@ class Postgrest < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-16.7"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "66d57f7968cfc3f57f21d7828ff820d4e17d9fc3dfac532ac72c5ceeef3b2d08"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-16.8"
+    sha256 cellar: :any, sonoma: "9ba4eca33f798f3b7c4dd43d7ffe39383c5b47bb01fb9b40138eb904b710573d"
   end
 
   depends_on "cabal-install" => :build

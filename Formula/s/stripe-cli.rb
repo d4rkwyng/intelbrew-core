@@ -12,12 +12,9 @@ class StripeCli < Formula
   end
 
   bottle do
-    manifest_sha256 "a0b50d2da2c7fcf31033d3b995d4aa6c1dee08c4c264aeeb7829ccdf8437c04b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "09962099223c9b3bbf094996e0f2ce7352cc1fa470c955e4370ae59d80bbafe2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1db911e70d075d8cf6f297b0d61d7660d271913ab6c3883a98b1bd9f6ba40464"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/stripe-cli-1.56.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "1f2517280bc7c1f3bdbb664a5ee5413742ec21bd4427e1c7684f42b02c99b192"
   end
 
   depends_on "go" => :build

@@ -1,15 +1,14 @@
 class Skillshare < Formula
   desc "Sync skills across AI CLI tools"
   homepage "https://skillshare.runkids.cc"
-  url "https://github.com/runkids/skillshare/archive/refs/tags/v0.38.3.tar.gz"
-  sha256 "bacd8bb10beacb3a2eb207b2323379d47ffcdf26a3fd60d9ee9e7966f06bbd94"
+  url "https://github.com/runkids/skillshare/archive/refs/tags/v0.38.4.tar.gz"
+  sha256 "9014b06d59b14ff81a7da6ece5cf0e58b6dbc1979c61719158c93d32dda484ad"
   license "MIT"
   head "https://github.com/runkids/skillshare.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/skillshare-0.38.3"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "42ab1acef241d38b1e816fcd285252f01ec05e140c2085c27656fe4aad7c67f1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/skillshare-0.38.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "88cd09362df1b4c5de21f4f074fc7890999b6f63d183eb6b71eff5bfe357e2e8"
   end
 
   depends_on "go" => :build
