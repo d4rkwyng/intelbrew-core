@@ -8,8 +8,9 @@ class Automake < Formula
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/automake-1.20"
-    sha256 cellar: :any_skip_relocation, sonoma: "77708588e677a2129591e92f29e650902acce4a67b4de2b595bd4da803884f62"
+    rebuild 1
+    manifest_sha256 "c5694546c8b519327769c3d3d20182b76aa32edda5f597cf309869c3757e8796"
+    sha256 cellar: :any_skip_relocation, all: "1636f55e252110709cdfae205bc45824a69471146dc1984b93f255db795a74a3"
   end
 
   depends_on "autoconf"
@@ -17,7 +18,10 @@ class Automake < Formula
   deny_network_access!
 
   def install
-    ENV["PERL"] = "/usr/bin/perl" if OS.mac?
+    # Use a versioned perl so the shebang is relocated to `@@HOMEBREW_PERL@@`
+    # like on Linux, and match Linux's configure shell, for an `:all` bottle.
+    ENV["PERL"] = "/usr/bin/perl#{MacOS.preferred_perl_version}" if OS.mac?
+    ENV["CONFIG_SHELL"] = "/bin/bash"
 
     # We specify `HOMEBREW_PREFIX` so that aclocal is compiled with the
     # correct system value for acdir (`HOMEBREW_PREFIX/share/aclocal`)

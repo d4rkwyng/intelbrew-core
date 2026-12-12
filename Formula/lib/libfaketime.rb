@@ -8,12 +8,9 @@ class Libfaketime < Formula
   head "https://github.com/wolfcw/libfaketime.git", branch: "master"
 
   bottle do
-    manifest_sha256 "9957e87357b8f6046fb123a74a2ab6ef29ae4f27e5eec6184250bfc6b2a9c669"
-    sha256 arm64_golden_gate: "5099088aa0fa21415d6e01dc084942228569ae86434fcea3ef67cee7d0417890"
-    sha256 arm64_tahoe:       "5873cd6861d0ad3fa2c5b77946199bfac2edb99babbc47c9f22b75addaf4cc62"
-    sha256 arm64_sequoia:     "73b9207340dd1b828672162156941c9d8534822c91ef2ab4084e63a567a276f7"
-    sha256 arm64_linux:       "ad724607aa12e0572bc0b4bfc045ebc01159ce833d879f098c3acdbe66c5468e"
-    sha256 x86_64_linux:      "7a418a5de6dfd0dcc3e1a869a321ba6c875b9d197e442003331b6309fe38b26c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libfaketime-0.9.14"
+    rebuild 1
+    sha256 sonoma: "1d9762b6b3fb62a984848a58819ff120655d7fc3bccf28c1dd7a8d1c1d65c426"
   end
 
   on_macos do
@@ -25,6 +22,12 @@ class Libfaketime < Formula
 
   # upstream bug report, https://github.com/wolfcw/libfaketime/issues/506
   patch :DATA
+
+  # Intelbrew: upstream fix for faketime aborting on Intel macOS (wolfcw/libfaketime#575), after v0.9.14.
+  patch do
+    url "https://github.com/wolfcw/libfaketime/commit/2c1ebbce741ece59997d906b03d306fbe9effcd9.patch?full_index=1"
+    sha256 "0c96e8266d6d176fed01e8034fb95f0c06073082197c5c7c330c33b09ca354bc"
+  end
 
   deny_network_access!
 

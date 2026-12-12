@@ -12,6 +12,9 @@ class Tea < Formula
     sha256 cellar: :any_skip_relocation, sonoma: "b882ed6987573125ac86f3df202e8dbffe9ca2c085c7cce2593ad801f5ed451d"
   end
 
+  deprecate! date: "2026-12-12", because: :repo_archived, replacement_formula: "gitea-cli"
+  disable! date: "2027-12-12", because: :repo_archived, replacement_formula: "gitea-cli"
+
   depends_on "go" => :build
 
   deny_network_access!

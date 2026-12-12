@@ -1,8 +1,8 @@
 class Flatbuffers < Formula
   desc "Serialization library for C++, supporting Java, C#, and Go"
   homepage "https://google.github.io/flatbuffers"
-  url "https://github.com/google/flatbuffers/archive/refs/tags/v25.12.19.tar.gz"
-  sha256 "f81c3162b1046fe8b84b9a0dbdd383e24fdbcf88583b9cb6028f90d04d90696a"
+  url "https://github.com/google/flatbuffers/archive/refs/tags/v26.12.11.tar.gz"
+  sha256 "e08a67d118193cde575ad720f8c153984cfa2309971343cf7196612e689cb301"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/google/flatbuffers.git", branch: "master"
@@ -13,15 +13,8 @@ class Flatbuffers < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "b3939a679a4ad83fb9877621ba434a86b955e3ab4da4071fb1256efb4b1fdbbb"
-    sha256 cellar: :any,                 arm64_golden_gate: "3d07d982a2c04fb55403e3a42d88d78549539b322fd7562bb9be699357f89cb5"
-    sha256 cellar: :any,                 arm64_tahoe:       "328b035addba1451d382b7df88101a006f38f4f148e41b3cf37927139e4b7926"
-    sha256 cellar: :any,                 arm64_sequoia:     "7ff96ca0377f7007e2b7476ccf5d128f8ca1e4f1ae48799c54c4e3169f47da65"
-    sha256 cellar: :any,                 arm64_sonoma:      "9861b60f635fbd2b053d9e44d6693f28066f674602a6e678a6810b389627f0ae"
-    sha256 cellar: :any,                 sonoma:            "4f9b13c5ecb225cea16d5c60ec050933f6b5f76bcb08d9d32f7036eecb2448db"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "94a3da2f6d6349bdbbac53f0a8b17c022ff0cfb163029dfe589c4793198445d5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f7e4ccf9797920f3ecfbbb9a5a540b1416f377d7a7b04a851f23860427df1434"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flatbuffers-26.12.11"
+    sha256 cellar: :any, sonoma: "c64ae5bdf3b91cdffb8d7d59b00f90d2134691942e7857d3473131ea8a68b5a1"
   end
 
   depends_on "cmake" => :build
