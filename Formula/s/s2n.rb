@@ -1,8 +1,8 @@
 class S2n < Formula
   desc "Implementation of the TLS/SSL protocols"
   homepage "https://aws.github.io/s2n-tls/usage-guide/"
-  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.15.tar.gz"
-  sha256 "8d93bfed9299d912b9b3720336782d60ec0f96949f9664bc4da527756f740bb3"
+  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.16.tar.gz"
+  sha256 "2e67f618d42bb03c9b96ce6caf071efbba48359bb9c9d65fe1d7ccb3ec301185"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/aws/s2n-tls.git", branch: "main"
@@ -13,12 +13,14 @@ class S2n < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/s2n-1.7.15"
-    sha256 cellar: :any, sonoma: "f2324c6eab627aae4366e97200bc1f71bc914b292916a03171b343dd8b68cf0d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/s2n-1.7.16"
+    sha256 cellar: :any, sonoma: "d5c65bd4d1cac03e6522021b246d94435fa555a6b54fd979cf30f97888915d7f"
   end
 
   depends_on "cmake" => :build
   depends_on "openssl@4"
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build_static", "-DBUILD_SHARED_LIBS=OFF", *std_cmake_args

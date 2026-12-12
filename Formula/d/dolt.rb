@@ -1,8 +1,8 @@
 class Dolt < Formula
   desc "Git for Data"
   homepage "https://www.dolthub.com"
-  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.8.2.tar.gz"
-  sha256 "6eb8ea583a5a30524c1d886f57e0da7244c8d4e5bd1fccd94fdc0686fc2832b8"
+  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.8.3.tar.gz"
+  sha256 "9c31135a044ac15bb2462d09317c9f3b4df75e824a434f175a062bff2b5d1d43"
   license "Apache-2.0"
   version_scheme 1
   compatibility_version 1
@@ -14,8 +14,8 @@ class Dolt < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dolt-2.8.2"
-    sha256 cellar: :any, sonoma: "2c8345335753b731c56111792d93e90ebafcdad68f2ba84a79b9d0856d5a6849"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dolt-2.8.3"
+    sha256 cellar: :any, sonoma: "98a3fa450bea6388f653f551a034e21b69edcbc13bfbc3b9e98dad5233e89bb5"
   end
 
   depends_on "go" => :build

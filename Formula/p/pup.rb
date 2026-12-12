@@ -1,14 +1,14 @@
 class Pup < Formula
   desc "CLI companion with 200+ commands across 33+ Datadog products"
   homepage "https://www.datadoghq.com"
-  url "https://github.com/DataDog/pup/releases/download/v3.2.0/pup_3.2.0_source.tar.gz"
-  sha256 "f575f73cc998bf660861c7ff77b17f94a5d8f6d63faa7cf86a3349e1938ee15b"
+  url "https://github.com/DataDog/pup/releases/download/v3.2.2/pup_3.2.2_source.tar.gz"
+  sha256 "91e41e357184e12b6a490438e371c7defe74c100dda46b158100a6b042312a4b"
   license "Apache-2.0"
   head "https://github.com/DataDog/pup.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pup-3.2.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "9d604e160f2ed60ebf35649dbbb79e39bcd1feb8b6d62d9fa7f16f16a65437c2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pup-3.2.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "22ecfdea475429316e7c53786ed820a2bfb4ebe6026096e8e1c8b2c0aa8184bf"
   end
 
   depends_on "pkgconf" => :build

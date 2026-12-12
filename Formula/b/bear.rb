@@ -1,15 +1,14 @@
 class Bear < Formula
   desc "Generate compilation database for clang tooling"
   homepage "https://github.com/rizsotto/Bear"
-  url "https://github.com/rizsotto/Bear/archive/refs/tags/4.3.0.tar.gz"
-  sha256 "9205e8418445e5f00bf78f34886ac19e7317200fb1a4a18275a772e0a4a8331d"
+  url "https://github.com/rizsotto/Bear/archive/refs/tags/4.3.1.tar.gz"
+  sha256 "1d52c381e4b21f78f59c79d9732cae7df65d60c516e418cd193fb6516404a103"
   license "GPL-3.0-or-later"
   head "https://github.com/rizsotto/Bear.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bear-4.3.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "c2170aaf639fbd6752f1fb1155b0768cd62705c60737ce0940eec69b4bac8838"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bear-4.3.1"
+    sha256 cellar: :any, sonoma: "1fec4f4ce92801c9e015f7586aa7ddea60f61e9ad87ed18f8a310af3f251914e"
   end
 
   depends_on "pkgconf" => :build

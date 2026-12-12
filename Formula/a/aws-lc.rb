@@ -1,8 +1,8 @@
 class AwsLc < Formula
   desc "General-purpose cryptographic library"
   homepage "https://github.com/aws/aws-lc"
-  url "https://github.com/aws/aws-lc/archive/refs/tags/v5.16.0.tar.gz"
-  sha256 "6afc782dc7434ec3fff20d4d725e8980fdadb028924f3bc5771874d823eb54bb"
+  url "https://github.com/aws/aws-lc/archive/refs/tags/v5.17.0.tar.gz"
+  sha256 "c3b70500ed9e693ee9174bf5eb6a0c56210ceed7389dd4b72d0ad1a707836ff5"
   license all_of: ["Apache-2.0", "ISC", "OpenSSL", "MIT", "BSD-3-Clause"]
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class AwsLc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-lc-5.16.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1951d7a1ff0276ca33eef393491109889c899505aebe403c5c850d21b9714bbc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-lc-5.17.0"
+    sha256 cellar: :any, sonoma: "127a2e16500ba591df74262df61b9571baa37275c22c00e45a654a089e18c337"
   end
 
   depends_on "bindgen" => :build

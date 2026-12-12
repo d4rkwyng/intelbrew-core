@@ -2,8 +2,8 @@ class Docker < Formula
   desc "Pack, ship and run any application as a lightweight container"
   homepage "https://www.docker.com/"
   url "https://github.com/docker/cli.git",
-      tag:      "v29.10.1",
-      revision: "c48360f51c53d2029ab6721ad4d012f9e14df846"
+      tag:      "v29.10.2",
+      revision: "57d3ebd50e85d419aea23dcbab0d012e0863e930"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/docker/cli.git", branch: "master"
@@ -14,8 +14,8 @@ class Docker < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-29.10.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "8bd359af994321edd27e71f57e9d7e732ca1b5fff3d7a94fe0feb33699b98d4b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-29.10.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "a18c70a893abe6a1398214b70c9eecc32fe8029e8951e9499bd24f2424a7c595"
   end
 
   depends_on "go" => :build

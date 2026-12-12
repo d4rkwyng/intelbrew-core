@@ -12,6 +12,9 @@ class Hydra < Formula
     sha256 cellar: :any, sonoma: "0c1b7dbbaaf600b959c850103bbcbabc1e3f846af00ffa9f52c49ae3711e3468"
   end
 
+  deprecate! date: "2026-12-12", because: :repo_archived
+  disable! date: "2027-12-12", because: :repo_archived
+
   depends_on "pkgconf" => :build
   depends_on "libssh"
   depends_on "mariadb-connector-c"

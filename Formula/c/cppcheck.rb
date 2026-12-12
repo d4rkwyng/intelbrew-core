@@ -1,8 +1,8 @@
 class Cppcheck < Formula
   desc "Static analysis of C and C++ code"
   homepage "https://sourceforge.net/projects/cppcheck/"
-  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.22.0.tar.gz"
-  sha256 "d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b"
+  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.23.0.tar.gz"
+  sha256 "ea25fe22db2b8570f8a08b38ffd1d669ef08428a84e64a22089e5a9c5a1d17b6"
   license "GPL-3.0-or-later"
   head "https://github.com/cppcheck-opensource/cppcheck.git", branch: "main"
 
@@ -15,9 +15,8 @@ class Cppcheck < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cppcheck-2.22.0"
-    rebuild 2
-    sha256 sonoma: "2ad36620b8a472ece0ba0c0524ea0bb3ec89217111fd79a3b2f73596e24db88d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cppcheck-2.23.0"
+    sha256 sonoma: "86f484ea7e82fa99a055ed0d1d5d1f850924c757fc1d5edc5e5358e5043871a4"
   end
 
   depends_on "cmake" => :build

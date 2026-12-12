@@ -1,8 +1,8 @@
 class Rumdl < Formula
   desc "Markdown Linter and Formatter written in Rust"
   homepage "https://github.com/rvben/rumdl"
-  url "https://github.com/rvben/rumdl/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "e2993677f723cb4f9cc35fc75572746dee43c58bf09f86b0bb691f691d61d046"
+  url "https://github.com/rvben/rumdl/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "f63a7466e20af1d7ed1eb58122ea550f46ec63c8aff7557b6cd1ab40445d9c3d"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,8 @@ class Rumdl < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rumdl-0.4.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "3cea24697ad2fc02c53a8503e883e652af8d95be989f6f61ad01493c4830792d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rumdl-0.4.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "b8dc1570bd5ac2bcda04076212eab2870d32430e4048abc032e441c62599c9b3"
   end
 
   depends_on "rust" => :build

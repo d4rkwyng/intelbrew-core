@@ -1,8 +1,8 @@
 class Gopls < Formula
   desc "Language server for the Go language"
   homepage "https://github.com/golang/tools/tree/master/gopls"
-  url "https://github.com/golang/tools/archive/refs/tags/gopls/v0.24.0.tar.gz"
-  sha256 "5ecc22f581cafe4039873e2f28e0d045efecfb0dfc6ea51ee1345daa694cb6a9"
+  url "https://github.com/golang/tools/archive/refs/tags/gopls/v0.25.0.tar.gz"
+  sha256 "088e0a4abd3a07eaa675e5ef12443781178bb58262545cbb9557d9e0b3aa6477"
   license "BSD-3-Clause"
   head "https://github.com/golang/tools.git", branch: "master"
 
@@ -13,9 +13,8 @@ class Gopls < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gopls-0.24.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "2727f77c993f51c209cac07cf7cf16f99734d716841104430e8416a698fea8d4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gopls-0.25.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "c9e8a3a8b6477617f310aeadba5b2c030450e4013e8af6ac2181dc77db77d7d6"
   end
 
   depends_on "go" => :build

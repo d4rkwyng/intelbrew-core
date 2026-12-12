@@ -12,6 +12,8 @@ class Openlibm < Formula
     sha256 cellar: :any, sonoma: "d4621319d5e4f71be1fd0d3c0c1ca6fb7d65b284cb7b7c9475779481ef8fbd53"
   end
 
+  deny_network_access!
+
   def install
     lib.mkpath
     (lib/"pkgconfig").mkpath
