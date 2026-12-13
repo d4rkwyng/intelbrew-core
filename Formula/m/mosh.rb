@@ -4,12 +4,11 @@ class Mosh < Formula
   url "https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.tar.gz"
   sha256 "872e4b134e5df29c8933dff12350785054d2fd2839b5ae6b5587b14db1465ddd"
   license "GPL-3.0-or-later"
-  revision 43
+  revision 44
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mosh-1.4.0_43"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "32f02b7b8f0015e454973df2eb00bdf9ff14b8b527b0fd8c20e9de749526650b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mosh-1.4.0_44"
+    sha256 cellar: :any, sonoma: "e9a69a86819ff2691af1980858f0bd02669c61193ceda2c19ce09e46d7de6018"
   end
 
   head do

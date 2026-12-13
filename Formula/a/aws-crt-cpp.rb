@@ -4,11 +4,12 @@ class AwsCrtCpp < Formula
   url "https://github.com/awslabs/aws-crt-cpp/archive/refs/tags/v0.44.7.tar.gz"
   sha256 "3e107a0a2769a8dc1a25219d5b4b504d10d5a38bdd4cc41f02c042b270a33642"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-crt-cpp-0.44.7"
-    sha256 cellar: :any, sonoma: "755aa8266ec3f36e3bc9cefa33c6ab7238bd5e026dbc0aefffe7fafa35338f8f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-crt-cpp-0.44.7_1"
+    sha256 cellar: :any, sonoma: "69a4734aa42e47292b5658afe7eb831ac604d88a75ee3588ed9f64d34a47446a"
   end
 
   depends_on "cmake" => :build

@@ -9,12 +9,9 @@ class Ggshield < Formula
   head "https://github.com/GitGuardian/ggshield.git", branch: "main"
 
   bottle do
-    manifest_sha256 "59269b740a4a91dfda6a20194b49c7f74976f06862925e4bb52e4b1db3d8034d"
-    sha256 cellar: :any, arm64_golden_gate: "b802f40daf9d2eb1d034e0e59ed7ba7b6c97305be8bfa5bf6092efa4524a22ae"
-    sha256 cellar: :any, arm64_tahoe:       "8236029dc2e5adc291cf32bf63dde87aec7e8d32377a1fa41d3ab90ab920f7d3"
-    sha256 cellar: :any, arm64_sequoia:     "da41a9cabde800a88a8f30d3286759945738104812905471e86414712f2018d6"
-    sha256 cellar: :any, arm64_linux:       "4956777fcf9c3f78a10a6091f94947bfbce08676948bdbb78a8483142811898f"
-    sha256 cellar: :any, x86_64_linux:      "31c7072f2d102134624c1bc8233ce15566ddea59eec746b8f3dcf3e0cb3ac53e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ggshield-1.57.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "31d1e783fb90c26c89792c1a4b5efc956fad7a9230f8d285dfd7d175ceb0e2e6"
   end
 
   depends_on "pkgconf" => :build # for `rfc3161_client`
@@ -283,6 +280,8 @@ class Ggshield < Formula
     url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
     sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     without = %w[jeepney secretstorage] unless OS.linux?

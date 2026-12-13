@@ -6,6 +6,7 @@ class Openvino < Formula
   url "https://github.com/openvinotoolkit/openvino/archive/refs/tags/2026.5.1.tar.gz"
   sha256 "0321ace1d8a8e91b1e018cdf8df99ba142cca33ec1d36cddeb7236c081c50878"
   license "Apache-2.0"
+  revision 1
   compatibility_version 10
   head "https://github.com/openvinotoolkit/openvino.git", branch: "master"
 
@@ -15,8 +16,8 @@ class Openvino < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openvino-2026.5.1"
-    sha256 cellar: :any, sonoma: "341034cf307e125270b0d736c0a34530ea4fef8f046648e883715cd45fe59245"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openvino-2026.5.1_1"
+    sha256 cellar: :any, sonoma: "6247690f49169b7db0779fd65168ff8474fd95779c114a1d4a887bf94a698683"
   end
 
   depends_on "cmake" => [:build, :test]

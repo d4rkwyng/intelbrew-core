@@ -4,6 +4,7 @@ class AwsSdkCpp < Formula
   url "https://github.com/aws/aws-sdk-cpp/archive/refs/tags/1.11.949.tar.gz"
   sha256 "895d34a54c834ce01aa0593319045754c9cbf3897c3b94c0880c9b520000f581"
   license "Apache-2.0"
+  revision 1
   compatibility_version 3
   head "https://github.com/aws/aws-sdk-cpp.git", branch: "main"
 
@@ -12,8 +13,8 @@ class AwsSdkCpp < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-sdk-cpp-1.11.949"
-    sha256 cellar: :any, sonoma: "e9d642f2ad236a33b43d6b6f46bcea1b1b95ee5b78bdff204ca1fd28f5b56176"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-sdk-cpp-1.11.949_1"
+    sha256 cellar: :any, sonoma: "b467a432c95c25d789920044c8d49b0ace20dd1cd5ab6e1ff8a23d2e295cdb3d"
   end
 
   depends_on "cmake" => :build

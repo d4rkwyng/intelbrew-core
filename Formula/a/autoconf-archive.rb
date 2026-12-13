@@ -9,16 +9,21 @@ class AutoconfArchive < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/autoconf-archive-2026.11.11"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "bcdc197b4090a63f8f792720bbdb356b0a5f2f64aa8dbd650d09932d616d0fd6"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "e97d71f44779df6d3657e6ecda7c4d76b54ffc45601fbaa0c2a80062882f0754"
   end
 
+  depends_on "texinfo" => :build
   # autoconf-archive is useless without autoconf
   depends_on "autoconf"
 
   deny_network_access!
 
   def install
+    # Build `:all` bottle
+    contain_homebrew_prefix = %w[ChangeLog doc/ax_boost_base.texi doc/autoconf-archive.info-1 m4/ax_boost_base.m4]
+    inreplace contain_homebrew_prefix, "/opt/homebrew", HOMEBREW_PREFIX
+
     system "./configure", *std_configure_args
     system "make", "install"
   end

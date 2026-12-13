@@ -2,13 +2,12 @@ class Rpm < Formula
   desc "Standard unix software packaging tool"
   homepage "https://rpm.org/"
   # Using GitHub tarball rather than ftp.osuosl.org to support autobump
-  url "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.0-release/rpm-6.1.0.tar.bz2"
-  sha256 "f520810d27c74bf1c5d8b8885845c61e0c845f62d33e68b02e020633a8b62fe3"
+  url "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.1-release/rpm-6.1.1.tar.bz2"
+  sha256 "9ae1074c9a2888d616b40ddbaa1477683914b76d05a02e9671f59b3e09b844ad"
   license all_of: [
     "GPL-2.0-or-later",
     "LGPL-2.0-or-later", # rpm-sequoia
   ]
-  revision 1
   version_scheme 1
   compatibility_version 1
   head "https://github.com/rpm-software-management/rpm.git", branch: "master"
@@ -19,9 +18,8 @@ class Rpm < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rpm-6.1.0_1"
-    rebuild 2
-    sha256 sonoma: "5967c30fa2b8834deefb108449a5631c2e98443b948a0b3c66aa70a74d3e6876"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rpm-6.1.1"
+    sha256 sonoma: "872e50b910ec2650c55109bb40820887094c75f59772d61ceef05581c78d3df4"
   end
 
   depends_on "cmake" => :build
@@ -41,6 +39,7 @@ class Rpm < Formula
   depends_on "xz"
   depends_on "zstd"
 
+  uses_from_macos "llvm" => :build # for libclang
   uses_from_macos "bzip2"
 
   on_macos do
@@ -58,8 +57,8 @@ class Rpm < Formula
   conflicts_with "rpm2cpio", because: "both install `rpm2cpio` binaries"
 
   resource "rpm-sequoia" do
-    url "https://github.com/rpm-software-management/rpm-sequoia/archive/refs/tags/v1.10.2.tar.gz"
-    sha256 "ba740c16657498bb1a5a2b04472728089992e93a83d3584f00854b112dfd45df"
+    url "https://github.com/rpm-software-management/rpm-sequoia/archive/refs/tags/v1.10.3.tar.gz"
+    sha256 "64de2578534e2d46079050ba79d4c1a462d7aa2cde01e619ecf99b7084e58044"
 
     livecheck do
       url :url

@@ -2,11 +2,11 @@ class Curl < Formula
   desc "Get a file from an HTTP, HTTPS or FTP server"
   homepage "https://curl.se"
   # Don't forget to update both instances of the version in the GitHub mirror URL.
-  url "https://curl.se/download/curl-8.23.0.tar.bz2"
-  mirror "https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.bz2"
-  mirror "http://fresh-center.net/linux/www/curl-8.23.0.tar.bz2"
-  mirror "http://fresh-center.net/linux/www/legacy/curl-8.23.0.tar.bz2"
-  sha256 "95b22eb32bf6d1fa6e3e9463bdb61cece3efc56d86576a9b3cbd428246a6d854"
+  url "https://curl.se/download/curl-8.24.0.tar.bz2"
+  mirror "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.bz2"
+  mirror "http://fresh-center.net/linux/www/curl-8.24.0.tar.bz2"
+  mirror "http://fresh-center.net/linux/www/legacy/curl-8.24.0.tar.bz2"
+  sha256 "ceb3210eb2fb7b7fe7f461fb128da4eb7e71214717d7418ecfd01149041e7822"
   license "curl"
   compatibility_version 1
 
@@ -16,9 +16,8 @@ class Curl < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/curl-8.23.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "985b2727e0aad56dde5d859f974389516c0101152e9f1942b88e04cfe1dc4955"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/curl-8.24.0"
+    sha256 cellar: :any, sonoma: "8208488e97f601f98822871170939175dde675a804a9208feb9998c75cf40a45"
   end
 
   head do

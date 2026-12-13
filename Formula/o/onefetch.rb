@@ -1,15 +1,14 @@
 class Onefetch < Formula
   desc "Command-line Git information tool"
   homepage "https://github.com/o2sh/onefetch"
-  url "https://github.com/o2sh/onefetch/archive/refs/tags/3.3.0.tar.gz"
-  sha256 "bf9122e9e28a6d645092b20b8b931fe3eba08a94fe21679169ef39f016afe892"
+  url "https://github.com/o2sh/onefetch/archive/refs/tags/3.4.0.tar.gz"
+  sha256 "2f265a3bfbf75a0dbe8bec3a0cb29b89b0f00f9a10473876c7214cefafa9aa3d"
   license "MIT"
   head "https://github.com/o2sh/onefetch.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onefetch-3.3.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "485c0f9c5165b0ec14def93d75562fa44a30938870481d59cf5c8682df380f04"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onefetch-3.4.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "5423f0a2967f1904a673f277e13326846ce172112941dd9d3aa731306338f498"
   end
 
   # `cmake` is used to build `zlib`.

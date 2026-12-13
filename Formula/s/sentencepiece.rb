@@ -4,6 +4,7 @@ class Sentencepiece < Formula
   url "https://github.com/google/sentencepiece/archive/refs/tags/v0.2.3.tar.gz"
   sha256 "aeabf9b2ae1a77cda6e721ab1fb9f6e44b8ba4ddb8d7343dc5b02aec70fab324"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
   head "https://github.com/google/sentencepiece.git", branch: "master"
 
@@ -13,12 +14,8 @@ class Sentencepiece < Formula
   end
 
   bottle do
-    manifest_sha256 "0c86eb85e64800381400c0e8be263bf8a1e522c1e3af2cea84a83c64960f4273"
-    sha256               arm64_golden_gate: "15412518300368d569ceedd7328f5727cb65b7f4f48e7431688c5ec0fc47c61e"
-    sha256               arm64_tahoe:       "0d98818150326a68c6475201eadc63aa964c565a4f88370e44660e3fc7d059fc"
-    sha256               arm64_sequoia:     "7005bda46c44443d47b1c05d25e7f4f37e069acc86f38d53081a0f6dd2a4024e"
-    sha256               arm64_linux:       "3ea6ea21dc2de859c2aca3ea00d0a151d5993cc3df557e267c829f28085eb7f8"
-    sha256 cellar: :any, x86_64_linux:      "0b7c0e915c352e6642bd1b6d8ac68efe5f6148daed4434d1179ecd70cc395b94"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sentencepiece-0.2.3_1"
+    sha256 sonoma: "c10f0958a7c956b43604b334fde0fba91b05294c0f78d1e26652657dc4054d8e"
   end
 
   depends_on "cmake" => :build

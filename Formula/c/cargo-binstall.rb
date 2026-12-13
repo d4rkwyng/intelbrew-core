@@ -1,8 +1,8 @@
 class CargoBinstall < Formula
   desc "Binary installation for rust projects"
   homepage "https://github.com/cargo-bins/cargo-binstall"
-  url "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.29.0.tar.gz"
-  sha256 "de3fb6e79eb58bbfca7c0b7d7ad02d6cd647d94f7c817df742b5e14ffe88c3ea"
+  url "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.30.0.tar.gz"
+  sha256 "91b375158e32b421e11c463dc028c24a0ec5b69e6598f86c527c2897535f23f1"
   license "GPL-3.0-only"
   head "https://github.com/cargo-bins/cargo-binstall.git", branch: "main"
 
@@ -15,9 +15,8 @@ class CargoBinstall < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-binstall-1.29.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "421033de1b294c54e9b1f40e6893717b90451f0ef09e74c72bc5f4fb12468fb4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-binstall-1.30.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "a1171578042f86cd32b2db59c6b16a368c283c9b7c181c389c8c2d03f9c990cd"
   end
 
   depends_on "rust" => :build

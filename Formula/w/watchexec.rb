@@ -1,8 +1,8 @@
 class Watchexec < Formula
   desc "Execute commands when watched files change"
   homepage "https://watchexec.github.io/"
-  url "https://github.com/watchexec/watchexec/archive/refs/tags/v2.9.0.tar.gz"
-  sha256 "d4bdcd0445991a41ba1bdfacc336085d8357d06a20832adda391a106fd00447d"
+  url "https://github.com/watchexec/watchexec/archive/refs/tags/v2.9.1.tar.gz"
+  sha256 "ebf6ab9c51677893be97ac67519115b6d2f021973370c8645702b01ca950aa3e"
   license "Apache-2.0"
   head "https://github.com/watchexec/watchexec.git", branch: "main"
 
@@ -12,9 +12,8 @@ class Watchexec < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/watchexec-2.9.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "d385e103f3e39cc0275e47b23f2febd216dbcd858dc8d617391ff10f84470915"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/watchexec-2.9.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "81082084a7ff6e0853b4aec4b0ff9b16fd1c78d1c4b186d8a63d935d6e314f12"
   end
 
   depends_on "rust" => :build

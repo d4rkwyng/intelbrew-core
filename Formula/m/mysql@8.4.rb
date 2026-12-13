@@ -6,6 +6,7 @@ class MysqlAT84 < Formula
   url "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.1.tar.gz"
   sha256 "e4b78afe83375e672f674662725049e17db17db2fb18060c64933e54e1ec6502"
   license "GPL-2.0-only" => { with: "Universal-FOSS-exception-1.0" }
+  revision 1
 
   livecheck do
     url "https://dev.mysql.com/downloads/mysql/8.4.html?tpl=files&os=src&version=8.4",
@@ -14,8 +15,8 @@ class MysqlAT84 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql@8.4-8.4.13.1"
-    sha256 sonoma: "ac7bf6d97bf7ac77e14e770a19d0c7f581d791cff7088e9ed834061cd1ae3cfc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql@8.4-8.4.13.1_1"
+    sha256 sonoma: "3324f8d70ce295c3a2e22e1e805848b203854ba936e596c99e3e10ba3bfce2d0"
   end
 
   keg_only :versioned_formula

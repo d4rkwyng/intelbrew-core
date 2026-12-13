@@ -4,14 +4,13 @@ class Unar < Formula
   url "https://github.com/MacPaw/XADMaster/archive/refs/tags/v1.10.8.tar.gz"
   sha256 "652953d7988b3c33f4f52b61c357afd1a7c2fc170e5e6e2219f4432b0c4cd39f"
   license "LGPL-2.1-or-later"
-  revision 8
+  revision 9
   compatibility_version 1
   head "https://github.com/MacPaw/XADMaster.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/unar-1.10.8_8"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "2a1cc9a410d111c321fd2397fe95ca5ecaadc273227bc46d010d1ab93e0167e5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/unar-1.10.8_9"
+    sha256 cellar: :any, sonoma: "3f1015b9b367d46e07bf65744c92646be48003b803cc8af63742fb6a871e150c"
   end
 
   uses_from_macos "llvm" => :build

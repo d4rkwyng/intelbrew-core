@@ -6,13 +6,12 @@ class Awscurl < Formula
   url "https://files.pythonhosted.org/packages/cd/56/1be7bde543d3e167e5d0cb16298e3722c056f6abd25483b6bedbb9ed8530/awscurl-0.45.tar.gz"
   sha256 "d1e0ce56373b980685c685d4309adeb7f5628294afbce817bf391fe9454d5533"
   license "MIT"
-  revision 3
+  revision 4
   head "https://github.com/okigan/awscurl.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscurl-0.45_3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "6485f09fcd066714da888106c218d5c748c3d37db280b86a0e150127a1f29557"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscurl-0.45_4"
+    sha256 cellar: :any, sonoma: "3376d43c7f6077e8bf70c7f0c200dd5794c71e23e50e5ac797592135f3564ca7"
   end
 
   depends_on "aws-c-auth"

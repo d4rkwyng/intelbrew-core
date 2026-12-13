@@ -2,6 +2,7 @@ class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
   license "Apache-2.0"
+  revision 1
   compatibility_version 8
   head "https://github.com/grpc/grpc.git", branch: "master"
 
@@ -35,9 +36,8 @@ class Grpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "b415dca0c684ffde1790402858c5587b4dea074af9b952018949eae442a7f63d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0_1"
+    sha256 cellar: :any, sonoma: "c53f8ea3e0a9fe111b32ec429dfc8aa1019e7dd3c22c9cf3cd884aee8bc86bc4"
   end
 
   depends_on "cmake" => :build

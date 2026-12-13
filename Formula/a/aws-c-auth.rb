@@ -1,14 +1,14 @@
 class AwsCAuth < Formula
   desc "C99 library implementation of AWS client-side authentication"
   homepage "https://github.com/awslabs/aws-c-auth"
-  url "https://github.com/awslabs/aws-c-auth/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "faa8ac8aff348d5e69e4598a0e9a48efe049cd4410cec2a5988dcf68f6a14fd2"
+  url "https://github.com/awslabs/aws-c-auth/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "baab16c6d4b1ce0b2e77d3aef7ef2de766493e47506a78fdb198bd94d64d008e"
   license "Apache-2.0"
-  compatibility_version 4
+  compatibility_version 5
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-c-auth-1.1.0"
-    sha256 cellar: :any, sonoma: "37e552275053712966d47f14ffec0fbca19a2a51c1ceac73435ebe6139295385"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-c-auth-1.2.0"
+    sha256 cellar: :any, sonoma: "44e458a9d1f87b4c5514b458ab97bc9cf3c623e6600576a479a120d7c67583c3"
   end
 
   depends_on "cmake" => :build

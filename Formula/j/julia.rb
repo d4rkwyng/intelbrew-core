@@ -2,8 +2,8 @@ class Julia < Formula
   desc "Fast, Dynamic Programming Language"
   homepage "https://julialang.org/"
   # Use the `-full` tarball to avoid having to download during the build.
-  url "https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4-full.tar.gz"
-  sha256 "55bb4442c887a3e99f287b53c467fdd5e78e376344ea2a84865742d13a27d71c"
+  url "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz"
+  sha256 "bb3b574b1641c2889600863ee0182c31d2888eec27901471725090f08b1fd98e"
   license all_of: ["MIT", "BSD-3-Clause", "Apache-2.0", "BSL-1.0"]
   head "https://github.com/JuliaLang/julia.git", branch: "master"
 
@@ -17,9 +17,8 @@ class Julia < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/julia-1.13.4"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "99ec4449ee36e21c9d52f99499a58e9e64ca9bce92942fd14430fe3d71aaf27c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/julia-1.13.5"
+    sha256 cellar: :any, sonoma: "ff73e779ad5e360a3ad7b8817e790ba4552827d4a430441cca9324678b19a239"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM

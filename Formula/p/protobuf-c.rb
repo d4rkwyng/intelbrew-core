@@ -4,13 +4,12 @@ class ProtobufC < Formula
   url "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz"
   sha256 "e2c86271873a79c92b58fef7ebf8de1aa0df4738347a8bd5d4e65a80a16d0d24"
   license "BSD-2-Clause"
-  revision 20
+  revision 21
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/protobuf-c-1.5.2_20"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "e37468e6329802f98e96f1f27629d5c7bf781555b030918ecf991610e7c1bdbf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/protobuf-c-1.5.2_21"
+    sha256 cellar: :any, sonoma: "9a0433918101ef19c26ff3d09aa1cacb33ab947694286d608819add8252950c6"
   end
 
   head do

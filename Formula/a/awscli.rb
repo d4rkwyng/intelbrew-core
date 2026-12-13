@@ -6,12 +6,13 @@ class Awscli < Formula
   url "https://github.com/aws/aws-cli/archive/refs/tags/2.43.7.tar.gz"
   sha256 "06877cf4e2394f14406f69d42f9c20ae06a9b8849c05f22c59cec0727fa0a405"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
   head "https://github.com/aws/aws-cli.git", branch: "v2"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscli-2.43.7"
-    sha256 cellar: :any, sonoma: "16a84949c87e985ddc8a5dd9b73e876a02382ca4659ef4671c02b9918e78d89d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/awscli-2.43.7_1"
+    sha256 cellar: :any, sonoma: "3a8e8d7a2d6dddfe48a9d1f9bc73e352428ea3f616bdbaa41ff993a5b23afacc"
   end
 
   depends_on "aws-c-auth"

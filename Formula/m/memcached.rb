@@ -1,8 +1,8 @@
 class Memcached < Formula
   desc "High performance, distributed memory object caching system"
   homepage "https://memcached.org/"
-  url "https://www.memcached.org/files/memcached-1.6.46.tar.gz"
-  sha256 "a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e"
+  url "https://www.memcached.org/files/memcached-1.6.47.tar.gz"
+  sha256 "1a8ecf423b528147f8fb7a1ef36228e09e705ca58f8f8aa2efc09e7d43b5b13e"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Memcached < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/memcached-1.6.46"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "aa1615fbc4711bd15eda95e47c734bb70f6f094c06c52b7262b58da2ebfecd60"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/memcached-1.6.47"
+    sha256 cellar: :any, sonoma: "87d3e4b85ddcf2aaa33a2bae4b821dd4e425165cfc9405ab85bcdaf4dd8eb245"
   end
 
   head do
