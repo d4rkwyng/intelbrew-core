@@ -2,7 +2,7 @@ class Gstreamer < Formula
   desc "Development framework for multimedia applications"
   homepage "https://gstreamer.freedesktop.org/"
   license all_of: ["LGPL-2.0-or-later", "LGPL-2.1-or-later", "MIT"]
-  revision 1
+  revision 2
   compatibility_version 1
 
   stable do
@@ -26,8 +26,8 @@ class Gstreamer < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gstreamer-1.28.10_1"
-    sha256 sonoma: "5393c2ea482b6249984fbb742d72b44bfec23bc832124f5f42f09b062b526a6a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gstreamer-1.28.10_2"
+    sha256 sonoma: "b1448ef8e1ac668daf3ba972efde5264c411b536b1491ca103a210cdf383b8b2"
   end
 
   head do
@@ -195,6 +195,7 @@ class Gstreamer < Formula
       -Dgst-plugins-bad:opencv=disabled
       -Dgst-plugins-bad:sctp=enabled
       -Dgst-plugins-bad:sctp-internal-usrsctp=disabled
+      -Dgst-plugins-bad:vulkan=disabled
       -Dgst-plugins-good:soup=enabled
       -Dgst-plugins-rs:closedcaption=enabled
       -Dgst-plugins-rs:dav1d=enabled

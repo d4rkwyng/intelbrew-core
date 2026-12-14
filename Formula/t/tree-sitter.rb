@@ -1,8 +1,8 @@
 class TreeSitter < Formula
   desc "Incremental parsing library"
   homepage "https://tree-sitter.github.io/"
-  url "https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.2.tar.gz"
-  sha256 "356528363bf7fbad12a2cfeb5a2678c0118ef886a4d69ad9a379db5fdef0735f"
+  url "https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.3.tar.gz"
+  sha256 "4aa0c32f52ea3088a26e96caded6c663ff8f10069a0e11011f15f320c0e0e0d7"
   license "MIT"
   compatibility_version 2
   head "https://github.com/tree-sitter/tree-sitter.git", branch: "master"
@@ -13,8 +13,8 @@ class TreeSitter < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tree-sitter-0.27.2"
-    sha256 cellar: :any, sonoma: "b9f4c2e23cbfbd5fc360dd588d44241ee73fed57c1c09e85f2f8787fe13fc74c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tree-sitter-0.27.3"
+    sha256 cellar: :any, sonoma: "01a8ffe716328dcf76c74efcb929a6e11d0d767047811265ef5bad3dd61d5131"
   end
 
   deny_network_access!

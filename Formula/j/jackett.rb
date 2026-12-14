@@ -1,14 +1,14 @@
 class Jackett < Formula
   desc "API Support for your favorite torrent trackers"
   homepage "https://github.com/Jackett/Jackett"
-  url "https://github.com/Jackett/Jackett/archive/refs/tags/v0.25.143.tar.gz"
-  sha256 "c4730a9108c83f635209d7b1b05077b3731b1e161937350d905c01c2f451759a"
+  url "https://github.com/Jackett/Jackett/archive/refs/tags/v0.25.153.tar.gz"
+  sha256 "362a92e0f68fd57bae6864bff18cda20e50906a1619c5475eec40ef742828932"
   license "GPL-2.0-only"
   head "https://github.com/Jackett/Jackett.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jackett-0.25.143"
-    sha256 cellar: :any, sonoma: "8bcc58d1c054af0fb8e7a848522f4fb30f942c9624899558e5f9021f8d752ef5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jackett-0.25.153"
+    sha256 cellar: :any, sonoma: "63edacae01809b6a99cf37736d6149b9a8e0c3eaacb8ea265b9f3e6d0a1782c6"
   end
 
   depends_on "dotnet@10"

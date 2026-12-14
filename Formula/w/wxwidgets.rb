@@ -1,24 +1,21 @@
 class Wxwidgets < Formula
   desc "Cross-platform C++ GUI toolkit"
   homepage "https://www.wxwidgets.org"
-  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.3.4/wxWidgets-3.3.4.tar.bz2"
-  sha256 "815c16cafa4fcbfcf25c5c0a3418309c62257b8a3b6f91d85a1367a134f98c98"
+  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2"
+  sha256 "e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9"
   license "LGPL-2.0-or-later" => { with: "WxWindows-exception-3.1" }
-  compatibility_version 3
+  compatibility_version 4
   head "https://github.com/wxWidgets/wxWidgets.git", branch: "master"
 
   livecheck do
     url :stable
-    strategy :github_latest
+    strategy :github_releases
+    regex(/^v?(\d+\.\d*[02468](?:\.\d+)*)$/i)
   end
 
   bottle do
-    manifest_sha256 "e8c03875ff7b9e94e5b46bd638b3b8f43d620be33aebe22cd843b5e048b71c35"
-    sha256 cellar: :any, arm64_golden_gate: "0f554fde69b6abacfc3c6ed0f39611c9419295d8f6e19933300fe7028ee9359b"
-    sha256 cellar: :any, arm64_tahoe:       "a35d29c7870c3fe42f0f2688cd8c9d815db1887df164f16b52086ea44bbba1bc"
-    sha256 cellar: :any, arm64_sequoia:     "1244fb20ec6bd39217ad73118995696761a776f66a47f8f38761f0eb29d83892"
-    sha256 cellar: :any, arm64_linux:       "fa20fca19dae32d7e923c8088618dce8e4edfb32ff8b9cfb9cd2a24fb7fc94dc"
-    sha256 cellar: :any, x86_64_linux:      "07a9b1f8587df1e98500cda649aea6f035894619fcf61f089749da6d805872d3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wxwidgets-3.4.0"
+    sha256 cellar: :any, sonoma: "e745cec3269522de4ca2a84d6ce1ff61eb1c3a8d64615675fa6fddcdfb4d8d32"
   end
 
   depends_on "pkgconf" => :build
@@ -49,19 +46,11 @@ class Wxwidgets < Formula
     depends_on "zlib-ng-compat"
   end
 
-  # Restore public `wxRibbonBar::AcceptsFocus()` for wxPython
-  patch do
-    url "https://github.com/wxWidgets/wxWidgets/commit/056bf3193a97d470d560b782b9f184017aa0593a.patch?full_index=1"
-    sha256 "467164bda254b801723fbf131f250b596a1fbced1336abb5f613598559397f4b"
-    type :unofficial
-    resolves "https://github.com/wxWidgets/wxWidgets/pull/27203"
-  end
-
   deny_network_access!
 
   def install
     # Remove all bundled libraries excluding `nanosvg` which isn't available as formula
-    %w[catch pcre libwebp].each { |l| rm_r(buildpath/"3rdparty"/l) }
+    rm_r(Dir["3rdparty/*"] - ["3rdparty/nanosvg"])
     %w[expat jpeg png tiff zlib].each { |l| rm_r(buildpath/"src"/l) }
 
     args = [
@@ -117,6 +106,8 @@ class Wxwidgets < Formula
       }
     CPP
     flags = shell_output("#{bin}/wx-config --cxxflags --libs base").split
+    # Intelbrew: Apple clang 16 defaults to gnu++98 and wx-config gives no -std; wx 3.4.0's headers need C++11.
+    flags.unshift("-std=c++17") if version.to_s == "3.4.0"
     system ENV.cxx, "test.cpp", "-o", "test", *flags
     assert_equal "HOMEBREW", shell_output("./test")
   end

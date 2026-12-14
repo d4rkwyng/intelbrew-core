@@ -7,12 +7,9 @@ class Libgsf < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "71e7d4058e7445483668e0cdd2369c714660d4ad64b8c02b52c363da27f39c5e"
-    sha256 arm64_golden_gate: "bd7a9f597df56731ef5cf30da0056daf00bf28db02147bdf0edf7be435c586b4"
-    sha256 arm64_tahoe:       "b51950a7ba586233cb5d8a39648db343adf549bcea8e4e14fc55407ea63391c8"
-    sha256 arm64_sequoia:     "c5f8fafc3c614c14054d1efe32a590f7ab071ae1994a4bd5803603268fbdd842"
-    sha256 arm64_linux:       "d7f42a64ee35729499053dd88aee6ab425d7934c9a64414934fdae10d794e71f"
-    sha256 x86_64_linux:      "993d46554f6c3d2536ff12815e1ab4ac5db3343ed31f6aa034a95ea4bef49d5a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgsf-1.14.61"
+    rebuild 1
+    sha256 sonoma: "cfaaede4fef95c8a109117963b271ddd22b598fbed49547855caa3c50c9d8ef8"
   end
 
   head do

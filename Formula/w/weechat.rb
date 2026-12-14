@@ -1,15 +1,18 @@
 class Weechat < Formula
   desc "Extensible IRC client"
   homepage "https://weechat.org/"
-  url "https://weechat.org/files/src/weechat-4.10.5.tar.xz"
-  sha256 "1ad22c0ede147d952cf9eaa35a61c2327b05fb3d90b295234392559cb2f866ad"
+  url "https://weechat.org/files/src/weechat-4.10.6.tar.xz"
+  sha256 "914263792e669252e0c0be0f4d671a182934efc2be4ab71576e5ad753cbc4a09"
   license "GPL-3.0-or-later"
   head "https://github.com/weechat/weechat.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/weechat-4.10.5"
-    rebuild 1
-    sha256 sonoma: "6d0d5ccaa1851efd691e357b8e4759f1a7b6ceb8d7f417333693f94413b17f2e"
+    manifest_sha256 "864da1e577fb51e8cfc114dc362b4a38f9aad14c1300c549766e28efc8c70bce"
+    sha256 arm64_golden_gate: "2159fd1163a2695654cf7aaa7bff02fe7c3c1afbf81fe86e946a595e57076b2d"
+    sha256 arm64_tahoe:       "7586033e8626db28ce8ed83356ef2449cd8ec78475347258dbdb84627c5a8f7a"
+    sha256 arm64_sequoia:     "0028da86651e01620263e3285044be50ee8b16e6df12320ea647d9d9476ea29f"
+    sha256 arm64_linux:       "c11e5227e0945b916bf43192824bef5c330b56c4a651417716eb4d4c4347737f"
+    sha256 x86_64_linux:      "dee9b243dbb39b969c7d4dc7d9d4c98e96de45ec59a7db633b865c23a027b5fb"
   end
 
   depends_on "asciidoctor" => :build

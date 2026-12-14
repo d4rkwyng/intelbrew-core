@@ -8,12 +8,9 @@ class Raylib < Formula
   head "https://github.com/raysan5/raylib.git", branch: "master"
 
   bottle do
-    manifest_sha256 "1be5c3447b04f7843c0d0d02c7143a71389b052a5babfee68430a46899b419d0"
-    sha256 cellar: :any, arm64_golden_gate: "673a7b53ade625117feee008a1a88a77ca068c5c01cfd9981c13f727f6a57540"
-    sha256 cellar: :any, arm64_tahoe:       "a0f742f031ea902a5762fe6aded4461ffcad8d4c5d235b30f46919e01830a267"
-    sha256 cellar: :any, arm64_sequoia:     "87705d21de2e87e0128096bb059310f1cc4bd0673a543b5f55a9b0e4f5d43191"
-    sha256 cellar: :any, arm64_linux:       "0e0d6c2733a90fea8435402d5944b09ed587ec65576a4f0dbb9384c7459bbd15"
-    sha256 cellar: :any, x86_64_linux:      "817953eff8058abeeb098a5faed76159947d2368190107fee34f5d404f1b2cd3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/raylib-6.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "96e2aabbafc865c3a3580334ad74ce16ed525ef200ec850cafc44cfba33fa6da"
   end
 
   depends_on "cmake" => :build

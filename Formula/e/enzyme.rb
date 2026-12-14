@@ -1,8 +1,8 @@
 class Enzyme < Formula
   desc "High-performance automatic differentiation of LLVM"
   homepage "https://enzyme.mit.edu"
-  url "https://github.com/EnzymeAD/Enzyme/archive/refs/tags/v0.0.313.tar.gz"
-  sha256 "e08602654bb08701b5a0c81c6da1640bfcb1e6035256bd808aa9ac6bbf281dea"
+  url "https://github.com/EnzymeAD/Enzyme/archive/refs/tags/v0.0.315.tar.gz"
+  sha256 "67cf6718939dab8aedffdd966f0d0c3db06e68403ea8f92fe34c58356a357892"
   license "Apache-2.0" => { with: "LLVM-exception" }
   head "https://github.com/EnzymeAD/Enzyme.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Enzyme < Formula
   end
 
   bottle do
-    manifest_sha256 "5d4ba617d3b52bb5093f88f868e5535c979a1c259b484346bf44bc353410e16d"
-    sha256 cellar: :any, arm64_golden_gate: "2f29b655573e1c882869b2d36946c3c8b3c8baedf5aabe6be7f7da48b41f6d90"
-    sha256 cellar: :any, arm64_tahoe:       "60a3aa763330a507225bc35c7a1f174e00abed43265e3a89e47f1218040b074d"
-    sha256 cellar: :any, arm64_sequoia:     "c46a96a9b5441b81de3286efa23ba1cc5f1468bd9ca3f35b2d2310342b911bc5"
-    sha256 cellar: :any, arm64_linux:       "10e02cf4ae93e6b636e9dbceb4bfbd12a4f0c27f2262f2dedaaa903e6efc9b7d"
-    sha256 cellar: :any, x86_64_linux:      "b6715fb7b35a0b06599780903654e6e3fcb13b761f6970c092ab2dbdd1807f8d"
+    manifest_sha256 "d715ea38dabba18d1a280f78b906f9b3369ec3e7f2456e4b4bd4255316d4afbb"
+    sha256 cellar: :any, arm64_golden_gate: "8fbb642de47c5b356eaa0b9ab566e93b2a01a8e96148c4fc27408067936ce5d2"
+    sha256 cellar: :any, arm64_tahoe:       "63fe17b23616be8b6161a89559ea0d11ab5a3ac34e975a9a9c55d107c4dd47b3"
+    sha256 cellar: :any, arm64_sequoia:     "cdcd96d22731f3115e5521e53d727ab11b4f25010ba315beffd5eb5288e03d49"
+    sha256 cellar: :any, arm64_linux:       "e464fe727290b1547bd330b14a5511dfe1c291f07606b550a316d20df01018e2"
+    sha256 cellar: :any, x86_64_linux:      "0c1b614b839022d79aedd5e5ce5cbcdbcbc44a28522fcd759dbb8674066d7ded"
   end
 
   depends_on "cmake" => :build

@@ -10,12 +10,9 @@ class Odin < Formula
   head "https://github.com/odin-lang/Odin.git", branch: "master"
 
   bottle do
-    manifest_sha256 "1994615253b717ba1ddfd51979484e62860c0201ea79bed5d232facf6aea4817"
-    sha256               arm64_golden_gate: "d6e09efd72fec2dd26f6dbb2626a2f7e6d1fd974c9d5aa948d87a51496ba9317"
-    sha256               arm64_tahoe:       "eab16ec0b3e453648f84fd34299696995b238274275a16d82dab350f67b1ec62"
-    sha256               arm64_sequoia:     "990a1d0353bba4d46dc0b52166564bc51e45df18ae6ba18dcc9d21c3a739309e"
-    sha256 cellar: :any, arm64_linux:       "cb096e246dd1cd8815f27885bdd2e9aeba6cb888ed679ca7af0f7414323a265c"
-    sha256 cellar: :any, x86_64_linux:      "aff9f5b117fdcd9c5032af43a048f391717ed9b89a6587fbf9a1d2d853b45789"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/odin-2026-12"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "eada4dd7a786131de2d6196540cddeb575e45552849b5c72477e1ba3bdf87e03"
   end
 
   depends_on "glfw" => :no_linkage

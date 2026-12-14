@@ -1,8 +1,8 @@
 class ImagemagickFull < Formula
   desc "Tools and libraries to manipulate images in many formats"
   homepage "https://imagemagick.org"
-  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz"
-  sha256 "c90991757eaff744e6a03be56a6ecbce5d72447f009b1e2e742edaabfab4137f"
+  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz"
+  sha256 "5e0a1e8bee1cf891e543e79c14e2f5debd44a40fe6badf6ae4471fdb20581038"
   license "ImageMagick"
   head "https://github.com/ImageMagick/ImageMagick.git", branch: "main"
 
@@ -13,9 +13,8 @@ class ImagemagickFull < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/imagemagick-full-7.1.2-37"
-    rebuild 1
-    sha256 sonoma: "f6522d462bc384d61beacfdaa241969f49597750d2559005ff80fc6822fc0c98"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/imagemagick-full-7.1.2-38"
+    sha256 sonoma: "8a49b7e77ae944163ce0009859fc298602bf696a6b5bd3991189f14505b50622"
   end
 
   keg_only :versioned_formula

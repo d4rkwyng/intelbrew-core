@@ -7,6 +7,7 @@ class FfmpegAT6 < Formula
   # to configure to activate them. In this case, FFmpeg's license changes to GPL v2+.
   # Passing `--enable-version3` changes the license to GPL v3+.
   license "GPL-3.0-or-later"
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -15,9 +16,8 @@ class FfmpegAT6 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ffmpeg@6-6.1.7"
-    rebuild 1
-    sha256 sonoma: "b3b6a40ae7f9714e11da758620c73aa22b34e3f11c4c540ef18c63853017bced"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ffmpeg@6-6.1.7_1"
+    sha256 sonoma: "701c608842cadf970c5a31dbad6b70ea452b2b1db4aef92a55f0cc2b6f608b97"
   end
 
   keg_only :versioned_formula

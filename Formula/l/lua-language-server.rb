@@ -3,15 +3,14 @@ class LuaLanguageServer < Formula
   homepage "https://luals.github.io"
   # pull from git tag to get submodules
   url "https://github.com/LuaLS/lua-language-server.git",
-      tag:      "3.19.2",
-      revision: "b144c872f081373a893b55979142fed651e4425a"
+      tag:      "3.19.4",
+      revision: "3118a3da0a6758930aa8586552dec61b4129132e"
   license "MIT"
   head "https://github.com/LuaLS/lua-language-server.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lua-language-server-3.19.2"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "aecffdee96174b4e26d0585d6767098d4e487fc323bca9b259c42c7b2aac3fb2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lua-language-server-3.19.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "9a4bc31f0cd8994ad6d94d8b3e999556de287ce91099623da60153b2c3cc1474"
   end
 
   depends_on "ninja" => :build

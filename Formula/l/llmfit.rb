@@ -1,14 +1,14 @@
 class Llmfit < Formula
   desc "Find what models run on your hardware"
   homepage "https://github.com/AlexsJones/llmfit"
-  url "https://static.crates.io/crates/llmfit/llmfit-1.1.22.crate"
-  sha256 "b9b999b1970911ff560757291d08aeeee853336f25d097d99ba547ccf9e1471a"
+  url "https://static.crates.io/crates/llmfit/llmfit-1.1.23.crate"
+  sha256 "17717d1499901becb9113aa1128dd512dad870c4002dd72fc7b657b993709c67"
   license "MIT"
   head "https://github.com/AlexsJones/llmfit.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llmfit-1.1.22"
-    sha256 cellar: :any_skip_relocation, sonoma: "e90c4e61ded5314286de984d806554743a1b6f0ba32324a610312a8e85ce3dcc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llmfit-1.1.23"
+    sha256 cellar: :any_skip_relocation, sonoma: "91100606883491ff77d95591e8d741c823a34908d37e6e1c7fee4d9e41aaf45d"
   end
 
   depends_on "rust" => :build
