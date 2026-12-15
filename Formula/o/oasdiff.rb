@@ -1,8 +1,8 @@
 class Oasdiff < Formula
   desc "OpenAPI Diff and Breaking Changes"
   homepage "https://www.oasdiff.com/"
-  url "https://github.com/oasdiff/oasdiff/archive/refs/tags/v1.44.0.tar.gz"
-  sha256 "f626a997e86c74a0065b813b7e7caea7b406ce71145b004660feecfb11eec1ce"
+  url "https://github.com/oasdiff/oasdiff/archive/refs/tags/v1.45.0.tar.gz"
+  sha256 "0b236d10273e1ebb8fb430fb69ec81aa540c6f3b3bac174a4b00d67cd26ed03e"
   license "Apache-2.0"
   head "https://github.com/oasdiff/oasdiff.git", branch: "main"
 
@@ -13,8 +13,8 @@ class Oasdiff < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oasdiff-1.44.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "145d0cd376bba8028dfdee74a250b83f95707fb28f77a70b945f55bf92d4b2a3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oasdiff-1.45.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "20e14ff085bccc73f2a9321fc78f555ac2dd3f03b21b8bedc2b6500425b25eaa"
   end
 
   depends_on "go" => :build

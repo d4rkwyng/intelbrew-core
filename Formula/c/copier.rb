@@ -8,12 +8,9 @@ class Copier < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "adf45553c3402f43ab9ccd0a025712b745a07529554c92f55ecf2224ff677082"
-    sha256 cellar: :any, arm64_golden_gate: "264774d30e5ca6ba028a39fc50ee435023b5ace9d58d7b2c846f009e05dbb5c1"
-    sha256 cellar: :any, arm64_tahoe:       "7f904086013db8bfb694258ef9acedb7ba0e308a70c6c57f53b77022a921f9c6"
-    sha256 cellar: :any, arm64_sequoia:     "f393c982943c5d312fd214174f538907577886d3b1f507897c607f096bfd1226"
-    sha256 cellar: :any, arm64_linux:       "decb869b8f7c3131fc9696bdc85ffcf6216234718d8021a975320c0cac4ce9c8"
-    sha256 cellar: :any, x86_64_linux:      "073dffbbb2fca62092949003d39742daa6e02e37985026f8ff5f731594c4cf18"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/copier-9.19.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "bd0f6da024de6d839f01d00c39059594b711e82680695dfa1d044559e62e3f2e"
   end
 
   depends_on "libyaml"

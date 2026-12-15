@@ -1,16 +1,16 @@
 class Lefthook < Formula
   desc "Fast and powerful Git hooks manager for any type of projects"
   homepage "https://github.com/evilmartians/lefthook"
-  url "https://github.com/evilmartians/lefthook/archive/refs/tags/v2.3.2.tar.gz"
-  sha256 "bf5d73e74d0e6fdfe0590581f90c98eee5510960db1151221317fccbe8e8e267"
+  url "https://github.com/evilmartians/lefthook/archive/refs/tags/v2.3.3.tar.gz"
+  sha256 "e5dfe418bcacd852bdeb2f2b77a550650043c18f20232d4d192e3c7c3d982173"
   license "MIT"
   head "https://github.com/evilmartians/lefthook.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lefthook-2.3.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "7dfc87f8aa9665468b64484a7b15621c48a50d14fa124e081ac896799267c889"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lefthook-2.3.3"
+    sha256 cellar: :any_skip_relocation, sonoma: "6571cd98ee4b96eab8923ec6bf6236b12ed0d11712ec0c7d901c930ffd6798fd"
   end
 
   depends_on "go" => :build

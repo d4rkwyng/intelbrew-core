@@ -1,13 +1,13 @@
 class Officecli < Formula
   desc "Read, edit, and automate Office documents (.docx, .xlsx, .pptx)"
   homepage "https://github.com/iOfficeAI/OfficeCLI"
-  url "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.164.tar.gz"
-  sha256 "1865dd271413e0416ce66edd1c5fcff20362e529541369b9cc9ab2df47663028"
+  url "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.165.tar.gz"
+  sha256 "48f2c90c02b0277fa0fb774a73fc9e58ad3218b2a4e27ecbfc51969b53bc2b89"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/officecli-1.0.164"
-    sha256 cellar: :any_skip_relocation, sonoma: "326e145f45b3b3f912ad6ac8504e741ad02a5ca54db122e235c7a3e6ca3b7ed2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/officecli-1.0.165"
+    sha256 cellar: :any_skip_relocation, sonoma: "93692db6dabba05af17df9f991801b77e8b33f4d39cf7d178c33698eb3dcbf92"
   end
 
   depends_on "dotnet@10"

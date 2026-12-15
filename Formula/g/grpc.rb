@@ -2,13 +2,12 @@ class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
   license "Apache-2.0"
-  revision 1
   compatibility_version 8
   head "https://github.com/grpc/grpc.git", branch: "master"
 
   stable do
-    url "https://github.com/grpc/grpc/archive/refs/tags/v1.86.0.tar.gz"
-    sha256 "03d350c8823a82a01612032a564a98d98bf20755d66dbc23107a853c5517cf32"
+    url "https://github.com/grpc/grpc/archive/refs/tags/v1.86.1.tar.gz"
+    sha256 "b53ea98ecd8f5faeb0243aa51e9890ebe2e3350c7c1fbb32b5704cea08d95f29"
 
     resource "grpc-proto" do
       url "https://github.com/grpc/grpc-proto/archive/dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f.tar.gz"
@@ -36,8 +35,8 @@ class Grpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.0_1"
-    sha256 cellar: :any, sonoma: "c53f8ea3e0a9fe111b32ec429dfc8aa1019e7dd3c22c9cf3cd884aee8bc86bc4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grpc-1.86.1"
+    sha256 cellar: :any, sonoma: "363ac2c3db75cb731c27251834e379365958d0bb32125b1210b625700fde7b79"
   end
 
   depends_on "cmake" => :build

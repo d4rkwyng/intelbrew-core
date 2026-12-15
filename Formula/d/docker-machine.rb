@@ -1,9 +1,9 @@
 class DockerMachine < Formula
   desc "Create Docker hosts locally and on cloud providers"
   homepage "https://docs.gitlab.com/runner/executors/docker_machine.html"
-  url "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/archive/v0.16.2-gitlab.70/docker-machine-v0.16.2-gitlab.70.tar.bz2"
-  version "0.16.2-gitlab.70"
-  sha256 "4729c5574c62d2b9023324dcd8483847e8ffe9f22407ea64e4cefa0250c9d479"
+  url "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/archive/v0.16.2-gitlab.71/docker-machine-v0.16.2-gitlab.71.tar.bz2"
+  version "0.16.2-gitlab.71"
+  sha256 "b5c58c6585bf8a74bc9dab8e13260c7e53353bf771f7be52127b1ec432a29ba3"
   license "Apache-2.0"
   compatibility_version 1
   head "https://gitlab.com/gitlab-org/ci-cd/docker-machine.git", branch: "main"
@@ -14,9 +14,8 @@ class DockerMachine < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-machine-0.16.2-gitlab.70"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "3ad7efc5b531bec7eacaf5bb59b9fa5c95e93b5a7cf17da8713364777323f6f4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/docker-machine-0.16.2-gitlab.71"
+    sha256 cellar: :any_skip_relocation, sonoma: "c7fb22d6168a3a5196a1ba6059cb35a4afbd24c8657ee7e7af59e5d84799c67b"
   end
 
   # After Docker ended support for original docker-machine[^1], we have used

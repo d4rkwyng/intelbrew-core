@@ -1,8 +1,8 @@
 class Pixi < Formula
   desc "Package management made easy"
   homepage "https://pixi.sh"
-  url "https://github.com/prefix-dev/pixi/archive/refs/tags/v0.86.0.tar.gz"
-  sha256 "20bc6933bbf2cea1294ae82ba159493d91826c5c84aaf7dbcda2ce81def8ebc2"
+  url "https://github.com/prefix-dev/pixi/archive/refs/tags/v0.87.0.tar.gz"
+  sha256 "38d003bf16be3a8ba322fbcc0d16e2e66e087763e1588e9b03dca3db0edd34b9"
   license "BSD-3-Clause"
   head "https://github.com/prefix-dev/pixi.git", branch: "main"
 
@@ -15,8 +15,8 @@ class Pixi < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pixi-0.86.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "39b6ceae8216299e6d7bc20966d31bbc3445f12055ad9aa4c84c61684879e817"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pixi-0.87.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "27abb506058d27a97ac4f3229c3d01f44a92189238043991226fcd1fd139aaeb"
   end
 
   depends_on "cmake" => :build

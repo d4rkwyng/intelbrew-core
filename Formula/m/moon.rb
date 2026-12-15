@@ -5,8 +5,8 @@ class Moon < Formula
   head "https://github.com/moonrepo/moon.git", branch: "master"
 
   stable do
-    url "https://github.com/moonrepo/moon/archive/refs/tags/v2.6.9.tar.gz"
-    sha256 "28ec9a9b49495719e2a1fab3558d25e4f7c462608917835448e4850898ca19a1"
+    url "https://github.com/moonrepo/moon/archive/refs/tags/v2.6.10.tar.gz"
+    sha256 "4fcc69744800ba9ac2d0e7cf5a3f1323f386326bf8ec3e33e231215831cc3ba8"
 
     resource "git-url-parse" do
       url "https://static.crates.io/crates/git-url-parse/git-url-parse-0.6.0.crate"
@@ -28,9 +28,12 @@ class Moon < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/moon-2.6.9"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "5209de8f249215c2b30a0fe3aa0251b9838bdeef647aa1ecb971d48221e1812c"
+    manifest_sha256 "f800dd0cf2f475a2aa0bfe5567f905657ee6497ac3c6e86a25acbe9b68557016"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "24510a1721e84d254725d39b34a021667e9e0ca1dc52faa7d075d7aa90507223"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "19d856f839d9d9f8b0568fffa87e4d83a7446fc7d76ce1ded40fb48490cc42a0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "adee39ee36701ac0fff66ef67612adf356b3986fe32799f86720853bfb117c0f"
+    sha256 cellar: :any,                 arm64_linux:       "66e8958e78662228328127b8b8c3b893720a5ff9d7bb5b058d962728f7dcedd8"
+    sha256 cellar: :any,                 x86_64_linux:      "e3d9790bd9be08b279a6c1b8010eeafb99fbc0f39d1db414f3bea9fc8fc0a674"
   end
 
   depends_on "pkgconf" => :build

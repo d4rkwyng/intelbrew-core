@@ -1,15 +1,14 @@
 class Render < Formula
   desc "Command-line interface for Render"
   homepage "https://render.com/docs/cli"
-  url "https://github.com/render-oss/cli/archive/refs/tags/v2.43.0.tar.gz"
-  sha256 "385efe96798a56aa7d73947669103fd1cbde9f0c068510ae7e843f70be0fdda4"
+  url "https://github.com/render-oss/cli/archive/refs/tags/v2.44.0.tar.gz"
+  sha256 "3d4ac8a5738642c13cb20d93510bcd330819b398fa5f55097e7d12c58b407718"
   license "Apache-2.0"
   head "https://github.com/render-oss/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/render-2.43.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "2b7c5dfbc4409e4beba7d66d47cbb95d9bf61c1af211be776015cb72c3e7d42c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/render-2.44.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "6f08f0dca8d694962b6a144067fa995891d3e0ab26cc17dabc15ec4ff81ac52b"
   end
 
   depends_on "go" => :build

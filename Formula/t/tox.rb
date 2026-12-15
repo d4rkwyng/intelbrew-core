@@ -8,12 +8,9 @@ class Tox < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c03951524938ca97f188584cf9af55816bdae4eb92e924b56c7c46228cc1d98f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "17a11a428d9758855a79dc821f78ba650bf87bca3213c613ad874a79f02933af"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "17a11a428d9758855a79dc821f78ba650bf87bca3213c613ad874a79f02933af"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17a11a428d9758855a79dc821f78ba650bf87bca3213c613ad874a79f02933af"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "03adff7b35286cc37d2641ee126197d51bd15082d614c8f39ac74319e7ec37c5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "03adff7b35286cc37d2641ee126197d51bd15082d614c8f39ac74319e7ec37c5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tox-4.68.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "3e73f3d916fe9e9325d76facec709c98e8df89cecb5ae649c8e1ed75a8a7b4bd"
   end
 
   depends_on "python@3.15"

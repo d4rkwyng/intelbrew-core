@@ -1,15 +1,14 @@
 class Mdcat < Formula
   desc "Show markdown documents on text terminals"
   homepage "https://github.com/BIRSAx2/mdcat"
-  url "https://github.com/BIRSAx2/mdcat/archive/refs/tags/mdcat-2.20.2.tar.gz"
-  sha256 "511a20572635faa0d6b0fd1080d7336a5b38738ad6d189abe9c7a71facd3c5d7"
+  url "https://github.com/BIRSAx2/mdcat/archive/refs/tags/mdcat-2.21.0.tar.gz"
+  sha256 "4063603fe1c7fc913c78dff37c03d58dd4fdc4c2681388e7a9b089fb4866a767"
   license "MPL-2.0"
   head "https://github.com/BIRSAx2/mdcat.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mdcat-2.20.2"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "946f2a39ed22cb123af0f2cf572f1fade70fc2202c420c3fadd25a66a18d254b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mdcat-2.21.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "b5d5de4d34a869312bcbe1ae9e8cc10ecbd40f4444a9b840c2fdc54964cbb617"
   end
 
   depends_on "asciidoctor" => :build

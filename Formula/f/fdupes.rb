@@ -7,12 +7,9 @@ class Fdupes < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "e5593abbdde2f0d4a5c96a7bc878895499bfae8f0121d022322c74c6471cb3ae"
-    sha256 cellar: :any, arm64_golden_gate: "b23b172e03a296d36add962942be4edf290f1160c31da2762b77ada306883681"
-    sha256 cellar: :any, arm64_tahoe:       "6465dab44a30390f4cbe5be9f45c219412e582eb0a69f3ec241768f549a88af4"
-    sha256 cellar: :any, arm64_sequoia:     "46760b34c2ddc90c541a3a9fcb1e04bd57cb179682ea3884fd3d58241fc015b3"
-    sha256 cellar: :any, arm64_linux:       "e4e878281dd765aca34f50fe8d4d190cc9ff00590670fb940b0de27725318252"
-    sha256 cellar: :any, x86_64_linux:      "fc8e5b39829ea4af746370136fd67f7472ec212d24c44be6238664695d7e710c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fdupes-2.5.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "7d823a1c2d3ebb59c6e8c292dd438f016ec065d9cd47fb6903971d14ec457a56"
   end
 
   depends_on "pcre2"

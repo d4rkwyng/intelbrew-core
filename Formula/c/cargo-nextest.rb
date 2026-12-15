@@ -1,8 +1,8 @@
 class CargoNextest < Formula
   desc "Next-generation test runner for Rust"
   homepage "https://nexte.st"
-  url "https://github.com/nextest-rs/nextest/archive/refs/tags/cargo-nextest-0.9.152.tar.gz"
-  sha256 "b93dfdf2c5d187f0154e71ee86bcfc40e8ea39abfe7bf20f95f1fa05c12afb2f"
+  url "https://github.com/nextest-rs/nextest/archive/refs/tags/cargo-nextest-0.9.154.tar.gz"
+  sha256 "a28b89f691c23ad41b0181598be87863878dc1b2be4a8e24716abbe39c6e6205"
   license "Apache-2.0"
 
   livecheck do
@@ -11,9 +11,8 @@ class CargoNextest < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-nextest-0.9.152"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "0d3e4307377e9d0c1664ff13a7deb0576492d3deaee293b7b42f63d13f9559a0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-nextest-0.9.154"
+    sha256 cellar: :any_skip_relocation, sonoma: "4f80cbc86dff701e94f9c8c0c6201b17b3d79059e6c1f45ff51bfafb8b1aaf4d"
   end
 
   depends_on "rust" => :build

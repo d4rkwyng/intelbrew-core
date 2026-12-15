@@ -8,7 +8,8 @@ class Glow < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glow-3.1.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "3d3b9413809d540745aa0dbb9226fc7bc23878ed7abe57afedd3fc427a7e01bf"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "fce54441001fb5f40037a5d8c49f8b5c173057b60230df03cbb59beddfd93794"
   end
 
   depends_on "go" => :build
@@ -23,6 +24,7 @@ class Glow < Formula
     system "go", "build", *std_go_args(ldflags: "-X main.Version=#{version}")
 
     generate_completions_from_executable(bin/"glow", shell_parameter_format: :cobra)
+    (man1/"glow.1").write Utils.safe_popen_read(bin/"glow", "man")
   end
 
   test do
