@@ -1,8 +1,8 @@
 class Libuninameslist < Formula
   desc "Library of Unicode names and annotation data"
   homepage "https://github.com/fontforge/libuninameslist"
-  url "https://github.com/fontforge/libuninameslist/releases/download/20260918/libuninameslist-dist-20260918.tar.gz"
-  sha256 "deb2ec02640c232a4bc333c2cd301ee6b286914eeeb0ccc31ccafe326aed0029"
+  url "https://github.com/fontforge/libuninameslist/releases/download/20261216/libuninameslist-dist-20261216.tar.gz"
+  sha256 "a6a4120c1884b87564aba99b5d4b34dceefd5f11a00738020b3bc917be34274a"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -13,9 +13,8 @@ class Libuninameslist < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libuninameslist-20260918"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "ebe959b29d0fc4b8bfd2920be372128ec74288e51fc98d91cd9e75e8b1b8f1f5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libuninameslist-20261216"
+    sha256 cellar: :any, sonoma: "e6c436ad20a6efefea5973abe5ff922e6b943ede6fe6d3609d4b8f193c80ff4f"
   end
 
   head do

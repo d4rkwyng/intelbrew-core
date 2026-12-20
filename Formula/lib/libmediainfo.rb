@@ -1,8 +1,8 @@
 class Libmediainfo < Formula
   desc "Shared library for mediainfo"
   homepage "https://mediaarea.net/en/MediaInfo"
-  url "https://mediaarea.net/download/source/libmediainfo/26.10/libmediainfo_26.10.tar.xz"
-  sha256 "a806fd36592549a03e810486f415a6858d4d8f14066bfbe97b32a447cd5eb590"
+  url "https://mediaarea.net/download/source/libmediainfo/26.12/libmediainfo_26.12.tar.xz"
+  sha256 "9d240c8b55fa5581eab8ef7422dfa60d380c55f2503c793fb453bb6b2a88413a"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://github.com/MediaArea/MediaInfoLib.git", branch: "master"
@@ -13,14 +13,18 @@ class Libmediainfo < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libmediainfo-26.10"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "602bbc07d9629dbdfe2e256dab7f9600f6f8779882ddeb0f24dbece6c216a810"
+    manifest_sha256 "1bf8f5d1e41dec5bae6a4ae2198a9daf46a4e01dd1e5b40bd033cfd6284ad568"
+    sha256               arm64_golden_gate: "06f216c6a136b931663444651385f2ec350bf5ca1c6ac4a31e4614535f18b249"
+    sha256               arm64_tahoe:       "74737947dad21c088edbe2b70ce5cf3e27e913f7f6de482d298c403ff91813eb"
+    sha256               arm64_sequoia:     "7d8363738f806c5331567d1a3715fa122094178a4244ed0ae2f6ee4de884660f"
+    sha256 cellar: :any, arm64_linux:       "4dc5cf50f224e5cd90121d46dc89b3c7f3c9c728ff983f6a60c289ff311896cd"
+    sha256 cellar: :any, x86_64_linux:      "0f89c7544be559a90e563363934e1f4e6cb0c0858e742adea4c366723164a049"
   end
 
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
 
+  depends_on "brotli"
   depends_on "libmms"
   depends_on "libzen"
 

@@ -18,7 +18,7 @@ class Mplayer < Formula
   end
 
   livecheck do
-    url "https://mplayerhq.hu/MPlayer/releases/"
+    url "https://mplayerhq.hu/design7/dload.html"
     regex(/href=.*?MPlayer[._-]v?(\d+(?:\.\d+)+)\.t/i)
   end
 
@@ -58,6 +58,8 @@ class Mplayer < Formula
   on_intel do
     depends_on "nasm" => :build
   end
+
+  deny_network_access!
 
   def install
     # Work around build failure with newer Clang

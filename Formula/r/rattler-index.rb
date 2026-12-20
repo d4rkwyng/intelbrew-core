@@ -1,8 +1,8 @@
 class RattlerIndex < Formula
   desc "Index conda channels using rattler"
   homepage "https://github.com/conda/rattler"
-  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.34.15.tar.gz"
-  sha256 "daf37945c4a5302091b163d3662b5beef3db52933e16ca936e4a86fedbd1f08e"
+  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.36.0.tar.gz"
+  sha256 "8cf95f53a83fd8d617f4946389170c5650981d837fc963f978b47879f1ca668c"
   license "BSD-3-Clause"
   head "https://github.com/conda/rattler.git", branch: "main"
 
@@ -12,12 +12,12 @@ class RattlerIndex < Formula
   end
 
   bottle do
-    manifest_sha256 "e6743d31f4e86d40fb03a4c8eab94c2b0249f0b185cbbbc7a5d2e5f54edad60c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cd1d892d662d9ce7c509f665b8cd41dba9d81e84f7d829a91181454ab923abe4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "301b549af94849b731c1eb63de2d8b6366c65b8c14455ee64b5ef53c0b50c7b5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bfdc839630eadbf4ab508c868601046409e16008950133e57dd5055d1fbc6829"
-    sha256 cellar: :any,                 arm64_linux:       "e42efb9e38c206eb32a12b5119c18a1d02593625d68de7743df344b2e46d580b"
-    sha256 cellar: :any,                 x86_64_linux:      "6de752f6c221ec62b00af71f9c491d625a5193ce1d6c60340ef975811b8e8587"
+    manifest_sha256 "083866e956cd9155da2e55cae8f49a32ce7483d0d9760e421dba97304c92f8cd"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "086e7af2b8658fecac5161e11778828ac10d359884f4ba368968eba5bf3f4bf0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6cd2698ebda170af62ad4b1b82125035a355025c26f0fb89d3f4113a8bbb1a18"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "32433d6391a23e6829966167d734398b3f7fccdac59de7d882caa2ac156002e3"
+    sha256 cellar: :any,                 arm64_linux:       "639f5c13615562ae48cc188c671411025eb134ea562c38a37e280857c3e9d3a3"
+    sha256 cellar: :any,                 x86_64_linux:      "854121cb01bd76ba2a91f9e6d6dde513d308bb99a2e194d626f31dcccc390c3f"
   end
 
   depends_on "pkgconf" => :build

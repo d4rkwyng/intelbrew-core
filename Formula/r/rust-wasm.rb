@@ -32,6 +32,8 @@ class RustWasm < Formula
     ]
   end
 
+  deny_network_access!
+
   def install
     # `-Zbuild-std` compiles `std` from `rust`'s bundled source with the
     # installed compiler, so the rlibs match that rustc exactly (no second

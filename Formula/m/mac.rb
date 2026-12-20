@@ -1,9 +1,9 @@
 class Mac < Formula
   desc "Monkey's Audio lossless codec"
   homepage "https://www.monkeysaudio.com"
-  url "https://monkeysaudio.com/files/MAC_1361_SDK.zip"
-  version "13.61"
-  sha256 "b733abc63555d5ae1cc70075a07d2ab1bd6527a6093c820382f82dd6a9dbd10c"
+  url "https://monkeysaudio.com/files/MAC_1372_SDK.zip"
+  version "13.72"
+  sha256 "7a26ff8e54c402a71111373df125bd4cdf0a9aec55bae3dbebe593740d28760c"
   license "BSD-3-Clause"
 
   livecheck do
@@ -14,12 +14,12 @@ class Mac < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "7f9af467a0920cded5e175e02969c2bad0f15880db4b4fb393f049bc1005e187"
-    sha256 cellar: :any, arm64_golden_gate: "089ba8d73e5888092ec7f5de91f3cdb75d1c257a3ed54822545d7f041380f4b7"
-    sha256 cellar: :any, arm64_tahoe:       "ccff58c44ebf161948b74c5d9a03a8b16de43838519db2efae16b62cf129fa25"
-    sha256 cellar: :any, arm64_sequoia:     "21f04eeb4ced68d65642f53b1bf25c1f48e15c995c4bb13ebbdfc3eac45ec2dd"
-    sha256 cellar: :any, arm64_linux:       "cde2eae463cd1477d3ad554e27efe692e99f9ed0841f730a8e72d1b73fb6776e"
-    sha256 cellar: :any, x86_64_linux:      "b2e4524db42e2f8b57eea00dda41032fadd60f3410df93a98f9123672ed1408f"
+    manifest_sha256 "e1ef82c1eec371314e3ea2298a79e2af7bafde42ceeec1a43518e16512270484"
+    sha256 cellar: :any, arm64_golden_gate: "e70cc2647bc8bcec4a89b128da19b450d5542e3322b8e523ee0a5de60bd277de"
+    sha256 cellar: :any, arm64_tahoe:       "e959ac970afb603930037f5a05c037877658182a6cbc7a6b5bd71b36629fa6cb"
+    sha256 cellar: :any, arm64_sequoia:     "ea7e1e5423928f2f98a861f2781c80e226c8ee59fb1c67fd6950c411f9d90966"
+    sha256 cellar: :any, arm64_linux:       "ab84cb3b8e3f4178d90b29118a640fddda0e9ea21ab292ddfd441ede3eaca4ef"
+    sha256 cellar: :any, x86_64_linux:      "4cbd821b92a42b5e29227e4bd9b8832b06fab95aea0f2aa80a836bab9e064c55"
   end
 
   depends_on "cmake" => :build

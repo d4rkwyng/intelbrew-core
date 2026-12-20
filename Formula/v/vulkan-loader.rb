@@ -1,8 +1,8 @@
 class VulkanLoader < Formula
   desc "Vulkan ICD Loader"
   homepage "https://github.com/KhronosGroup/Vulkan-Loader"
-  url "https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz"
-  sha256 "941eff558fc74f248745fb7df367640cf89a8457f216dae498a74ae14b6ba6f7"
+  url "https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz"
+  sha256 "9cee8f35624609197e5d9893867bd49b6be2c527099925bf782c916883abaff3"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/KhronosGroup/Vulkan-Loader.git", branch: "main"
@@ -13,9 +13,8 @@ class VulkanLoader < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vulkan-loader-1.4.363.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "e779411f8e87100cd0a7befe9b507d617354ca13ccebec75d766af95deb5a4af"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vulkan-loader-1.4.370.0"
+    sha256 cellar: :any, sonoma: "d6aa46bda63154c76cb0ff3727fc47a830cf1116fe673233952cba60d4be1401"
   end
 
   depends_on "cmake" => :build

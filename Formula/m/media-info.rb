@@ -1,8 +1,8 @@
 class MediaInfo < Formula
   desc "Unified display of technical and tag data for audio/video"
   homepage "https://mediaarea.net/"
-  url "https://mediaarea.net/download/source/mediainfo/26.10/mediainfo_26.10.tar.xz"
-  sha256 "82f6bce8e58818509022f0bbcc87fce0c6da21822fb2a2a9573b5e3950d8e5f6"
+  url "https://mediaarea.net/download/source/mediainfo/26.12/mediainfo_26.12.tar.xz"
+  sha256 "d6861f5d30b3d55a57a08b1e194438c4a5e3f057320deaf88667ab78d2f481e2"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://github.com/MediaArea/MediaInfo.git", branch: "master"
@@ -13,9 +13,12 @@ class MediaInfo < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/media-info-26.10"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "78af5a459e0070bf5bf072773e18789e4adc861cbaaedd4ec2615c5533e134d1"
+    manifest_sha256 "24ee7be2c9a7c2f68a7f5522eb49cbf782fa4de14f046d9be1f8bfa372e74187"
+    sha256 cellar: :any, arm64_golden_gate: "1d9165536a0acaa2e4eb0fc16405d673e9d1cb6cc3ca0aa5cabaefa0b04bffea"
+    sha256 cellar: :any, arm64_tahoe:       "d5393a89302052021afc26b546d61fad3ceecb84c51deb326b555d378f1baeea"
+    sha256 cellar: :any, arm64_sequoia:     "57ba24fe571f18268381fe93c96cc8ab0d11910f53d54923843cf890b5e912a5"
+    sha256 cellar: :any, arm64_linux:       "100f0a637d616c9744e4a46b650a7ad5cee014b404a86f1f37c9bd65a71f619b"
+    sha256 cellar: :any, x86_64_linux:      "b0b12479d86a2c39159fecc1c4c7ea0d14b0c1611e74d3fd2f28dc2d2a1a5f3f"
   end
 
   depends_on "autoconf" => :build

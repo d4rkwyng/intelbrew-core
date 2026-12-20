@@ -1,8 +1,8 @@
 class Keploy < Formula
   desc "Testing Toolkit creates test-cases and data mocks from API calls, DB queries"
   homepage "https://keploy.io"
-  url "https://github.com/keploy/keploy/archive/refs/tags/v3.8.3.tar.gz"
-  sha256 "e09af36c1011ac5f673e0b068add434399f979bfeb09ace384bc93973a5cc5c2"
+  url "https://github.com/keploy/keploy/archive/refs/tags/v3.8.5.tar.gz"
+  sha256 "848d47a3af0038549290651bedf0432d8464c9a712e80bdc8e78b465e7fdca89"
   license "Apache-2.0"
   head "https://github.com/keploy/keploy.git", branch: "main"
 
@@ -13,12 +13,12 @@ class Keploy < Formula
   end
 
   bottle do
-    manifest_sha256 "0a03c3df6bc2a987eddb7e33dfd3ffa72d5e40a89f16a9f3fc1706a7e0fc6d76"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d79d6cd673737f29044c0505b2782bb317464096fbc0bd0af7ff56d95b3a5b18"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d79d6cd673737f29044c0505b2782bb317464096fbc0bd0af7ff56d95b3a5b18"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d79d6cd673737f29044c0505b2782bb317464096fbc0bd0af7ff56d95b3a5b18"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "68bd7bdb2dc1cf8c4efbaff6d510f58cd2f769ec3c0e7ed90fcfc91e61dea348"
-    sha256 cellar: :any,                 x86_64_linux:      "9b3c7a2f91fcf94a15d510f40fe3823caa26b441fe82657d9d24875f2d6d42ca"
+    manifest_sha256 "64ee9d5c7567840171cee902bf87a765e52c1ca47b4605f9e336580410e431a0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "00125b477088f252c356000536002574972c0914345d01badd01fd8699f933f7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "00125b477088f252c356000536002574972c0914345d01badd01fd8699f933f7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "00125b477088f252c356000536002574972c0914345d01badd01fd8699f933f7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ddfc4cc0d31cbbf161c50a723c0038054e386843a34e0737a0e86eb0ccc52582"
+    sha256 cellar: :any,                 x86_64_linux:      "5400ae06496ec82b7f625b7626a4b81798344a9fc7cb021ad47514685facd3c6"
   end
 
   depends_on "go" => :build

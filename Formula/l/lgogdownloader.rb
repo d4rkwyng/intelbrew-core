@@ -4,6 +4,7 @@ class Lgogdownloader < Formula
   url "https://github.com/Sude-/lgogdownloader/releases/download/v3.21/lgogdownloader-3.21.tar.gz"
   sha256 "1d02d5a0491915bc645a91706b73224a6bc65670b5bceda77956c295177da6df"
   license "WTFPL"
+  revision 1
   head "https://github.com/Sude-/lgogdownloader.git", branch: "master"
 
   livecheck do
@@ -12,8 +13,8 @@ class Lgogdownloader < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lgogdownloader-3.21"
-    sha256 cellar: :any, sonoma: "a76c844861561eaac2cd609234caf73fff8e6fc5c510da2b5b793af5f72995b7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lgogdownloader-3.21_1"
+    sha256 cellar: :any, sonoma: "29e582f0b39d1cc113863674f9e347dd71b083b30052f6a758854ba82ab47c90"
   end
 
   depends_on "cmake" => :build

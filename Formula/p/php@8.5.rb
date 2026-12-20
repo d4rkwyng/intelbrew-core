@@ -2,9 +2,9 @@ class PhpAT85 < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
   # Should only be updated if the new version is announced on the homepage, https://www.php.net/
-  url "https://www.php.net/distributions/php-8.5.13.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.5.13.tar.xz"
-  sha256 "607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f"
+  url "https://www.php.net/distributions/php-8.5.14.tar.xz"
+  mirror "https://fossies.org/linux/www/php-8.5.14.tar.xz"
+  sha256 "1aa2b57cb65747377cb76c54c21780b6fb5b1906af431f8e2812e5ab3435e17e"
   license all_of: [
     "PHP-3.01",
 
@@ -37,9 +37,12 @@ class PhpAT85 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php@8.5-8.5.13"
-    rebuild 1
-    sha256 sonoma: "3941819e2187eccdf5454740bbbefa57fd3e9ef5a0f497c88bfb2476e6435e2f"
+    manifest_sha256 "caaf59e32bd29d9a712a83a776cd7f565e34dc4098d22a557f98c3b4a71ab257"
+    sha256 arm64_golden_gate: "9afc718272b78011ce7487f919a8521db480a8bc55776e78555943cb17f2b658"
+    sha256 arm64_tahoe:       "3664d156564fa2f940137c07ca464d7e29fc23cc2ad8487de360704700d9126d"
+    sha256 arm64_sequoia:     "7c84f5aca5e4e43eeea2a33242603935e21e4ec621b45b1f2b1483cbc771ce08"
+    sha256 arm64_linux:       "79c34cb43851b87225fbfb3ad1d71dda35a221a1d9f4d9d40c74fcbc701b3f83"
+    sha256 x86_64_linux:      "041b04f0ff05b428af1e27cf7189208e991ee25dff988e0a3515edb094955ffc"
   end
 
   keg_only :versioned_formula

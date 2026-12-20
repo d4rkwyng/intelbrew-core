@@ -1,9 +1,10 @@
 class Node < Formula
   desc "Open-source, cross-platform JavaScript runtime environment"
   homepage "https://nodejs.org/"
-  url "https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.xz"
-  sha256 "b41e7fba2d7ecb25d3a6155bb6a4308023ac1df783e05ae078d3e24340235f4b"
+  url "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.xz"
+  sha256 "d8c56403ffefb6540335541eb03261a3bb107ada6f4f5798b39890f35556e1f7"
   license "MIT"
+  revision 1
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
 
@@ -13,12 +14,12 @@ class Node < Formula
   end
 
   bottle do
-    manifest_sha256 "5fe3dedabacfcb77ffe38cf79e6f3225632cfe57e6645c1d7e2b4cc1d07a7fae"
-    sha256 arm64_golden_gate: "0d14c4fc6a48da086f343d13a2b74f7422d445f091f2997327a1b1dcb1489b8c"
-    sha256 arm64_tahoe:       "2043ed6d7a7bd0aedf41536b2eea9bd526d966d24ace66a2024a32748d1db660"
-    sha256 arm64_sequoia:     "3431945fb71923876edbbaf7190c054b883123b02434ce67d92631cee5e33033"
-    sha256 arm64_linux:       "cf91d36485464595865c7d0eb33c4de2c086d4837c75c4d22777d90d5cefd735"
-    sha256 x86_64_linux:      "349b41d968d960fd4d82540d91199ce7046031b52edaf5623196a34201d6b3aa"
+    manifest_sha256 "ed1e761786e9417d708e7260d1aa425d7f2ff38fa4e08b73ef9183c90238630c"
+    sha256 arm64_golden_gate: "44f95c1d202526b620c581b8d3dfe3ed03a15704fbf2a2640d2cc498da025ece"
+    sha256 arm64_tahoe:       "9ab253d80249c96771b103938b66840e92b19fcd7fa135791d27dbda62133665"
+    sha256 arm64_sequoia:     "10c8846b463be0eb82e8008beb57bec7e2766972781f4352bd484df2c71ef2d3"
+    sha256 arm64_linux:       "0f28c81501995b360a0d23f8fc50bbe180d624ec2b66087afd4b36de2075af36"
+    sha256 x86_64_linux:      "4faa53aa8afdfa18cd136f3935392197aef5fd702daa78756400ecdd811677de"
   end
 
   depends_on "highway" => :build

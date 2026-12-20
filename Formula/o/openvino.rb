@@ -24,6 +24,7 @@ class Openvino < Formula
   depends_on "flatbuffers" => :build
   depends_on "pkgconf" => [:build, :test]
   depends_on "pybind11" => :build
+  depends_on "python-setuptools" => :build
   depends_on "python@3.15" => [:build, :test]
   depends_on "abseil"
   depends_on "nlohmann-json"
@@ -39,6 +40,7 @@ class Openvino < Formula
     depends_on "automake" => :build
     depends_on "opencl-clhpp-headers" => :build
     depends_on "opencl-headers" => :build
+    depends_on "patchelf" => :build
     depends_on "rapidjson" => :build
     depends_on "opencl-icd-loader"
 
@@ -157,6 +159,8 @@ class Openvino < Formula
     end
   end
 
+  deny_network_access!
+
   def install
     # Homebrew Protobuf uses the release number as its major version.
     inreplace "thirdparty/dependencies.cmake", "Protobuf_VERSION_MINOR", "Protobuf_VERSION_MAJOR"
@@ -266,9 +270,10 @@ class Openvino < Formula
       s.gsub!(/^\s*"cmake[^"\n]*",?\s*\n/, "")
     end
 
+    python_resources = resources.select { |r| r.url.start_with?("https://files.pythonhosted.org/") }
     venv = virtualenv_create(libexec, python3)
-    venv.pip_install resources.select { |r| r.url.start_with?("https://files.pythonhosted.org/") }
-    venv.pip_install_and_link "."
+    venv.pip_install python_resources, build_isolation: false
+    venv.pip_install_and_link ".", build_isolation: false
     (prefix/Language::Python.site_packages(python3)/"homebrew-openvino.pth").write venv.site_packages
   end
 

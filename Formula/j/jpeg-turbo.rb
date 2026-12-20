@@ -1,8 +1,8 @@
 class JpegTurbo < Formula
   desc "JPEG image codec that aids compression and decompression"
   homepage "https://www.libjpeg-turbo.org/"
-  url "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.1/libjpeg-turbo-3.2.1.tar.gz"
-  sha256 "c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f"
+  url "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2.tar.gz"
+  sha256 "6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a"
   license all_of: [
     "IJG", # libjpeg API library and programs
     "Zlib", # libjpeg-turbo SIMD source code
@@ -17,8 +17,8 @@ class JpegTurbo < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jpeg-turbo-3.2.1"
-    sha256 cellar: :any, sonoma: "851083249321d7d780695a5b6d897d37acd8796a76b20c07d8218e7e13d62014"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jpeg-turbo-3.2.2"
+    sha256 cellar: :any, sonoma: "5da4cc2edd51b130348538fc740896cb532a0441532198e1c995ba82a9a4e413"
   end
 
   depends_on "cmake" => :build

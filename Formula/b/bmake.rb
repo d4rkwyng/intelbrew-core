@@ -1,8 +1,8 @@
 class Bmake < Formula
   desc "Portable version of NetBSD make(1)"
   homepage "https://www.crufty.net/help/sjg/bmake.html"
-  url "https://www.crufty.net/ftp/pub/sjg/bmake-20260912.tar.gz"
-  sha256 "b6bd32964cbe451be2838822c9d200b7c7e76a2a5947c03feb71dc6bd72988bd"
+  url "https://www.crufty.net/ftp/pub/sjg/bmake-20261212.tar.gz"
+  sha256 "a28f0b96120463a00cc6760a9d7b3bda312ba7ef7bf94d745d01ede6e7477bb9"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Bmake < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bmake-20260912"
-    rebuild 1
-    sha256 sonoma: "6739780008c1db2e91cb7ca3e536f3f1943a6c3b52174e24a640a427aa8e3498"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bmake-20261212"
+    sha256 sonoma: "1583eea2c2edb167a05119704979bb8148b95d3ba52736d6beebd5b0716419a2"
   end
 
   uses_from_macos "bc-gh" => :build

@@ -1,17 +1,17 @@
 class Acryl < Formula
   desc "Build agentic apps from plugins: ACRYL Control Center and its launcher"
   homepage "https://acryl.dev"
-  url "https://registry.npmjs.org/acryl/-/acryl-0.4.1.tgz"
-  sha256 "87ec19670ce89916ef2c4076775e6e970b548f7d4b53623ca6d2df62998f196e"
+  url "https://registry.npmjs.org/acryl/-/acryl-0.4.5.tgz"
+  sha256 "1a9db634316ccc000f7028681b228b51fe538d17f5faa3cded19a3af4f0d3680"
   license "MIT"
 
   bottle do
-    manifest_sha256 "bb799fbc270a1e323c37f6a5e5296b6cb556412d76ef5198add61b5353afbd46"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d44554eab023a38a84a6f1e379bcd22de4880772b8b3e8e9fbb65e38027b4d46"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d44554eab023a38a84a6f1e379bcd22de4880772b8b3e8e9fbb65e38027b4d46"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d44554eab023a38a84a6f1e379bcd22de4880772b8b3e8e9fbb65e38027b4d46"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9cc6528ce686c18e77d138c164fe19946b872984eb5f71fd011bc1f1bac9e789"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "9cc6528ce686c18e77d138c164fe19946b872984eb5f71fd011bc1f1bac9e789"
+    manifest_sha256 "59f6a5938686b514f3ca630b99194088a9cf0d706c2caa2caf24e796e0da76a0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "09be6cb8fa653e952d3950625340f152c993f4512d60cec0f11240e84dc10f2c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "09be6cb8fa653e952d3950625340f152c993f4512d60cec0f11240e84dc10f2c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "09be6cb8fa653e952d3950625340f152c993f4512d60cec0f11240e84dc10f2c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a6df0ab4e9a147f441c884cce545d49c13930b2bc72852c809f6a50cee673d9a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a6df0ab4e9a147f441c884cce545d49c13930b2bc72852c809f6a50cee673d9a"
   end
 
   depends_on "node"

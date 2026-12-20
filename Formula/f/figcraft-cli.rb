@@ -1,8 +1,8 @@
 class FigcraftCli < Formula
   desc "Headless FigCraft design tool to inspect, export and script files, with MCP"
   homepage "https://getartcraft.com/apps/figcraft"
-  url "https://github.com/storytold/figcraft/archive/refs/tags/v0.20.0.tar.gz"
-  sha256 "2bb36bcc17080dc6a7bf6f1a252cdbcdb8a992960bd022157566f10d62d35585"
+  url "https://github.com/storytold/figcraft/archive/refs/tags/v0.21.0.tar.gz"
+  sha256 "1a83289567de6ec860426f3020d9d572a42180b6744894024b0dc6466a112527"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/figcraft.git", branch: "main"
 
@@ -12,12 +12,13 @@ class FigcraftCli < Formula
   end
 
   bottle do
-    manifest_sha256 "c527a3bbe8cf6a318ba7e670fe0d535f9db9bea907b103330401393cf19e6ec4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9419ed9052fa0c6aa44772bcd04a5b4b7566b5b66eb678ead8fbef80eff5d8d5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bfc8446b7a2108a479ad55915e90f23b28731b77a6044b1f1af6f5265750354c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0fabe23f3fe863811937cdd69d6e42ebf780f99196aea846967bb4db57544d20"
-    sha256 cellar: :any,                 arm64_linux:       "bb11aea0c1742a9735e7cab4628f3d0d4e1683fda18bb5261e5b4342b6015ebc"
-    sha256 cellar: :any,                 x86_64_linux:      "153c63bb8103c74f788fc2a7450882f732500375b51b736ab97d7a8a3257218a"
+    rebuild 1
+    manifest_sha256 "658451ba14f16d303d7251f91a65d5f88b59bc3c604c6b9d82d0b75517d41279"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "153c624610c6d5a96c0668cf06d1e8d16f08d37ea2f0e6c098ab345e655b98d7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "989baec58a06243a78f77a7ae6130968ef8f2d370f3b97dd26b93a163332156b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "aee2f9727751d8596ecf03fa580761975faee8b32280711e9be070e396a24cd1"
+    sha256 cellar: :any,                 arm64_linux:       "31f2f78a9b59c5347da07a95dccd13bc9c90bd1abf6546a71558da8f82c9dff4"
+    sha256 cellar: :any,                 x86_64_linux:      "d4cb9e0f36d4b956f8e3b284f3cc16bdac8ca371f3da9b78f0d46351afb5975e"
   end
 
   depends_on "rust" => :build
@@ -30,6 +31,15 @@ class FigcraftCli < Formula
 
   def install
     system "cargo", "install", *std_cargo_args(path: "apps/figcraft-cli")
+
+    # Shell completions and man pages, generated from the CLI's clap definition by the
+    # project's own example.
+    system "cargo", "run", "--locked", "--release", "--package", "figcraft-cli",
+           "--example", "man-and-completions", "--", buildpath/"cli-docs"
+    bash_completion.install "cli-docs/figcraft-cli.bash" => "figcraft-cli"
+    zsh_completion.install "cli-docs/_figcraft-cli"
+    fish_completion.install "cli-docs/figcraft-cli.fish"
+    man1.install Dir["cli-docs/*.1"]
   end
 
   test do

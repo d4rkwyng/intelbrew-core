@@ -2,9 +2,9 @@ class Php < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
   # Should only be updated if the new version is announced on the homepage, https://www.php.net/
-  url "https://www.php.net/distributions/php-8.6.0.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.6.0.tar.xz"
-  sha256 "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"
+  url "https://www.php.net/distributions/php-8.6.1.tar.xz"
+  mirror "https://fossies.org/linux/www/php-8.6.1.tar.xz"
+  sha256 "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd"
   license all_of: [
     "PHP-3.01",
 
@@ -37,8 +37,12 @@ class Php < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php-8.6.0"
-    sha256 sonoma: "bd7908ecf9513139db07a05271057f496525f7363a6fb4f30fcd1ba537902d8e"
+    manifest_sha256 "6a8421d3a4c60946f9db3b58584d2f8032d2b673a5cd9b1551cbac85369b72ea"
+    sha256 arm64_golden_gate: "51788c52d6fa1ba3ffa5ebd33393d04fd833d439113877d93ead01006f59120a"
+    sha256 arm64_tahoe:       "3474c4d122f8253b7645d2b9ec48dd8c381d3df4a14f87c230c29e61359396ee"
+    sha256 arm64_sequoia:     "bc48df605a99999fdc2d52a317d6da3ed351e66322038f1114b5fdfaf9f564df"
+    sha256 arm64_linux:       "7de4681bfe93a062a2f766c9f28ad4d7aa098f31e20332a07a24690c313308ba"
+    sha256 x86_64_linux:      "9e080d96bf3dfdeb548a1448b9f407160bc0dcef9faf588e9378d096e3b428dc"
   end
 
   head do

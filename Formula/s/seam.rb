@@ -1,17 +1,17 @@
 class Seam < Formula
   desc "Command-line interface (CLI) for interacting and developing with the Seam API"
   homepage "https://github.com/seamapi/cli"
-  url "https://registry.npmjs.org/@seamapi/cli/-/cli-0.60.0.tgz"
-  sha256 "5148bd00e93ae65a7bbc7ca96a6f2850f6ab87d6d79f57dd4b4c935b8b6d23ae"
+  url "https://registry.npmjs.org/@seamapi/cli/-/cli-0.70.0.tgz"
+  sha256 "c62ea6208bed00d9117112fcba909cd13ce085e107ce1d56b1def8bbb199de1c"
   license "MIT"
 
   bottle do
-    manifest_sha256 "2cb63f651966e9dfbb354c6a289e0c820d930e2c337f16ecf79e0e4c12e99979"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fca55a27f01847932a0e31d047d6d2fe377320ea2e32cd784c4b2e65d12414fd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e5776e248c793147f00b46b19080a1402107c6044e5b70ed691b8ba476db3f94"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53bb37a4c8ff3f0e47bfce2af52178b4321b679825bd56a2c2a2b7af365743f9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e604169cbe5d6fa7bde60b02bc5cecde5b7e194df3f8dbea761ae1738cab3e04"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "54b077e5c27fd23f92e5923884e227734c7fa5500f7145fb2c04c6a2f7e05866"
+    manifest_sha256 "40563eeb70d64e3fa7ee9b83aee7f2783ae341e213300a81a7f80cfe0f9582e6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ca5a76e401f5caa10dace0ce0825c2a2c1c97f47179d45fa6daf8cd7bb097479"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc13660b60a91ff2b19d955036f41988d163f5fdf94ae85658cc199e101bc43c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "482f342bb91dd0e85dc5efdd31e26c4837eacd705ede090b5183568e30286110"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d7a75e2996a3a8b681e53d06f86e672ee19154dcc67df112b7fa03d0135f6d13"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "409012f01911a7b55ae85ad2503f49bf664c05627adc25dcce6d4478e6745b87"
   end
 
   depends_on "node"

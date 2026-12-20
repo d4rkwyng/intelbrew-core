@@ -1,18 +1,18 @@
 class Alejandra < Formula
   desc "Command-line tool for formatting Nix Code"
   homepage "https://alejandra.kamadorueda.com/"
-  url "https://github.com/kamadorueda/alejandra/archive/refs/tags/5.0.0.tar.gz"
-  sha256 "b143188c36517d2ef8b8e7911852396615aa9de017caaef9e609c0c82b44ffa1"
+  url "https://github.com/kamadorueda/alejandra/archive/refs/tags/6.1.0.tar.gz"
+  sha256 "c3ccce8d17559228740e02d1bb3dd141bf9ac91fc2fb6c49bc969ec16b37ced6"
   license "Unlicense"
   head "https://github.com/kamadorueda/alejandra.git", branch: "main"
 
   bottle do
-    manifest_sha256 "46588519afcff03e917a1fa3b0e9d4bce290cf3d07c219a4b9dee422ba386456"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "59a0a4dfbefc94d469e8631691e0eb021a16c2129ca0cf01ebfbe49dd35c155f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dc6be7d6d538d0b66760663b322e12db5fc3efd1dfbfcb0e66d9f89837c0157b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f2759d7d57f268c012026cfb3ed074c37e41db5ade7322f820b34747441890af"
-    sha256 cellar: :any,                 arm64_linux:       "b0b8d4f0aa99ac5ea74332928b4d0fb2f9683f4203282fab590db3ecc5a69044"
-    sha256 cellar: :any,                 x86_64_linux:      "43e9ce56af65a4f0f22e9882ba177b1a6afa3d2a3503a36ab5504be472f0ce1c"
+    manifest_sha256 "4bc030c75a853e39d3c8b8a470f4974a76123eecc4ff347564d758a68dfb2b5f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "aeab656e85b2728c7e29c4cc49340cb96ff9131e262909ed115e5ec907b597fd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c5a4f78938de0df641ed8077535ffbb40aa2e463aab0a6f2f6d1730d36be6291"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cbbdd0b1123e1ba33593197573a74525ee49493e6d892604c41a7f6f76c76aaf"
+    sha256 cellar: :any,                 arm64_linux:       "f3c30125e67f7eb94f5682d194baf8e21659df9ab52fb30e2d460723d77b2b4a"
+    sha256 cellar: :any,                 x86_64_linux:      "4e1c7b10f511580bf6dbf252a466da4aab5675a5ad15f15529d0e26343bd57af"
   end
 
   depends_on "rust" => :build

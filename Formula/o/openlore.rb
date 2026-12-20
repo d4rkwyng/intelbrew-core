@@ -1,17 +1,17 @@
 class Openlore < Formula
   desc "Persistent architectural memory and structural cognition for AI coding agents"
   homepage "https://github.com/clay-good/OpenLore"
-  url "https://registry.npmjs.org/openlore/-/openlore-3.10.0.tgz"
-  sha256 "bd5c9d323dfc7011f083a7e946fe5249a4fa0bb5533008123ed6209f7c394ca5"
+  url "https://registry.npmjs.org/openlore/-/openlore-3.11.0.tgz"
+  sha256 "96d1859d497fb1d2502dcd668b64eb0ae605f0677ec2b6e4dbdc99e844a52a32"
   license "MIT"
 
   bottle do
-    manifest_sha256 "955002c82d60bf9e3af15767a358ab1a6a421c30b211aaf14721e17f3868ce18"
-    sha256 cellar: :any, arm64_golden_gate: "c774e4072ef8c49eab6ff01b18b97ce5b05e1e4c528f0c4b861121e13ffa487e"
-    sha256 cellar: :any, arm64_tahoe:       "48571aa206af2be3aac69b2522dd8b5184b8871f85f94f4175199725b363c714"
-    sha256 cellar: :any, arm64_sequoia:     "b6c9b4fcbd3a8b5ecc35a0cbeefbc2b559e6623ff97c7386058145d705081eac"
-    sha256 cellar: :any, arm64_linux:       "5f6e1d02092808b249bfcca02b4babbc37e1e7177c3c91b25f820ddbe6b6b5cd"
-    sha256 cellar: :any, x86_64_linux:      "eba6b524fe84e02603c86263d8e36a9e9d16d45d9ab117afdaf89c08a6746c34"
+    manifest_sha256 "6834568b2585cd004c95cc3017202a37369b2fa2f34911b07c1d44ee5593538a"
+    sha256 cellar: :any, arm64_golden_gate: "977004938d4f5bca57fe81b1c6f51ccf68e01b8c3a4de91a9f734415221138f2"
+    sha256 cellar: :any, arm64_tahoe:       "26b4dad2c7cf688bbb846f3b1961540f42745a82556ba9c76b9b1522f3dc8d90"
+    sha256 cellar: :any, arm64_sequoia:     "9efe4f7279f1c19255952349504f0d3b20e6543af19f1e7a7f042bace601b849"
+    sha256 cellar: :any, arm64_linux:       "a0d214cf043dac2ea566135887daad7d6188146d9da5f28f3aea38f6150547f9"
+    sha256 cellar: :any, x86_64_linux:      "9fd9d7ff8b3b509bd899217df94b75072b80ed53f096327989a2be917c967f5a"
   end
 
   depends_on "node"
@@ -59,7 +59,7 @@ class Openlore < Formula
 
     (testpath/"test.ts").write("function foo() { bar(); } function bar() {}")
     assert_match "Initialization Complete", shell_output("yes | #{bin}/openlore init")
-    assert_match "Ready for generation!", shell_output("#{bin}/openlore analyze")
+    assert_match "Index ready.", shell_output("#{bin}/openlore analyze")
     # call-graph nodes only appear when the native parser loaded
     assert_match "test.ts::foo", (testpath/".openlore/analysis/llm-context.json").read
   end

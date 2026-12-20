@@ -1,17 +1,17 @@
 class ContentfulCli < Formula
   desc "Contentful command-line tools"
   homepage "https://github.com/contentful/contentful-cli"
-  url "https://registry.npmjs.org/contentful-cli/-/contentful-cli-4.0.18.tgz"
-  sha256 "8fb06e228a53b5370bd325cb31ab91e08e7cbacdc938cc607d539c530d1999e7"
+  url "https://registry.npmjs.org/contentful-cli/-/contentful-cli-4.0.20.tgz"
+  sha256 "a98641e789a91950817ddadeb506c907250cf1cc307055140f67af37099bf977"
   license "MIT"
 
   bottle do
-    manifest_sha256 "af821d65cd8d8835749a86ff43f0bd590ae223bab12cd5e750962a10e84a304f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6dabd122a7980ebfd3290ec6ff10d32875d9b974307bc1c8f3c5bab5ff1b09f3"
+    manifest_sha256 "998d476cc2ea5181eba6416cc9580b0a40c6ca062aaedd8ae831b2aecec4ed17"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5785384f2cd7b7eb455fbf6a5707668f03dd7f6e28e3c738ceb14927255b1c72"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5785384f2cd7b7eb455fbf6a5707668f03dd7f6e28e3c738ceb14927255b1c72"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5785384f2cd7b7eb455fbf6a5707668f03dd7f6e28e3c738ceb14927255b1c72"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5785384f2cd7b7eb455fbf6a5707668f03dd7f6e28e3c738ceb14927255b1c72"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "55d9f7ac68402eaddec341caff2b978bc91c2c6afb068386dacdf82aa90b7c46"
   end
 
   depends_on "node"

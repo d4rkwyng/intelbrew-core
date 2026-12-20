@@ -1,8 +1,8 @@
 class Gh < Formula
   desc "GitHub command-line tool"
   homepage "https://cli.github.com/"
-  url "https://github.com/cli/cli/archive/refs/tags/v2.107.0.tar.gz"
-  sha256 "ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6"
+  url "https://github.com/cli/cli/archive/refs/tags/v2.108.0.tar.gz"
+  sha256 "930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99"
   license "MIT"
   compatibility_version 1
   head "https://github.com/cli/cli.git", branch: "trunk"
@@ -13,8 +13,8 @@ class Gh < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gh-2.107.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "db6249e8962e95fa01864776fd515a7780815528e2ce0836858a9f44e9f89be9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gh-2.108.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "fa2de06a6e8fbd7158d9eab65073ae48d14388bdfba80c4af3e46c5ffd0cea37"
   end
 
   depends_on "go" => :build
