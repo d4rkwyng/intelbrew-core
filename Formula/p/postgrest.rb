@@ -13,7 +13,8 @@ class Postgrest < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-16.8"
-    sha256 cellar: :any, sonoma: "9ba4eca33f798f3b7c4dd43d7ffe39383c5b47bb01fb9b40138eb904b710573d"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c958bd47f3e1e811f583f6037cb72a6840ba35fae0e8a753b2767668145d4b72"
   end
 
   depends_on "cabal-install" => :build

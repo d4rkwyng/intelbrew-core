@@ -1,13 +1,13 @@
 class McpToolbox < Formula
   desc "MCP server for databases"
   homepage "https://github.com/googleapis/mcp-toolbox"
-  url "https://github.com/googleapis/mcp-toolbox/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "20629bf5d9c5a820aea4296e2310118fceaccf2f1beed5642a6b7860a4153c98"
+  url "https://github.com/googleapis/mcp-toolbox/archive/refs/tags/v1.21.0.tar.gz"
+  sha256 "cf3e082ad924475905f05b9a84a33724d3cb7a3cc2f23dc224452584a696a18d"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mcp-toolbox-1.20.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "663f9713b80a74c05e2b3ad403a2e9984644fa3166338e601dbbc956d5813078"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mcp-toolbox-1.21.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "0093349f1aad398ec891fc28e84c32af6b6b0bc28b083105a9f502a2321f1e09"
   end
 
   depends_on "go" => :build

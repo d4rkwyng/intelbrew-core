@@ -12,8 +12,8 @@ class Powerlevel10k < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/powerlevel10k-1.21.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "28e653fc3f4b7cbb8d925f4b782f1d72c400a56c51cbf110a977816b331f20dc"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "dd08b4838bbecbf7b61025ab2ce6417aeaf852117d365bd09abddf297eb09204"
   end
 
   depends_on "cmake" => :build

@@ -4,7 +4,7 @@ class Wimlib < Formula
   url "https://wimlib.net/downloads/wimlib-1.14.5.tar.gz"
   sha256 "84221a3abd5b91228f15f8e6065c335a336237b5738197b75bf419eea561a194"
   license "GPL-3.0-or-later"
-  revision 3
+  revision 4
 
   livecheck do
     url "https://wimlib.net/downloads/"
@@ -12,8 +12,8 @@ class Wimlib < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wimlib-1.14.5_3"
-    sha256 cellar: :any, sonoma: "a91fdcf7fddc98d0ec5bcc6c738f0272476dd71e43970ac18cd56be17750fe0b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wimlib-1.14.5_4"
+    sha256 cellar: :any, sonoma: "60bb2dc60c7c0f786b0d8bfa3d329fb5a7c06ca5f02dc85a1fbd351b67c5d84d"
   end
 
   depends_on "pkgconf" => :build

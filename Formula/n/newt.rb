@@ -13,13 +13,9 @@ class Newt < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "ba2fe4c9f56d03e045ad5e4deee01ab85fba733aa32f02cb8a03dd13fa372c3e"
-    sha256 cellar: :any, arm64_golden_gate: "a9f3e8cd8dde3c9954293d474798f020a3b7866a4073c11da7042a3ca871dfc9"
-    sha256 cellar: :any, arm64_tahoe:       "d0a7c444dc42b1d60566ba9c09075e15d849c8ab98ac200bf4ca3a4935904879"
-    sha256 cellar: :any, arm64_sequoia:     "81ed2a2917d7b6f396b3d48045e230f7919aba2217ce03a415f5c4274578dd97"
-    sha256 cellar: :any, arm64_linux:       "8c9167131e2c674b91b09bdee6fd7c77ca86e389d298ce4955c146c903e2ac1d"
-    sha256 cellar: :any, x86_64_linux:      "0fae30604b71c713b41ac6f768dbd883c35e1ad7e76f1db0c82cc54d6e887fde"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/newt-0.52.25_2"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "b4cd9d2750d56efe5d19ef4dea7cd998d9ec54374d52d8fa21abd9004a5c9394"
   end
 
   head do

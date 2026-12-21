@@ -27,13 +27,9 @@ class CeresSolver < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "40264dd7ebf6931a4709f338ee750e01128673c6437a3e97549001553a890a0c"
-    sha256 cellar: :any, arm64_golden_gate: "b13c31db3aec6885b0badc4fd80eb1e87d166bd940686b71654b65d0d144ba78"
-    sha256 cellar: :any, arm64_tahoe:       "486ffab089749f5b096b3cfb52c1b10e3f0aaca5d3382cf4c521b6e61bf5f1ca"
-    sha256 cellar: :any, arm64_sequoia:     "bf8efb1c6f5a65f94c3f573e2744cc885d0cf554bfacb17708492b914cc101c1"
-    sha256 cellar: :any, arm64_linux:       "7bcb491ab98ea9e5b424415f8bcf211e6763b91ef0eb70cbbf87cfa2bb7f7f71"
-    sha256 cellar: :any, x86_64_linux:      "cab30a3afe9ab192d1ade565b72f3707ca6e1caade2f5944054babb5066089e1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ceres-solver-2.2.0_6"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "13828af51ffe78cc06ea5a227de7b800b77822b8443ef960ebba2d6489bf7706"
   end
 
   head do

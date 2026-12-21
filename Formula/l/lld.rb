@@ -12,12 +12,9 @@ class Lld < Formula
   end
 
   bottle do
-    manifest_sha256 "1731ae2104806a96a468be01408abe4d5e3e2323e85d8a8dfca7f30a0d8685b7"
-    sha256 cellar: :any, arm64_golden_gate: "d7ef4ed1a44b10281d9d7d0d335867d13fa6856ac5f2559528212e9fa5e1d994"
-    sha256 cellar: :any, arm64_tahoe:       "f2ef7f57a9d2e03f0bd88fb5ee03450203f608b87c627c5db4821c5ac0055352"
-    sha256 cellar: :any, arm64_sequoia:     "967537689627593b04c9e1caa9b3df54da7870262af57de6850e99bfce235234"
-    sha256 cellar: :any, arm64_linux:       "b7fa2a6ba44a51ef4b9a9aa7e3501cad2c265ecba3aee6c83a78969a2e4dd18c"
-    sha256 cellar: :any, x86_64_linux:      "9f1cb9bcaafe783f4b0028d547f675a663fc2309f34de34896850b006d39f459"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lld-23.1.8"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "f0b0b00ba2395476f05159c0a4c4c1b65477f699a7705b6afacc72cf4ff8b6b5"
   end
 
   depends_on "cmake" => :build

@@ -13,12 +13,9 @@ class Libzen < Formula
   end
 
   bottle do
-    manifest_sha256 "f8b2ef84910a05aa18c28127f4371f08d912f17891dd312a0188c1df788c9177"
-    sha256 cellar: :any, arm64_golden_gate: "079bda10b8559f2b215a5a71fd969a58fe755cc71cc1c51f639d422c3212517e"
-    sha256 cellar: :any, arm64_tahoe:       "5be9914884a60ed2c45a07f79dc4ff9a99fbb4f13e0f615284415907a3b2a5f4"
-    sha256 cellar: :any, arm64_sequoia:     "3baf41805b236a918440c7382610830bc9de7ee1bd28e1b53a9a6e4e893ea60c"
-    sha256 cellar: :any, arm64_linux:       "63192448e26eb17dac635649892cefe8964ccc9a965b2cd5bde1c6a65ee78ce0"
-    sha256 cellar: :any, x86_64_linux:      "1c735eeb14896b1a7d9a43d7aa2b905e21a81021ef135d9cbe3b791857a2316c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libzen-0.4.42"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0a18f93d4efdc4feec05681378c83eb835961037ca3fea392d50f812899ddd74"
   end
 
   depends_on "cmake" => :build

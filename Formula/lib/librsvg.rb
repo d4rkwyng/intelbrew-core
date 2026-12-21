@@ -16,12 +16,9 @@ class Librsvg < Formula
   end
 
   bottle do
-    manifest_sha256 "36f75e8740cb83909aa2353e4927f76d8b44ad4d3c8b978b31c586fc52010bbb"
-    sha256 cellar: :any, arm64_golden_gate: "e382db3a9f20903575ca1631583a430c76fdf85294c886e453985f69c4023324"
-    sha256 cellar: :any, arm64_tahoe:       "ecb88f33c2e88536dc8d980655270c42826df05273271a844c9ab866b6d86bd1"
-    sha256 cellar: :any, arm64_sequoia:     "56650ad19a086d9a6d4a6e0f5fb9ef08fe88de46832a48a4321a1b1a9ac6d3ec"
-    sha256 cellar: :any, arm64_linux:       "3870d808fc226f491285a7930789f0513c488a80d20c06d9133fc834c3d812d8"
-    sha256 cellar: :any, x86_64_linux:      "a898179652518e6f4837a40ff92daa24fa312b5f393fc67bd6309456d8222277"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/librsvg-2.63.5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0f8ea8a2eeae7c80c6b5dfa066f8055e3992e1c21aa54b3988fd131bea8978a6"
   end
 
   depends_on "cargo-c" => :build

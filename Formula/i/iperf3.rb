@@ -1,8 +1,8 @@
 class Iperf3 < Formula
   desc "Update of iperf: measures TCP, UDP, and SCTP bandwidth"
   homepage "https://github.com/esnet/iperf"
-  url "https://downloads.es.net/pub/iperf/iperf-3.22.1.tar.gz"
-  sha256 "de018b5252e2a7068c89fac8b35a295d83334f2b7814aa9532a2a8107b04a4a9"
+  url "https://downloads.es.net/pub/iperf/iperf-3.22.2.tar.gz"
+  sha256 "b9c1cc6c7e16152e0fff7921bd3a88d9d242c4670edf4df6ef815e89d9b260a4"
   license "BSD-3-Clause"
 
   livecheck do
@@ -11,8 +11,8 @@ class Iperf3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/iperf3-3.22.1"
-    sha256 cellar: :any, sonoma: "430b8c5c7adc630ed3f4ce3d4bb4d5b7e053ad3411b485fa7ef94e069b59939a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/iperf3-3.22.2"
+    sha256 cellar: :any, sonoma: "227e0a8d50c27b6215d2cde53ec982f6397cd13456a1180ce820968f539fa97a"
   end
 
   head do

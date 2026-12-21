@@ -1,14 +1,13 @@
 class FreshEditor < Formula
   desc "Text editor for your terminal: easy, powerful and fast"
   homepage "https://sinelaw.github.io/fresh/"
-  url "https://github.com/sinelaw/fresh/archive/refs/tags/v0.5.11.tar.gz"
-  sha256 "b4cdf4fa892cff195991c53c80a04ee22f1b705959a9cbcbee6ea21446d7b173"
+  url "https://github.com/sinelaw/fresh/archive/refs/tags/v0.5.13.tar.gz"
+  sha256 "a14a1d122f0fafe461ec3946b37629fbe318593c6598b4f7d3dba80aafd3b1cc"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fresh-editor-0.5.11"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "e39a4af5d70fa53c82d794fb7f07623af6e2cf1e629b63b496f5bb61aadcab02"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fresh-editor-0.5.13"
+    sha256 cellar: :any_skip_relocation, sonoma: "f0e6805acaa91df06bdcdae1c92b2924046986800b75c60509308590bcada807"
   end
 
   depends_on "rust" => :build

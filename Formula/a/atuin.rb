@@ -1,14 +1,14 @@
 class Atuin < Formula
   desc "Improved shell history for zsh, bash, fish and nushell"
   homepage "https://atuin.sh/"
-  url "https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz"
-  sha256 "9201f05bc30f50f63600d45eb745809b078a04d1b162bcc5145391d40b01d00e"
+  url "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz"
+  sha256 "c0d24bf2d9a6885be33b57a3c7ec878d82d697eabfb2eea9d2c2385cbcf8e938"
   license "MIT"
   head "https://github.com/atuinsh/atuin.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/atuin-18.28.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "800ac78a61894795993cf3ce6304ec2e5a9f1b545e85dd8779d72c6acb6aa370"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/atuin-18.29.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "09c4c885ce55cb5e8bbb0523bc6b7b6cd96c75be75ebb0887853a298abe0ca6e"
   end
 
   depends_on "pkgconf" => :build
@@ -26,6 +26,10 @@ class Atuin < Formula
   end
 
   def install
+    # smolqlite's C++23 std::format needs std::to_chars (macOS 13.3+), but cc-rs
+    # can fall back to an 11.0 deployment target
+    ENV["MACOSX_DEPLOYMENT_TARGET"] = MacOS.version.to_s if OS.mac?
+
     system "cargo", "install", *std_cargo_args(path: "crates/atuin")
 
     generate_completions_from_executable(bin/"atuin", "gen-completion", "--shell",

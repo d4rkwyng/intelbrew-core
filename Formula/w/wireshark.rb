@@ -17,12 +17,9 @@ class Wireshark < Formula
   end
 
   bottle do
-    manifest_sha256 "2248974cc48a3c98048c54cebc8e793dd90b8c11b9210a5dce85653dcb0c05f2"
-    sha256               arm64_golden_gate: "1cb2dd13ed09e9e0507a49eeec0621e56f6b037ef3318991e5b7749f3cf945f8"
-    sha256               arm64_tahoe:       "809c00ae7252a3fe5314c5b71a971144fa3c16b55285f1b3e0c207b478eb4167"
-    sha256               arm64_sequoia:     "4ff4415db85a5688adeca13c40c7d59ae4402b1dbdf4ad3994cec7cc13fae4e5"
-    sha256               arm64_linux:       "04bb603833fa8d7d64e8e104512fd5390ae3f166eb57c0ce28736130fdc4b4ad"
-    sha256 cellar: :any, x86_64_linux:      "a9d74aed46c19b44f70dbe516fc7bdf14444cc298096dc30f2308f914c710ca0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wireshark-5.0.1_1"
+    rebuild 1
+    sha256 sonoma: "3bf28d369a24948b4e0c808d3560879f715518c70fdfcc76cd9503e7f35dd8f4"
   end
 
   depends_on "cmake" => :build

@@ -13,12 +13,9 @@ class Libmediainfo < Formula
   end
 
   bottle do
-    manifest_sha256 "1bf8f5d1e41dec5bae6a4ae2198a9daf46a4e01dd1e5b40bd033cfd6284ad568"
-    sha256               arm64_golden_gate: "06f216c6a136b931663444651385f2ec350bf5ca1c6ac4a31e4614535f18b249"
-    sha256               arm64_tahoe:       "74737947dad21c088edbe2b70ce5cf3e27e913f7f6de482d298c403ff91813eb"
-    sha256               arm64_sequoia:     "7d8363738f806c5331567d1a3715fa122094178a4244ed0ae2f6ee4de884660f"
-    sha256 cellar: :any, arm64_linux:       "4dc5cf50f224e5cd90121d46dc89b3c7f3c9c728ff983f6a60c289ff311896cd"
-    sha256 cellar: :any, x86_64_linux:      "0f89c7544be559a90e563363934e1f4e6cb0c0858e742adea4c366723164a049"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libmediainfo-26.12"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "6713dfb8f9d845c96d91f57977f285fa062ad49f97e257dee16ff8ae29d27cba"
   end
 
   depends_on "cmake" => :build

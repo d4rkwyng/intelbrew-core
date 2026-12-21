@@ -1,8 +1,8 @@
 class SpirvTools < Formula
   desc "API and commands for processing SPIR-V modules"
   homepage "https://github.com/KhronosGroup/SPIRV-Tools"
-  url "https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz"
-  sha256 "e6c83a215538fbfd265ccf398d3877985055df1273dbed73912bd05307664688"
+  url "https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz"
+  sha256 "0be17a836252c1337b9a9a77a77d3d9fcc7bf6f6c9b13b8c5106639b96a838a7"
   license "Apache-2.0"
   version_scheme 1
   compatibility_version 1
@@ -14,9 +14,8 @@ class SpirvTools < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/spirv-tools-1.4.363.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "f926c9d7a191d06a9750e105017dc65ca6616b018dc2138073aed9eb20aaa35f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/spirv-tools-1.4.370.0"
+    sha256 cellar: :any, sonoma: "919f682a3c6d399a6bc13489c7baac39caaf062335f46f926ddd4b7e2d6515e6"
   end
 
   depends_on "cmake" => :build

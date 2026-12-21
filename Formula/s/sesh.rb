@@ -1,14 +1,14 @@
 class Sesh < Formula
   desc "Smart session manager for the terminal"
   homepage "https://github.com/joshmedeski/sesh"
-  url "https://github.com/joshmedeski/sesh/archive/refs/tags/v2.37.0.tar.gz"
-  sha256 "367b08aafabd4aee469f10c2d5bec7691736380ec5d665400c8f8fb05d721f54"
+  url "https://github.com/joshmedeski/sesh/archive/refs/tags/v2.38.0.tar.gz"
+  sha256 "9305e6c3cb0cbd007be148c9edfb8f289bd9d0dce2ba33747df83a73c2d137f6"
   license "MIT"
   head "https://github.com/joshmedeski/sesh.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sesh-2.37.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "f5db2f492523edbd3604a7df987279c41dd750b5a0f17c21b271e207879246ae"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sesh-2.38.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "a26b7e30fa32489da8d9331fd930f8a20cbf6e9c6d4f88c476704424efee1f53"
   end
 
   depends_on "go" => :build

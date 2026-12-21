@@ -8,12 +8,9 @@ class Gsasl < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "05919274e986c49e8f4bdcf674449d399ee1ac538d1a80303ff5b38c7ba385d8"
-    sha256 arm64_golden_gate: "73aee4b7c18588563e665bf79d3e90feec5173c7ff7dbaea75ec6efe97928a39"
-    sha256 arm64_tahoe:       "1cc07cc5a0d2d4d31fabc044e76a1845b3b80e00acec1fb69ac1ecd74cf35322"
-    sha256 arm64_sequoia:     "05f0de7e87442ff533a74111cc46cf838b6bc97db98fb9cf6d1032a555577b67"
-    sha256 arm64_linux:       "62988eb6885e45c8d66c858e454c46bb31def18aa99b79f76a49b34d14b05a9e"
-    sha256 x86_64_linux:      "d588300c42f04d655b984d634f4f0138efd687375c7336cefaad03c2cee129a4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gsasl-2.2.5"
+    rebuild 1
+    sha256 sonoma: "f52564ad7359ae67d39615de6d42b3e6bc32f068324a88c2c1e1baa61491cd73"
   end
 
   depends_on "libgcrypt"

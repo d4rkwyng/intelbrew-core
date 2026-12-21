@@ -1,8 +1,8 @@
 class Hugo < Formula
   desc "Configurable static site generator"
   homepage "https://gohugo.io/"
-  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.3.tar.gz"
-  sha256 "5c4da0acdfb8c06b82ffe375e739c50c1f33a4d41ccd2a0dae055bc7b922a156"
+  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.4.tar.gz"
+  sha256 "c7ac8bb4cf818852e5fa9080c9d2d0baa64b58fa4dd8b1728094c1a83d6a79c8"
   license "Apache-2.0"
   head "https://github.com/gohugoio/hugo.git", branch: "master"
 
@@ -12,8 +12,8 @@ class Hugo < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hugo-0.172.3"
-    sha256 cellar: :any_skip_relocation, sonoma: "c351c12b1fb0fd6cc6cb07bacc75848a53d53108870bc20df65681d87334d1d1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hugo-0.172.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "cd24c620374b2b475c12f101829285f908eb7a2197bf24fc17c752be687ed270"
   end
 
   depends_on "go" => :build

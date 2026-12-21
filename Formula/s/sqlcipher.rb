@@ -1,16 +1,15 @@
 class Sqlcipher < Formula
   desc "SQLite extension providing 256-bit AES encryption"
   homepage "https://www.zetetic.net/sqlcipher/"
-  url "https://github.com/sqlcipher/sqlcipher/archive/refs/tags/v4.21.0.tar.gz"
-  sha256 "d5dbdde14020dcfaf30467b76481d3ea69abfd587197ada3faa56da85749895e"
+  url "https://github.com/sqlcipher/sqlcipher/archive/refs/tags/v4.22.0.tar.gz"
+  sha256 "da37fa00352b7f95fbea49edbe564bceb6279ba780fe011caf6c3bf4d9807089"
   license all_of: ["BSD-3-Clause", "blessing"]
   compatibility_version 1
   head "https://github.com/sqlcipher/sqlcipher.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sqlcipher-4.21.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "a84a31681abf7b9b3687b9ccfe1ab17686c16f840bbf74b889b02d6c727537c7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sqlcipher-4.22.0"
+    sha256 cellar: :any, sonoma: "cbc749962d4dfe95ef31b237135f76e3fe0a5b0a06248c447289048d5fc901c3"
   end
 
   depends_on "openssl@4"

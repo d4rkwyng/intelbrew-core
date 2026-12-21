@@ -7,12 +7,9 @@ class Viu < Formula
   head "https://github.com/atanunq/viu.git", branch: "master"
 
   bottle do
-    manifest_sha256 "28ee8aafd8c73d55c0296c5e63734b136ad88a39f12eaa4dbfa49a977d7f5108"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "32bfec646c93be05833a5ff518c7bfb68033a0ac0575867b41c653457301ce77"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "137eba3486d0b7a6622d93d945e5acf159e6b83970bc31cb7337b230adf8d252"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ba57ac19e7535c7f1a7e084243b42112a4f196b8bbc895a033f487d5eaf0dc31"
-    sha256 cellar: :any,                 arm64_linux:       "e9407268fb2ba2b100b937b352bcc5afebfdb6ba11cebcd9d379f66c0b0abd83"
-    sha256 cellar: :any,                 x86_64_linux:      "be906014eaf59784ae86cad6d642cb99da82a319a360efade2a74603dd9611af"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/viu-1.8.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "54efed7aa5c6642a650ef15f9fe7c01092dcafbc70d91f96ce169982d6b4bc9c"
   end
 
   depends_on "rust" => :build

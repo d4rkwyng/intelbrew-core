@@ -19,7 +19,8 @@ class Julia < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/julia-1.13.5"
-    sha256 cellar: :any, sonoma: "ff73e779ad5e360a3ad7b8817e790ba4552827d4a430441cca9324678b19a239"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0d38a5128f4e462f9cfa4a81d6abce15557d70db8eb29192decc86d8bf97fcdf"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM

@@ -1,14 +1,13 @@
 class Nvtop < Formula
   desc "Interactive GPU process monitor"
   homepage "https://github.com/Syllo/nvtop"
-  url "https://github.com/Syllo/nvtop/archive/refs/tags/3.4.0.tar.gz"
-  sha256 "7979f425dc2b748ff191e3999a0994af6154795e0e8640fae1e177684a296e08"
+  url "https://github.com/Syllo/nvtop/archive/refs/tags/4.0.0.tar.gz"
+  sha256 "768d0f8f0d60c01cff8bdc78d5913f3be2e0fb0ecaa65aab7386307d8def3bff"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nvtop-3.4.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "8bd78edb7a9e68e77ff68365c9a72504c09649e91ccfb912248790b07318d2f7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nvtop-4.0.0"
+    sha256 cellar: :any, sonoma: "7fb7dcc51b424f3b31c8c365d8586eed069169eaa22e1ef2094f213f6df06132"
   end
 
   depends_on "cmake" => :build

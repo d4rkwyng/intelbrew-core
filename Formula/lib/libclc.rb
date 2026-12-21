@@ -1,8 +1,8 @@
 class Libclc < Formula
   desc "Implementation of the library requirements of the OpenCL C programming language"
   homepage "https://libclc.llvm.org/"
-  url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz"
-  sha256 "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
+  url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/llvm-project-23.1.8.src.tar.xz"
+  sha256 "3c29e3e3f31b01df916fabbbf3590bb1901e6e88f96daa1891f9722a33916433"
   license "Apache-2.0" => { with: "LLVM-exception" }
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Libclc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libclc-23.1.7"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "7cd40290cfc6272f660ee2bed94032d83473dbeab825bc0b7f7bc16b9e70d47b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libclc-23.1.8"
+    sha256 cellar: :any_skip_relocation, sonoma: "91bb679caebc5cb256c28a7f7edf059246b841445f9859bf58052ba4cbac289c"
   end
 
   depends_on "cmake" => :build

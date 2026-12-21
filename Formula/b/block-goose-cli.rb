@@ -1,8 +1,8 @@
 class BlockGooseCli < Formula
   desc "Open source, extensible AI agent that goes beyond code suggestions"
   homepage "https://goose-docs.ai/"
-  url "https://github.com/aaif-goose/goose/archive/refs/tags/v1.63.0.tar.gz"
-  sha256 "30edca24e78d1f656249e2c232ecef3b579e60982ef8cfad9e6d1abf891f6683"
+  url "https://github.com/aaif-goose/goose/archive/refs/tags/v1.64.0.tar.gz"
+  sha256 "31f1cc2fc33ab03f907f37531977ed89ab7006b0245babf9e134b6923ee95156"
   license "Apache-2.0"
   head "https://github.com/aaif-goose/goose.git", branch: "main"
 
@@ -12,8 +12,8 @@ class BlockGooseCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/block-goose-cli-1.63.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "c71ed9aa5f49198239de0591ae2813153deb6258e1e5c6d5099dce0187d6c403"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/block-goose-cli-1.64.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "e651406c2b0663d1750a1aab45cdc19e5ba549808f250ed9edd5f207fc136be1"
   end
 
   depends_on "cmake" => :build

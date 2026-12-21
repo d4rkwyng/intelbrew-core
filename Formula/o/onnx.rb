@@ -1,15 +1,14 @@
 class Onnx < Formula
   desc "Open standard for machine learning interoperability"
   homepage "https://onnx.ai/"
-  url "https://github.com/onnx/onnx/archive/refs/tags/v1.23.2.tar.gz"
-  sha256 "2f23784e27d210a23b059a847c305e305034fb4a842fface3ff37283f85a2b40"
+  url "https://github.com/onnx/onnx/archive/refs/tags/v1.24.0.tar.gz"
+  sha256 "d3ff16e69f07de9ee1447a219cf13a8a7bc20037dacf96426c22f62d2bd2eb7f"
   license "Apache-2.0"
-  revision 2
-  compatibility_version 1
+  compatibility_version 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnx-1.23.2_2"
-    sha256 cellar: :any, sonoma: "ecaf16f65575c6367e5f39efec6ee197ccabdbfa3db1de04ea3a4da2a0b97236"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnx-1.24.0"
+    sha256 cellar: :any, sonoma: "c97c8adcb125d9b298897fa130fc67fa0bd961154101ebc81365efed9183713e"
   end
 
   depends_on "cmake" => [:build, :test]

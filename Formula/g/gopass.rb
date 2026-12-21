@@ -1,15 +1,15 @@
 class Gopass < Formula
   desc "Slightly more awesome Standard Unix Password Manager for Teams"
   homepage "https://www.gopass.pw/"
-  url "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8.tar.gz"
-  sha256 "55ec40b422c4c1babdc3330e061c47e2ba92ab6a79315ed9b0b5ecb375b63b11"
+  url "https://github.com/gopasspw/gopass/releases/download/v1.18.1/gopass-1.18.1.tar.gz"
+  sha256 "811024757838224b356a4c395a25efd5c2098c4c508f65543f3e6878f5072413"
   license "MIT"
   compatibility_version 1
   head "https://github.com/gopasspw/gopass.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gopass-1.17.8"
-    sha256 cellar: :any_skip_relocation, sonoma: "1885a32c255505ce02feab1a388b292eacbd34da50d4af1f81b7f24cde7fb1d2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gopass-1.18.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "6775d04d4048c1cb5d0c8454bd21bdaecd46404bb05d7b71efe09e94bae3d795"
   end
 
   depends_on "go" => :build

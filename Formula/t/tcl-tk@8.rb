@@ -12,12 +12,9 @@ class TclTkAT8 < Formula
   end
 
   bottle do
-    manifest_sha256 "259d50ddd972f8bb764df8a65b5949ec0d0c9452fd522e4018207c011618a0c2"
-    sha256 arm64_golden_gate: "2431b89364e0df915a872297e94d87c02b8a03e8d2e29988b163ce15064fd61a"
-    sha256 arm64_tahoe:       "ce2e271fd396d2221de493c4382ba03b1629f35d3720b1e96182c24d5fd10ff4"
-    sha256 arm64_sequoia:     "3ce66629a7c60ed77e5752c6e6decf76e4754d60f0ba6b873b718c87ceba5bbb"
-    sha256 arm64_linux:       "b8138636ec0ccfe3a551ab81e9f314373ac2a76fcc67f018b8645707ee3e592a"
-    sha256 x86_64_linux:      "1d6bd48e705e9d4c2a5d67e89c0555695f78e7ef9b21ac880b9a245d36ad5297"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tcl-tk@8-8.6.19"
+    rebuild 1
+    sha256 sonoma: "a5e719523a21f302e4a1d7566abdc6e7dcaca0e7c29a3e08c4be2a1a1c719af5"
   end
 
   keg_only :versioned_formula

@@ -17,12 +17,9 @@ class Ollama < Formula
   end
 
   bottle do
-    manifest_sha256 "4e4fda0af58f2a031d490ebb6695db065ab033d5d7c7030cd83ff4e6b44b8080"
-    sha256 cellar: :any, arm64_golden_gate: "46855ad1e8830108a7b0e384b9d23fd6e91059cc5629e366391e6e7f9f7c0203"
-    sha256 cellar: :any, arm64_tahoe:       "02cf067f072e2723d3909f8d4b454a3e69091630a1dd5b6ebfeb16e6a26c42d2"
-    sha256 cellar: :any, arm64_sequoia:     "82a10f1a9a650f39f121bc29a842c10a516ce6f1a93144358f3973480b7b28a3"
-    sha256 cellar: :any, arm64_linux:       "77dc32a7968e4fe7f24d98d42c505ba7604a6bda4df24167a7b4a34335119695"
-    sha256 cellar: :any, x86_64_linux:      "ee8f43fa5f8d112e9b583e6640112e7a80d91ed054d2d5ece832e42c38768d21"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ollama-0.40.25"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "3bf936df5ce926c934fa69d121b9d0f8337edfbf3656be5a2095feac0af75cce"
   end
 
   depends_on "ccache" => :build

@@ -1,14 +1,14 @@
 class Gcx < Formula
   desc "CLI for managing Grafana Cloud resources"
   homepage "https://github.com/grafana/gcx"
-  url "https://github.com/grafana/gcx/archive/refs/tags/v1.11.0.tar.gz"
-  sha256 "d319096fe001b271a49dc6a9a41bc8db4063644143a1da8c310929130875fe93"
+  url "https://github.com/grafana/gcx/archive/refs/tags/v1.12.0.tar.gz"
+  sha256 "477d193599aaaa4d76d4a768804a55eb1b5975c9169bd89d5103c3b8b4f4301d"
   license "Apache-2.0"
   head "https://github.com/grafana/gcx.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gcx-1.11.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "4ea8a4374b42b974687a0d0a3672eec38b39a0f61e52a3174a47195da7cc9a20"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gcx-1.12.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "e723308493d7a273d45da5d0ee0d5cf59e1bc1a6314c99a8d8bdad784b0f5304"
   end
 
   depends_on "go" => :build

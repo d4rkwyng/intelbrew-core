@@ -1,13 +1,13 @@
 class Vale < Formula
   desc "Syntax-aware linter for prose"
   homepage "https://vale.sh/"
-  url "https://github.com/vale-cli/vale/archive/refs/tags/v3.31.0.tar.gz"
-  sha256 "9c304571bedd8a244e4b2cc95b8ce591a40a0aa831add6bd3dc4a0dc4493892a"
+  url "https://github.com/vale-cli/vale/archive/refs/tags/v3.32.0.tar.gz"
+  sha256 "a0b9b8cb49a2df1c3970b21c9a2cb9f86367bb1ba443f81bfcf908d0837479f9"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vale-3.31.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "c3415c4f02c16b673a4d0926d9a2f1f3b81ef9ae3ae6c17fe49b355c46dc4b08"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vale-3.32.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "3d8056b090cadc320af9eefa35effb7a99b0bbb20a2bc4565b068c6084967ebb"
   end
 
   depends_on "go" => :build

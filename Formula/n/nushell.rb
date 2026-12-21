@@ -1,8 +1,8 @@
 class Nushell < Formula
   desc "Modern shell for the GitHub era"
   homepage "https://www.nushell.sh"
-  url "https://github.com/nushell/nushell/archive/refs/tags/0.117.0.tar.gz"
-  sha256 "ccb5640f8f88b48787c946daf87a349972b939c2edbc5a3b4ca6fc0921bddd6b"
+  url "https://github.com/nushell/nushell/archive/refs/tags/0.118.0.tar.gz"
+  sha256 "0f9513a044e75503b6b34302f12812886d95d260febd4e0c2bbff0060bfb544b"
   license "MIT"
   head "https://github.com/nushell/nushell.git", branch: "main"
 
@@ -13,9 +13,8 @@ class Nushell < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nushell-0.117.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "ffc1a498363cc58990965660f9900dfa63749e0ac3c82a4de62fbc3c6983bc23"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nushell-0.118.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "3f0848225c6830d4facaf3ce5e621b2f2e67ef95f292ec6d5e2f52a33a9f77d1"
   end
 
   depends_on "pkgconf" => :build

@@ -11,8 +11,8 @@ class Bind < Formula
   compatibility_version 1
 
   stable do
-    url "https://downloads.isc.org/isc/bind9/9.20.31/bind-9.20.31.tar.xz"
-    sha256 "9bfecd503ec79209d321053689c794da9f8dba993a24e9cd6bd7aa87cdf4122f"
+    url "https://downloads.isc.org/isc/bind9/9.20.32/bind-9.20.32.tar.xz"
+    sha256 "309b1acdd82cf7da0d43c2d4b6d995a41f8764dec9df7f214acdd741199bbf3c"
 
     depends_on "readline" # TODO: Remove in 9.22
   end
@@ -25,9 +25,8 @@ class Bind < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bind-9.20.31"
-    rebuild 1
-    sha256 sonoma: "f297f4cae2651963d8f420a1feec68ceb1956bd6a2558135fbdca55fe88458b0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bind-9.20.32"
+    sha256 sonoma: "b7194f0b72fe13dfaf5c0ae5c5ac2df0ea909638786c5a658e40f7c021f71992"
   end
 
   head do

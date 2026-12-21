@@ -12,12 +12,9 @@ class Esphome < Formula
   no_autobump! because: "macOS resources cannot be updated on linux CI"
 
   bottle do
-    manifest_sha256 "65f667d90ef6bfd9fa11d2d23c2edbc382172bbdd4be8a057e66bb368baf2311"
-    sha256 cellar: :any, arm64_golden_gate: "dff61455b5182bb1d6c5784d384341969d734007dd5b17954f9cc76ce3c9f7ef"
-    sha256 cellar: :any, arm64_tahoe:       "cd19d60196e6b1a87e0c7f1f5b0525df6fab5cd6165972bc8eb45aad6a509169"
-    sha256 cellar: :any, arm64_sequoia:     "98d80f73a7a353d7168b3e0e7541ff6eb44c5117291e5ea8b189e2835b82bf68"
-    sha256 cellar: :any, arm64_linux:       "ef3f508a89282285ec9630488a4296ec1d2df05b13a95a454423c0391e02bc82"
-    sha256 cellar: :any, x86_64_linux:      "daebd87f91676794e4e4a5521cb79444ae85be0e0200537e48545a1940629ed4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/esphome-2026.12.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "8e4b3f3ac54d8588e4b68370766542646eafff697bdcf55b597314de76353d61"
   end
 
   depends_on "cmake" => :build

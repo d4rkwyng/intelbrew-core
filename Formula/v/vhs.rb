@@ -1,14 +1,14 @@
 class Vhs < Formula
   desc "Your CLI home video recorder"
   homepage "https://github.com/charmbracelet/vhs"
-  url "https://github.com/charmbracelet/vhs/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "96b1bc01eace8c6264172378be1dc3990fee555e013c5f7a1505018bc17dede5"
+  url "https://github.com/charmbracelet/vhs/archive/refs/tags/v2.0.1.tar.gz"
+  sha256 "f7a3a1289b9b1c0d9484a35381397eedee0b0b32ed0ca1cf38f5419f5251af41"
   license "MIT"
   head "https://github.com/charmbracelet/vhs.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vhs-2.0.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "60c37f1fa711e57cd33cc973c90b8bd59ba0ca3686546089bc21c5808d2f4dd6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vhs-2.0.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "fd763b8b390d9784f2f5132983584b011ed22acdc1d465ca887203c7663c7c2a"
   end
 
   depends_on "go" => :build

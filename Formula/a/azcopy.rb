@@ -1,8 +1,8 @@
 class Azcopy < Formula
   desc "Azure Storage data transfer utility"
   homepage "https://github.com/Azure/azure-storage-azcopy"
-  url "https://github.com/Azure/azure-storage-azcopy/archive/refs/tags/v10.34.2.tar.gz"
-  sha256 "6ebe5d4d8a4776313d0440230a8a8d94a227d09e072d745d592b359b205e719f"
+  url "https://github.com/Azure/azure-storage-azcopy/archive/refs/tags/v10.34.4.tar.gz"
+  sha256 "cc221974d3ab378dd1a62e690928e581dff61d630bd9a5fd4c80f8a91b378de4"
   license "MIT"
   head "https://github.com/Azure/azure-storage-azcopy.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Azcopy < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/azcopy-10.34.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "d9a85181d492daf947c69af5e2748d6fa975a27249ce6fe17ad66ab4b2c09268"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/azcopy-10.34.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "450bd919bbc908a16e26069b4955a8f1524c1d0e2a7ed499d10bd9a7ac1d7e85"
   end
 
   depends_on "go" => :build

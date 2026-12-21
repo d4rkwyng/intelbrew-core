@@ -1,8 +1,8 @@
 class Oras < Formula
   desc "OCI Registry As Storage"
   homepage "https://oras.land"
-  url "https://github.com/oras-project/oras/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "453bda1279b166eb6c2bd84b5995b952403c388ad8eb2f77a9f269011f69788b"
+  url "https://github.com/oras-project/oras/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "b5549183dbcbffd7f61df90e6aec852aaf0f4b7fc8e3af9e863be808998f6230"
   license "Apache-2.0"
   head "https://github.com/oras-project/oras.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Oras < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oras-1.4.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "b2e8e5958dc61983f0fe0ca6551eb888cb73b5c4c842130c10f3c36db8e5713e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oras-1.5.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "83f46d914ac900e201eaf3fe0e4fe4abc6b58da4cd107c7011de946c32d3c0d2"
   end
 
   depends_on "go" => :build

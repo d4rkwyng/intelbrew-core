@@ -1,8 +1,8 @@
 class Luau < Formula
   desc "Fast, safe, gradually typed embeddable scripting language derived from Lua"
   homepage "https://luau.org"
-  url "https://github.com/luau-lang/luau/archive/refs/tags/0.750.tar.gz"
-  sha256 "a9606cd79527923a1c9fb05678e81bee8fa4b3acc7e15085b965ebfbec2bf99c"
+  url "https://github.com/luau-lang/luau/archive/refs/tags/0.751.tar.gz"
+  sha256 "d3646b335c301c2a178ebf4569d4e850941a98ae0a48c53e23d60ce002302112"
   license "MIT"
   version_scheme 1
   head "https://github.com/luau-lang/luau.git", branch: "master"
@@ -13,8 +13,8 @@ class Luau < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/luau-0.750"
-    sha256 cellar: :any_skip_relocation, sonoma: "b25ea0ecb52efba92a198ecf88fe9cce0a539a9a3c657d4be3e19ee48608e9b1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/luau-0.751"
+    sha256 cellar: :any_skip_relocation, sonoma: "9f379e9714a82c6a153bdf42b1b271a1bc39cec27a37b0c0e1a900eced0a4e0d"
   end
 
   depends_on "cmake" => :build

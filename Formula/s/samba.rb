@@ -15,12 +15,9 @@ class Samba < Formula
   end
 
   bottle do
-    manifest_sha256 "ca6bfe6025eb00e274b4d5599cb327533afd8a491239208dcf1f7d8cfe676570"
-    sha256 arm64_golden_gate: "75e22f34682b09749e923e1ac239e888fa114d4b24d5f0bedac99e79a73d1346"
-    sha256 arm64_tahoe:       "fe7dc215028b382c2c3f74a57da20c5794accfac1acadefd7ef368fd5d891681"
-    sha256 arm64_sequoia:     "211c9ccc85ec6cd3141f8c035b558fe6042605530499aca5e87e64f5926b4d9b"
-    sha256 arm64_linux:       "b583daff243485f1c0e644df588758b32ab3e47a2e44ffd861241e5db9970224"
-    sha256 x86_64_linux:      "1c3b95fb1aae8b3dbd8003528b268489d31ab4b634faf95eed8f498c759276e7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/samba-4.25.4"
+    rebuild 1
+    sha256 sonoma: "4d84f5b775329e0539e5b81d269a9fa2f9596c9cba54f2d37e88b3dcffed1c93"
   end
 
   depends_on "bison" => :build

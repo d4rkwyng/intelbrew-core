@@ -6,7 +6,7 @@ class Onnxruntime < Formula
   mirror "https://pkg.freebsd.org/ports-distfiles/onnxruntime/microsoft-onnxruntime-v1.32.0_GH0.tar.gz"
   sha256 "8bb6dde72d89509b8c014a440bf113505d86af99e8f143da3de1a3feb8132561"
   license "MIT"
-  revision 1
+  revision 2
   compatibility_version 12
 
   livecheck do
@@ -15,8 +15,8 @@ class Onnxruntime < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnxruntime-1.32.0_1"
-    sha256 cellar: :any, sonoma: "af3ff321d7084d839c705cffb161bca024f4da89f876ecd47fce45db06b2b81f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnxruntime-1.32.0_2"
+    sha256 cellar: :any, sonoma: "d555640b468fab2e18bb8994bbab52fb86131f92daa285dccf048f642af16c65"
   end
 
   depends_on "boost" => :build

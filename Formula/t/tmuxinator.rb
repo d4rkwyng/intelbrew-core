@@ -7,12 +7,9 @@ class Tmuxinator < Formula
   head "https://github.com/tmuxinator/tmuxinator.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c1a65fe212596b37b3eaa4dcca754de6c6884d80850e1eaa4b62bec71606b1ac"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "85d25a33c68873fdd2b91a2b2a9e18963fe1a028e92560278b374b1450359038"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "85d25a33c68873fdd2b91a2b2a9e18963fe1a028e92560278b374b1450359038"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "85d25a33c68873fdd2b91a2b2a9e18963fe1a028e92560278b374b1450359038"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4ec0f837c19c7f0d8909235f7673c885a40858da04a52928400fad2bdacedea6"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4ec0f837c19c7f0d8909235f7673c885a40858da04a52928400fad2bdacedea6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tmuxinator-3.4.3"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "99974207dd20a9776f242be7e3afb636fdd3d3708b5b493b37f7ba91fc11c611"
   end
 
   depends_on "ruby"

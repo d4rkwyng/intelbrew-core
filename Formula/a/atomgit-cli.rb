@@ -7,12 +7,9 @@ class AtomgitCli < Formula
   head "https://atomgit.com/hust-open-atom-club/atomgit-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "179b6440f569a2555b7c77fd776d2598232ad04dd889091429229f520cf944a2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "382a3488be0d58ac1ce924fd94d121c66744eacb3fbce7f04d06869c73a86bf0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "382a3488be0d58ac1ce924fd94d121c66744eacb3fbce7f04d06869c73a86bf0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "382a3488be0d58ac1ce924fd94d121c66744eacb3fbce7f04d06869c73a86bf0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "40de745573eecd68e1ca592b5e7d93e35cc32be3414e060a9a7b4ae87bd06380"
-    sha256 cellar: :any,                 x86_64_linux:      "b11ead330a6572d99260296748dd631d8f55cf6630cb0074ea3658cb2f74a52d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/atomgit-cli-0.7.5"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "01acb0f5f4b765ca8753b67085213e15b1fb3049dfef86bc1ed4cd9f90bf541f"
   end
 
   depends_on "go" => :build

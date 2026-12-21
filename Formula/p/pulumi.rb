@@ -2,17 +2,16 @@ class Pulumi < Formula
   desc "Cloud native development platform"
   homepage "https://www.pulumi.com/"
   url "https://github.com/pulumi/pulumi.git",
-      tag:      "v3.280.0",
-      revision: "357c057317e94837413c5f5b89f45964f5af480c"
+      tag:      "v3.282.0",
+      revision: "563a2a1219ca7a14525becc9372604919c1c92f7"
   license "Apache-2.0"
   head "https://github.com/pulumi/pulumi.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pulumi-3.280.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "40bcdfde2004e6378b42135e64208f9028f34f08cc14ca45fee756fcc1060d61"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pulumi-3.282.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "f2adc77fa4515ac7c0c9f25406f71c6983f1e354fa0ae450f3253a35f4dfce42"
   end
 
   depends_on "go" => :build

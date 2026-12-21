@@ -14,12 +14,9 @@ class Pytorch < Formula
   end
 
   bottle do
-    manifest_sha256 "72e42196edd75803a9d363d4fde090df172cdb915f1274e59dba431146a12ee7"
-    sha256 cellar: :any, arm64_golden_gate: "a0d426ddfed00c95848a4b152a8f8507677a63ff99aee1d3aad356a079538385"
-    sha256 cellar: :any, arm64_tahoe:       "4bc4c5db5055ed6e3aed54f57cf39b2621c2df6011a71940732759ff21e0e655"
-    sha256 cellar: :any, arm64_sequoia:     "e998d0234ea62e778c96fe835ac0afa7114f28b9d4a7657bcab984dbc2127a36"
-    sha256 cellar: :any, arm64_linux:       "7b7950ce6edccf4f9e1e51f78f4b618fa0353e000d629ef9214d85a7e570c2b8"
-    sha256 cellar: :any, x86_64_linux:      "6ef6781fcb75ac656bdbda7092321222c9669107f8824faf1d10e63fc22dcf99"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pytorch-2.16.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "1a43502f5327c9b3355caf0ba0a2e3aef24effaab3816a12d3db44d8ce534e17"
   end
 
   depends_on "cmake" => :build

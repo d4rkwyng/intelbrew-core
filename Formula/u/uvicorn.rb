@@ -9,12 +9,9 @@ class Uvicorn < Formula
   head "https://github.com/Kludex/uvicorn.git", branch: "main"
 
   bottle do
-    manifest_sha256 "925c4be63f0f966c8b8d3494f5e0debd6333eb3f05aa9a3280e60a5d5c5c77f7"
-    sha256 cellar: :any, arm64_golden_gate: "fe978e8c6a260684d49215e5ecbc6cd38a7059b90c84336b0070317024ac3588"
-    sha256 cellar: :any, arm64_tahoe:       "b6616d415eeb0a3fb8876278a5052bdd7d749aedd7b55a5cfec8996e03c7a18e"
-    sha256 cellar: :any, arm64_sequoia:     "b74d18bb815707f1e3806ff2179cd899c486fcf2d1579b89ef6d8e7b99606900"
-    sha256 cellar: :any, arm64_linux:       "e37a9e3565722e837df7bdca720d2c9a17fee2db0115c8918e86aa2ea721720a"
-    sha256 cellar: :any, x86_64_linux:      "23b93a2d3ab6dcbd7c4279b882308b12c24364ee8800b97d959b093f7757168a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/uvicorn-0.58.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "4288e2be07edc3b38e1b4fcb5c7fd1aabbaa577543aac76cc16e50bfaaed7031"
   end
 
   depends_on "rust" => :build

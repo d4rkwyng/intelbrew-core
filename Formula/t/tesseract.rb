@@ -13,12 +13,9 @@ class Tesseract < Formula
   end
 
   bottle do
-    manifest_sha256 "ec6f8cc6ebab0d18949399cbe0c660eeec73835afcc27194557f8244b3a3a5eb"
-    sha256 arm64_golden_gate: "f0fb49f19686335a34cfdb07e5604d5f4e47f5929f1867c779a3e72140a1a523"
-    sha256 arm64_tahoe:       "91875bf7e225e6b4ff7edd1ff5453728275e9f8bc7fbfb3476d8daee743da23d"
-    sha256 arm64_sequoia:     "381c605ebb95dceebbdaf75e889b71d96f479c5cf37bf59ca9e6a6239239dbc9"
-    sha256 arm64_linux:       "031591eaaa7b6923fee6223692098522dd101f1662c35737f8bc27bb2459efb0"
-    sha256 x86_64_linux:      "19f8497ea71396415cee6d2679d35a9af781923c6e44e98814e921120c6ae7e8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tesseract-5.5.6"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "80ad19e727b318bbd517819869fd2f208863b0f01ee5ee45e198db0374bc6c98"
   end
 
   depends_on "autoconf" => :build

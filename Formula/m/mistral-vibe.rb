@@ -3,14 +3,14 @@ class MistralVibe < Formula
 
   desc "Minimal CLI coding agent"
   homepage "https://github.com/mistralai/mistral-vibe"
-  url "https://files.pythonhosted.org/packages/09/43/26eae83631a6e23eabc5de4b61ddb98ec80529ee37b5d07bd60a8020806a/mistral_vibe-3.2.3.tar.gz"
-  sha256 "4382c3d8315ccc96871d24b075d78030b8694063d77cbe457f52b6b79577bb6a"
+  url "https://files.pythonhosted.org/packages/16/64/02673555b1266ff002a360685b929d696edf5abba776e20ef0027bb37f93/mistral_vibe-3.2.7.tar.gz"
+  sha256 "fb3cc1da79a6ca8ae2f099e131db9fda016b8c2586356ddec5148f382b8ac96b"
   license "Apache-2.0"
   head "https://github.com/mistralai/mistral-vibe.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mistral-vibe-3.2.3"
-    sha256 cellar: :any, sonoma: "8da9ae6986bea838e506d86ac9eb50e70ccae0ab7a3955ec58b484edbaf7f4ec"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mistral-vibe-3.2.7"
+    sha256 cellar: :any, sonoma: "53e30d3a95d83432f5868f4f43ad250b5d60d84c970e84c15f08117b00b80040"
   end
 
   depends_on "pkgconf" => :build
@@ -229,13 +229,13 @@ class MistralVibe < Formula
   end
 
   resource "mistralai-otel-observability" do
-    url "https://files.pythonhosted.org/packages/33/b0/d081b7324b4c750922501e3b09a53363e1b0d8833a6a5b63ae41fe0f8cd8/mistralai_otel_observability-0.5.2.tar.gz"
-    sha256 "8f3c22361e31594552fd14753bb8dcf83617b39fab1dc3f3912b8f5080e1d6d9"
+    url "https://files.pythonhosted.org/packages/7c/e8/69ba3274a38cfb43b4c521d7fed8d4126f5aa347d046c111653841511de3/mistralai_otel_observability-0.6.1.tar.gz"
+    sha256 "1b3e507e07ac6d2c893a86f3453ca7ab9dcc6500d5c2d6b3d16c54f30d645140"
   end
 
   resource "mistralai-vibe-harness" do
-    url "https://files.pythonhosted.org/packages/a0/28/55c2567f6a3c405d8a80314734fb271febac7cb75f41e4b1c2294f674493/mistralai_vibe_harness-0.1.40.tar.gz"
-    sha256 "fcd0c684f66f7524a3276099b8ee4b35c8d17f8f3d8817109f04fdccd8502c19"
+    url "https://files.pythonhosted.org/packages/dc/26/aec2d47fc7003926c383f8e80b325ec3dca434c3ab428c7eeab0130140e0/mistralai_vibe_harness-0.1.49.tar.gz"
+    sha256 "2b210e8e9d2239d48d10d6896d71822ed64eeb7419ef79141c5059344a08924d"
   end
 
   resource "more-itertools" do

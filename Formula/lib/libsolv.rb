@@ -1,8 +1,8 @@
 class Libsolv < Formula
   desc "Library for solving packages and reading repositories"
   homepage "https://github.com/openSUSE/libsolv"
-  url "https://github.com/openSUSE/libsolv/archive/refs/tags/0.7.41.tar.gz"
-  sha256 "38b4ee1924f8bd1ec0f6b2ec147e4c54c6deac132db5f90b4214b43ccd32fdd6"
+  url "https://github.com/openSUSE/libsolv/archive/refs/tags/0.7.42.tar.gz"
+  sha256 "01d30c5c60c2f07f6f9427d325ab34d6414e5c6a812b1008cb469fb05e4c310d"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Libsolv < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libsolv-0.7.41"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "214b92b4e6ca4e42e8e8b84310084ec2f9828f72af1ca52bac90ffbb48a0cfc1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libsolv-0.7.42"
+    sha256 cellar: :any, sonoma: "03aa3993aab391ec891b432be8e29c4288213ed5e044d0a8b46b556f1962db42"
   end
 
   depends_on "cmake" => :build

@@ -1,8 +1,8 @@
 class Fastfetch < Formula
   desc "Like neofetch, but much faster because written mostly in C"
   homepage "https://github.com/fastfetch-cli/fastfetch"
-  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.72.0.tar.gz"
-  sha256 "7d5964e7e91a2bc04725cf8fb7f4b0481d528e797dbf2ef60a095cc1b82123e7"
+  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.1.tar.gz"
+  sha256 "56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e"
   license "MIT"
   head "https://github.com/fastfetch-cli/fastfetch.git", branch: "dev"
 
@@ -12,8 +12,8 @@ class Fastfetch < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastfetch-2.72.0"
-    sha256 cellar: :any, sonoma: "bffba284e6d148fec759394f9d65ede258ae5d663cfeb8f9279bec1529cc2b5a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastfetch-2.73.1"
+    sha256 cellar: :any, sonoma: "e1059a8a4ab1d11de5b670536dab01a1a188f28f4ef682b9d9294fa7294d329e"
   end
 
   depends_on "chafa" => :build

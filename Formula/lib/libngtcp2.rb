@@ -1,16 +1,16 @@
 class Libngtcp2 < Formula
   desc "IETF QUIC protocol implementation"
   homepage "https://nghttp2.org/ngtcp2/"
-  url "https://github.com/ngtcp2/ngtcp2/releases/download/v1.26.0/ngtcp2-1.26.0.tar.xz"
-  mirror "http://fresh-center.net/linux/www/ngtcp2-1.26.0.tar.xz"
-  sha256 "7804aa0fa1c39942ba322a90805824c37231f7675b08d0c3cc4332858a7b085e"
+  url "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.xz"
+  mirror "http://fresh-center.net/linux/www/ngtcp2-1.27.0.tar.xz"
+  sha256 "47a45831928b84f6829834326820b25ecc5728a4971dd1b0cbd7dd4aed99c4d7"
   license "MIT"
   compatibility_version 1
   head "https://github.com/ngtcp2/ngtcp2.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libngtcp2-1.26.0"
-    sha256 cellar: :any, sonoma: "946e19cfba7ac6e5840ae07f66311bfea859a262a1355ccf82546d380bffed79"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libngtcp2-1.27.0"
+    sha256 cellar: :any, sonoma: "4485362ae0ea3da1e0f3d7f1576f7d6302dfe2784c66d70a1dbe77197497a990"
   end
 
   depends_on "pkgconf" => :build

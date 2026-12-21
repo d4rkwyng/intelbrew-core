@@ -1,16 +1,16 @@
 class Libnghttp3 < Formula
   desc "HTTP/3 library written in C"
   homepage "https://nghttp2.org/nghttp3/"
-  url "https://github.com/ngtcp2/nghttp3/releases/download/v1.19.0/nghttp3-1.19.0.tar.xz"
-  mirror "http://fresh-center.net/linux/www/nghttp3-1.19.0.tar.xz"
-  sha256 "228e17f5cc3d4de7bfced9912bd09de30e7f45741cc47503cf88d3fa9209e155"
+  url "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+  mirror "http://fresh-center.net/linux/www/nghttp3-1.20.0.tar.xz"
+  sha256 "f1a1e398cf4351e9f9949165cb8e5051888762e1c69dc0b0d47deb348d1d7864"
   license "MIT"
   compatibility_version 1
   head "https://github.com/ngtcp2/nghttp3.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libnghttp3-1.19.0"
-    sha256 cellar: :any, sonoma: "b12ca46d694de6f78eb953b499556e55c4facfa7ba3c5eaa62d41b3450bb84d7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libnghttp3-1.20.0"
+    sha256 cellar: :any, sonoma: "1ccec85cef154b12155f23e8ea78275d364daa955c2b4c0602a62bb6e7ba08b3"
   end
 
   depends_on "cmake" => :build

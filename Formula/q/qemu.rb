@@ -13,12 +13,9 @@ class Qemu < Formula
   end
 
   bottle do
-    manifest_sha256 "52ecdb1983c14b37369a9d9be44ee9afbdb7947198df84ff7a589ece4484a75b"
-    sha256 arm64_golden_gate: "f021f1c5ffab0b7c6807167bfea9a8a40f1fc9ade54e41abb0f911d88af4432c"
-    sha256 arm64_tahoe:       "2c1c07d2a3e4fc2a5b65266fb890a64cd2590e34585a120624626ab17f8e5704"
-    sha256 arm64_sequoia:     "cbd58aa7589aff5d1427928de8edfe9944f62b688d2b61b619828438847c0059"
-    sha256 arm64_linux:       "f7c6e838860a171df0f0480bd9fe7bb852c142b21bf106549ba8e1b79221df20"
-    sha256 x86_64_linux:      "eefcddefeac8322c289842b7285702a0e8654fa0f939344f2011253574062154"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qemu-11.2.0"
+    rebuild 1
+    sha256 sonoma: "291a263c8099291474db3b483d64dc1572c522aeaae0ab4c55c76f43b005cf6b"
   end
 
   depends_on "bison" => :build # >= 3.0

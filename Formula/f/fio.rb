@@ -11,12 +11,9 @@ class Fio < Formula
   end
 
   bottle do
-    manifest_sha256 "2e6e00ada5e2032b2a3a15e1306d87ef0a203348abd5b146e7540cc4ab2ef3bd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4b7197238360929e9f2b3ba6d2fb8e359061dc07dd23a055405440ae9991fe91"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b1f4fa60ee65027f3689aa11fe168bde90ffc169c20a92625a18ca6454474b4b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7f18f3fa32b5893cc37db51000a8c52ca2b01fadea876a3de006c50307e89a77"
-    sha256 cellar: :any,                 arm64_linux:       "38c2bf604b600681233a88c987ed04480bd86ebe85ec3e202ed7d40d4565f3ab"
-    sha256 cellar: :any,                 x86_64_linux:      "0a1b798a44a7027561385f294a36a2710ad163d378ea4caa89442a9978e38e3a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fio-3.43"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "3fe51d893ee78b383be4aac7c494687ad058e33b94361f1994d1168b4405dd01"
   end
 
   on_linux do

@@ -30,12 +30,9 @@ class Zsh < Formula
   end
 
   bottle do
-    manifest_sha256 "3a1b9e5de19fa1cb38ea7927f3acb3eb8c423b93f14ed518dc8a93d0d232a36e"
-    sha256 arm64_golden_gate: "bbe3df22031ef5be200047686c352d7b2751c3dbd60541165a51e14047b395ee"
-    sha256 arm64_tahoe:       "f0289badd59daa263e0db9d2c1e6a984e9040093bb20292ef344f38b6f3b974d"
-    sha256 arm64_sequoia:     "7ce9409d4c4c04743e3545f3cd69bee287b636672c425fb5bb0d0bc97a336d4d"
-    sha256 arm64_linux:       "c8d7e3f9cfa8805298e20ff2e57b312c08fcadf885280f6f3ab666d5e283c6fb"
-    sha256 x86_64_linux:      "c25416ebe7de1a9969b93a6e7b6e6819ce43a305f5f303514cd44c75cc5472b1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zsh-5.9.3"
+    rebuild 1
+    sha256 sonoma: "558db87ee44c97f77cd400af86fbc4a1ab0910658be2745011b8e98b784a0961"
   end
 
   head do

@@ -37,12 +37,9 @@ class Php < Formula
   end
 
   bottle do
-    manifest_sha256 "6a8421d3a4c60946f9db3b58584d2f8032d2b673a5cd9b1551cbac85369b72ea"
-    sha256 arm64_golden_gate: "51788c52d6fa1ba3ffa5ebd33393d04fd833d439113877d93ead01006f59120a"
-    sha256 arm64_tahoe:       "3474c4d122f8253b7645d2b9ec48dd8c381d3df4a14f87c230c29e61359396ee"
-    sha256 arm64_sequoia:     "bc48df605a99999fdc2d52a317d6da3ed351e66322038f1114b5fdfaf9f564df"
-    sha256 arm64_linux:       "7de4681bfe93a062a2f766c9f28ad4d7aa098f31e20332a07a24690c313308ba"
-    sha256 x86_64_linux:      "9e080d96bf3dfdeb548a1448b9f407160bc0dcef9faf588e9378d096e3b428dc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php-8.6.1"
+    rebuild 1
+    sha256 sonoma: "b112df3ae070a0d1afb1b74b1f9ebc4b0ae507493463f5c456371c0fcdb5c6cf"
   end
 
   head do

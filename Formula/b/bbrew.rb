@@ -7,12 +7,9 @@ class Bbrew < Formula
   head "https://github.com/Valkyrie00/bold-brew.git", branch: "main"
 
   bottle do
-    manifest_sha256 "87775f6a2627692fad763b46f3b056e8f8aa239ce07eba794f658877c00f3ab5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "568f80af528d5e902c0e2a9f8246bb9a9013d5d8ce3856716dffc7700913c0ac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "568f80af528d5e902c0e2a9f8246bb9a9013d5d8ce3856716dffc7700913c0ac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "568f80af528d5e902c0e2a9f8246bb9a9013d5d8ce3856716dffc7700913c0ac"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "135f3d3e4a4985c1f8698c86fffa36f88e8bb69f69275d993a4ef34701a6e67c"
-    sha256 cellar: :any,                 x86_64_linux:      "a5aaa4cfa27ae9ea937a9af9e5f47517fb5422a6011eaa26632ec57560e659e1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bbrew-2.4.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "9d788544a52674ea088bfd26ea9534e913d6a01b47d00d713dca3657cc3c16e5"
   end
 
   depends_on "go" => :build

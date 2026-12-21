@@ -1,8 +1,8 @@
 class Temporal < Formula
   desc "Command-line interface for running and interacting with Temporal Server and UI"
   homepage "https://temporal.io/"
-  url "https://github.com/temporalio/cli/archive/refs/tags/v1.10.2.tar.gz"
-  sha256 "1a38774bbecd369c82d569b0a56792e022b6b11da75342795bbb119a891c1762"
+  url "https://github.com/temporalio/cli/archive/refs/tags/v1.11.0.tar.gz"
+  sha256 "f0995f07850bb44a0dff6617557753f8198ff4357969fc190e5f4c726315f4b6"
   license "MIT"
   head "https://github.com/temporalio/cli.git", branch: "main"
 
@@ -12,9 +12,8 @@ class Temporal < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/temporal-1.10.2"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "dbaa2b47450d6801b2209ebf7a87b0fda66ebfdd7300138ebad9c6a10b94e72a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/temporal-1.11.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "27b1ecc65b1ebeba73edc2a5306587e9c45086062ab50eaeeda750141830c7fc"
   end
 
   depends_on "go" => :build

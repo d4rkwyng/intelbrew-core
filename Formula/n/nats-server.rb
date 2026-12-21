@@ -12,12 +12,9 @@ class NatsServer < Formula
   end
 
   bottle do
-    manifest_sha256 "607eb2114cbc701a6b8a57eff390dc922d50ec9e45f422c7535588c2728f0390"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "85ae555e94d84f1e4ed406381fd0eb79386ee1c52b4abb5dd2bfa647fb9b12fc"
-    sha256 cellar: :any,                 x86_64_linux:      "af7835a3d36782a1bc8f6b1d4256bbf9deea2a149426603d0ae6f889a80a29c1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nats-server-2.15.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "9327c4335fc2fe147b265b2b0291dabc120ae0ced20aeee7b9ef06ed78e0fd59"
   end
 
   depends_on "go" => :build

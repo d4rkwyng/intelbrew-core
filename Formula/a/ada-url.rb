@@ -4,14 +4,13 @@ class AdaUrl < Formula
   url "https://github.com/ada-url/ada/archive/refs/tags/v4.1.1.tar.gz"
   sha256 "ed818cfe260ec063e1f1d93fdafca4d158162ba515369bef085adc366a03a41c"
   license any_of: ["Apache-2.0", "MIT"]
-  revision 1
+  revision 2
   compatibility_version 2
   head "https://github.com/ada-url/ada.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ada-url-4.1.1_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "2c4acc8c2621588b9e49a987bdc9af55cce159eb5a242d64436d4a794ec1d45e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ada-url-4.1.1_2"
+    sha256 cellar: :any, sonoma: "1b10e4afe1526ebe7c91c219d876397527d29bbadfe755b0ab2746c98c1771ea"
   end
 
   depends_on "cmake" => :build

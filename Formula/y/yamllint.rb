@@ -11,8 +11,8 @@ class Yamllint < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/yamllint-1.38.0"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "94c2857ba5276b8181c8b4dccd62b59082333b12d927b3ec855216d2bd56ba31"
+    rebuild 3
+    sha256 cellar: :any, sonoma: "28a2899fb45f4545d69d37927980388e7d4016b15478f4c40c9d1d659159868e"
   end
 
   depends_on "sphinx-doc" => :build

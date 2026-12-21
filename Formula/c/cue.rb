@@ -8,12 +8,9 @@ class Cue < Formula
   head "https://github.com/cue-lang/cue.git", branch: "master"
 
   bottle do
-    manifest_sha256 "0fab2fd9c28f2b4ca705aa84b6c081f3973df202fb69442aa4edd5d57d301b5a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e55d99dcec5c5ed9eab2488864dda3caa74dd96af7a7fb423fe18f57946e2eac"
-    sha256 cellar: :any,                 x86_64_linux:      "a59153d115f7f3d67c62213f894cfa801fe376887260788fcc69d36dfa5fd60f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cue-0.18.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "4ff89fd2a7fef64aae63585ce05407ce6302210cee686407b524d44e3450e706"
   end
 
   depends_on "go" => :build

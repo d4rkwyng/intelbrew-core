@@ -1,16 +1,15 @@
 class Yosys < Formula
   desc "Framework for Verilog RTL synthesis"
   homepage "https://yosyshq.net/yosys/"
-  url "https://github.com/YosysHQ/yosys/releases/download/v0.71/yosys.tar.gz"
-  sha256 "2ec7c2ee63bb9b4065d6d5fff2786a1455e834f90ede8eb1d47791153ebef2a5"
+  url "https://github.com/YosysHQ/yosys/releases/download/v0.72/yosys.tar.gz"
+  sha256 "cd12688be4b32e19eb81f0c25d13e2b9a45bac29476da4f568f97cd2e68b8c9c"
   license "ISC"
   compatibility_version 1
   head "https://github.com/YosysHQ/yosys.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/yosys-0.71"
-    rebuild 1
-    sha256 sonoma: "511279679c8e1701bca057281bf223fbdfcf6829cc5b5c9752f918f224a840d1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/yosys-0.72"
+    sha256 sonoma: "181214d318fd80ee8f268c52c0c33aa4dd8eb324630683f8c8a9f2ab03fb9aa7"
   end
 
   depends_on "bison" => :build

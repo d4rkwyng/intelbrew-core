@@ -7,12 +7,9 @@ class Cmctl < Formula
   head "https://github.com/cert-manager/cmctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4c16ffe3ffb8535ec8bd13590f1009008886319a7eb1d5b969dcaaf77a5a6bac"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a9b7fa07dfefb8a59d35ad4970e25bae5abb62bee8ee49a4cd73491e7f5d803f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "234c4698d6fdf575e5d2e92b9badab7ce79d5ea50464176e1aaa1c66508af304"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e09bf2e38b18061297e0ec80ee115067a8671519866eb525818d5764241a35f4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e724190534d383fd19e91fbab89dc272719e91adf00b5b9cd2b2e1999bdd3ada"
-    sha256 cellar: :any,                 x86_64_linux:      "dcf188d27388ca478afae7847d7b411e36ada6090217c8b2e0b7df2b51206ffb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cmctl-2.7.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "722158c3db27e26784fea2c3d7d4df14d8d3df93f5802bc7e146355892333cf2"
   end
 
   depends_on "go" => :build

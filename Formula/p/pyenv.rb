@@ -1,8 +1,8 @@
 class Pyenv < Formula
   desc "Python version management"
   homepage "https://github.com/pyenv/pyenv"
-  url "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.0.tar.gz"
-  sha256 "9280cf717da66c278d3c555aee9fc9281d4e187a9b13295d12d755116fb38b9b"
+  url "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.1.tar.gz"
+  sha256 "aaf864123fb94b64913a71cf79e9e0e3a9cdd26a349ab1cbb5b6b0c4e5716e15"
   license "MIT"
   version_scheme 1
   compatibility_version 1
@@ -14,9 +14,8 @@ class Pyenv < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyenv-2.9.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "5eeaa491541fa149e7be3c30354b45da0ffa40e895a896f42dea439c66a0b10f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyenv-2.9.1"
+    sha256 cellar: :any, sonoma: "4c1ad47d507459131320301f54239a7c67551a409c5e632ac46f9d81c70334cf"
   end
 
   depends_on "autoconf"

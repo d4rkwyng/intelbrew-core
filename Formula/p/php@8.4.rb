@@ -37,12 +37,9 @@ class PhpAT84 < Formula
   end
 
   bottle do
-    manifest_sha256 "f1eebbaa404945170e89e2b29e6cce3fa5ee4fd5bf5a93afba8f260fce158a86"
-    sha256 arm64_golden_gate: "b31c4ee23f4ced4859c8d118e303642d170afb8656c021207806bdc13bd3141a"
-    sha256 arm64_tahoe:       "fa1490862f546040ec2d2aea444f69719f0c2fa61dd334a554397941051eb33f"
-    sha256 arm64_sequoia:     "25a9873c44a80fe2d10f4813f6c6012243ed7c8de482bf489aff008c4e5c33a4"
-    sha256 arm64_linux:       "dc78d1eafd638450b8a7a1497e084bd7350c3079ca4ad64831c465a6d4d0ca9c"
-    sha256 x86_64_linux:      "39bb9eb299fc2dd0b3fb89e11eeedbdea47c5c445aa7d6c0b360bf396717e1ea"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php@8.4-8.4.29"
+    rebuild 1
+    sha256 sonoma: "b499da079e1b7ab6ecfcf9b5e4460d99c5314d2e5561c529a01639c1625699da"
   end
 
   keg_only :versioned_formula

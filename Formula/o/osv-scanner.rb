@@ -1,26 +1,17 @@
 class OsvScanner < Formula
   desc "Vulnerability scanner which uses the OSV database"
   homepage "https://google.github.io/osv-scanner/"
-  url "https://github.com/google/osv-scanner/archive/refs/tags/v2.7.1.tar.gz"
-  sha256 "35472c072bca6571df8019843c3d2c2c7379160cc2c32fa1fe4c68f86cdd7704"
+  url "https://github.com/google/osv-scanner/archive/refs/tags/v2.8.0.tar.gz"
+  sha256 "24f5d55b3ae6b0deb77591112a10d9646d337cbeeb3226c655ca75b5cc62a25d"
   license "Apache-2.0"
   head "https://github.com/google/osv-scanner.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.7.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "c6bac9043b0dc697c23a3acd38b5e204566b2e6f22d418c41ba1c65f60e0f7af"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "8a9098f2129413f93aa1acc56fd21f00964e4401e9afc8b1c6804785c4da8340"
   end
 
   depends_on "go" => :build
-
-  # Avoid opening the host filesystem root during sandboxed source scans.
-  patch do
-    url "https://github.com/google/osv-scanner/commit/3acb3df177c53aa6be3e3a611608ed2b405a2bbc.patch?full_index=1"
-    sha256 "5336c703db656024d968a5990f55a3ae277e861baf54e0688d25d090107dfc30"
-    type :unofficial
-    resolves "https://github.com/google/osv-scanner/pull/3269"
-  end
 
   # `test do` block queries api.osv.dev
   allow_network_access! :test

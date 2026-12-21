@@ -13,7 +13,8 @@ class Fastlane < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastlane-2.243.0"
-    sha256 cellar: :any, sonoma: "844d3d4d331f8d86f71dfb8ece6e26c9bc17470b4f21076009d5d2296d81447b"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "6279b9013ae22633842cfafd39a7f10cd669f681f483c051e0227c71b26b9ddc"
   end
 
   depends_on "openssl@4"

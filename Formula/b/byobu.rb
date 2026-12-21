@@ -11,12 +11,9 @@ class Byobu < Formula
   end
 
   bottle do
-    manifest_sha256 "c977e34e31c2b14b815b7bc413038d156c7c91827f21431fb593d050c08c85f0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3bcb38afad29aa27afbee6c307c28a2107aad16cf6c6e862de4f6e3cbd342275"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3bcb38afad29aa27afbee6c307c28a2107aad16cf6c6e862de4f6e3cbd342275"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/byobu-7.25"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "530ec725725189f0ee6497ba2db2a6fcb15125c7664a417e7d9b5852324c2091"
   end
 
   depends_on "autoconf" => :build

@@ -4,12 +4,12 @@ class Merve < Formula
   url "https://github.com/nodejs/merve/archive/refs/tags/v1.2.3.tar.gz"
   sha256 "22d237880c3037dae1373a940a5f2b31624aca58afad7efc3fd64232149264a7"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/merve-1.2.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d4cad457b13dec8c486f9b339cd7f1e9c9423c53fb505d903d42ac014e7543dc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/merve-1.2.3_1"
+    sha256 cellar: :any, sonoma: "0d294dc15f182578005aac737cec77cd056dd0f665396af009b5261f08ef07e9"
   end
 
   depends_on "cmake" => :build

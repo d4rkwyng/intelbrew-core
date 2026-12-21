@@ -1,8 +1,8 @@
 class NewrelicCli < Formula
   desc "Command-line interface for New Relic"
   homepage "https://github.com/newrelic/newrelic-cli"
-  url "https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.117.9.tar.gz"
-  sha256 "5b8166a6d5653027a918dd8335dc231d08ad25e6b8ca817b19c78c4d60a8fde5"
+  url "https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.118.0.tar.gz"
+  sha256 "c6edf2f87cb900dd9aa977808d90c5ae47a00256edc618374f8d86e4051bedf3"
   license "Apache-2.0"
   head "https://github.com/newrelic/newrelic-cli.git", branch: "main"
 
@@ -12,8 +12,8 @@ class NewrelicCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/newrelic-cli-0.117.9"
-    sha256 cellar: :any_skip_relocation, sonoma: "3f180337626dae225ca97751ba040aeb501f17390cd8f2f10f064b1abb0fe570"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/newrelic-cli-0.118.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "52fbed37784d19cd3ec1a9051b52453ec2fcc71f37e13c5120d11f7edf42e9ed"
   end
 
   depends_on "go" => :build

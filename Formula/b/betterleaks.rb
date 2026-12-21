@@ -1,15 +1,14 @@
 class Betterleaks < Formula
   desc "Secrets scanner built for configurability and speed"
   homepage "https://betterleaks.com"
-  url "https://github.com/betterleaks/betterleaks/archive/refs/tags/v1.10.1.tar.gz"
-  sha256 "a2ef12e63d0218b99bab1aa1a5767fc8395d6e3d33c537a30d1f13c7bae0f5c9"
+  url "https://github.com/betterleaks/betterleaks/archive/refs/tags/v2.0.3.tar.gz"
+  sha256 "ed864ac46d9a660fdc2e5d1c71887aff337cf69fce283bd60ad8321ce46963e5"
   license "MIT"
   head "https://github.com/betterleaks/betterleaks.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/betterleaks-1.10.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "84f674c2d5bb336ede021ab0112e7370860d8d378c19d77fe0cc6e3325173e29"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/betterleaks-2.0.3"
+    sha256 cellar: :any_skip_relocation, sonoma: "6d9cb26a7c72ecb4c0f1510f39a5f6b45dec3b4aaa5e50ce44bb785bcf1ceeba"
   end
 
   depends_on "go" => :build
@@ -21,10 +20,8 @@ class Betterleaks < Formula
   end
 
   def install
-    ldflags = "-X github.com/betterleaks/betterleaks/version.Version=#{version}"
+    ldflags = "-X github.com/betterleaks/betterleaks/v2/version.Version=#{version}"
     system "go", "build", *std_go_args(ldflags:)
-
-    generate_completions_from_executable(bin/"betterleaks", shell_parameter_format: :cobra)
   end
 
   test do
@@ -42,15 +39,15 @@ class Betterleaks < Formula
 
     report = testpath/"report.json"
     output = shell_output(
-      "#{bin}/betterleaks dir --no-banner --log-level error " \
+      "#{bin}/betterleaks fs --silent --log-level error " \
       "--config #{testpath}/betterleaks.toml " \
-      "--report-format json --report-path #{report} #{testpath}/secrets.txt 2>&1",
+      "--output #{report} #{testpath}/secrets.txt 2>&1",
       1,
     )
     assert_empty output
 
-    findings = JSON.parse(report.read)
+    findings = JSON.parse(report.read)["findings"]
     assert_equal 1, findings.length
-    assert_equal "custom-secret", findings.first["RuleID"]
+    assert_equal "custom-secret", findings.first["rule_id"]
   end
 end
