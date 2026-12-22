@@ -12,12 +12,9 @@ class AwsLc < Formula
   end
 
   bottle do
-    manifest_sha256 "3adb5d0f1e2f65a2655237213ce5b4570e6b1cdd3be0373c03af9841644da3ae"
-    sha256 cellar: :any, arm64_golden_gate: "8200b05cf6a1c9f027a984fdd49f6c41f3ce21f72843fcde115e17aad718b0bf"
-    sha256 cellar: :any, arm64_tahoe:       "515793d5a6172987137ab3a58cbe18293493e46133ffaad0e827a3a9367f6603"
-    sha256 cellar: :any, arm64_sequoia:     "285e9f33c8f2db9048e2802f653edb3747749dcd8635fea2acb15e5d8c40ea3e"
-    sha256 cellar: :any, arm64_linux:       "e25ee28c6857758284a33abf8a68d7eb870ea16b0ea5c47619651f07bb2a5503"
-    sha256 cellar: :any, x86_64_linux:      "28e8f35d937957007c943d008e686388f5ab5caa28a8e696221b8db25040f327"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-lc-5.19.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "446acf694f3cce3eab01f404b1de6fd6d9c29020e0c7398e6d35abe2e62d4c3a"
   end
 
   depends_on "bindgen" => :build

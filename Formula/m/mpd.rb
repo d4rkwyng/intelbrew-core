@@ -7,12 +7,9 @@ class Mpd < Formula
   head "https://github.com/MusicPlayerDaemon/MPD.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8414087b0e25c4a38fcf7d0d5c5ae1ad95599cb60508ae0a107f03fa671ab601"
-    sha256 cellar: :any, arm64_golden_gate: "3e8af2157cf3d48fb24a02108895b3e09b98b9cb1dcd4a98a962868a38d89c7d"
-    sha256 cellar: :any, arm64_tahoe:       "8a45b6d798267af6b27ef834c389caf48f1fcf14a9bc4ba56aa3084ab8eeac1a"
-    sha256 cellar: :any, arm64_sequoia:     "cb41a68fb705aab8c331602e6ee84042f377de2ed2cd7b1b170f66faf3642ddd"
-    sha256 cellar: :any, arm64_linux:       "65c1f77175f10fce17412ff70924eb1a36137b6d0f16e4379935a42c7938d336"
-    sha256 cellar: :any, x86_64_linux:      "f5af08e3c9124ea07b84f72dba3c9da153940e3283d8bbadb24d760af61162d9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mpd-0.25.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0866dc4f3f19b2d45f30275fb0ecb52248b8990ad8362b1f2c595f2a37f977d3"
   end
 
   depends_on "meson" => :build

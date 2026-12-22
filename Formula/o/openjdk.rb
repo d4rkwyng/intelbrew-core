@@ -12,12 +12,9 @@ class Openjdk < Formula
   end
 
   bottle do
-    manifest_sha256 "2e2d5bb455927ec24df11b4700904ae1b582c82bf2114eeab0a471247ca63fc1"
-    sha256 cellar: :any, arm64_golden_gate: "0b0489f6b2fdea05975c84a0ea9a93dde62b17509554c76a26af3c7a9a9ba26f"
-    sha256 cellar: :any, arm64_tahoe:       "674f203fc06af24086a509b714aba78ce347bc3c5f704a6efb1110bfc1742888"
-    sha256 cellar: :any, arm64_sequoia:     "2f15520d5266b8442e1526c7bc280d19d2a728c78ad4c33c4ca5efb79a3badf5"
-    sha256               arm64_linux:       "f844c0ef110a23f780d4b6cb7fd8cb0f93430e6c4c1a5f62a43e113c42a8c90f"
-    sha256               x86_64_linux:      "69a84e78a95251cfa9718a790f273a579c3c32775b0d47d1c3e2caec2a975369"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openjdk-27.0.1.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "b800637ffe888bb159618e74688f933de8db0b27bd57fc6a7eb6fce508d1a295"
   end
 
   keg_only :shadowed_by_macos
@@ -37,7 +34,6 @@ class Openjdk < Formula
 
   on_macos do
     depends_on xcode: :build # for metal
-    depends_on arch: :arm64
   end
 
   on_linux do
@@ -56,8 +52,15 @@ class Openjdk < Formula
   # From https://jdk.java.net/archive/
   resource "boot-jdk" do
     on_macos do
-      url "https://download.java.net/java/GA/jdk27/55ce5470a6294008af0057ff4626d0e5/35/GPL/openjdk-27_macos-aarch64_bin.tar.gz"
-      sha256 "ff42134c1bc5ac81c5a91a95fd4df87479db5d0499ba875d6adb5bda5626c3e8"
+      on_arm do
+        url "https://download.java.net/java/GA/jdk27/55ce5470a6294008af0057ff4626d0e5/35/GPL/openjdk-27_macos-aarch64_bin.tar.gz"
+        sha256 "ff42134c1bc5ac81c5a91a95fd4df87479db5d0499ba875d6adb5bda5626c3e8"
+      end
+      # Intelbrew: no JDK 27 macOS x64 download exists; JDK 27 builds with a JDK 26 boot JDK.
+      on_intel do
+        url "https://download.java.net/java/GA/jdk26/c3cc523845074aa0af4f5e1e1ed4151d/35/GPL/openjdk-26_macos-x64_bin.tar.gz"
+        sha256 "8642b89d889c14ede2c446fd5bbe3621c8a3082e3df02013fd1658e39f52929a"
+      end
     end
     on_linux do
       on_arm do

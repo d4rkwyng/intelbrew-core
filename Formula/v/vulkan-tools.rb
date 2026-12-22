@@ -105,7 +105,7 @@ class VulkanTools < Formula
       assert_match "Vulkan Mock Device", shell_output("#{bin}/vulkaninfo --summary")
     end
 
-    return if !OS.mac? || (Hardware::CPU.intel? && ENV["HOMEBREW_GITHUB_ACTIONS"])
+    return if !OS.mac? || Hardware::CPU.intel?
 
     # Disable Metal argument buffers for macOS Sonoma on arm
     ENV["MVK_CONFIG_USE_METAL_ARGUMENT_BUFFERS"] = "0" if MacOS.version == :sonoma

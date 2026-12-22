@@ -15,12 +15,9 @@ class Coder < Formula
   end
 
   bottle do
-    manifest_sha256 "e444c6b59e93cffc2beb236eb0d59cd28dc017b5073faad27617d843a20918a8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f0c83a7379416643f42af35ddd9322c1b9a1ad1efd0f3d72357e1854ab0f2ef9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "32b60ae821c5219aae6495a65dd8cc3222541929625b2e229b42c247e06184eb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8405bb0bc1f1d9db1d073860154c5b6fbc224c2850eb8c54d3ec7cad65cf6f3f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0e1f7bb0b9c3bcbb8f634c638f4e0fb49beeda8d9e79dc0acb4c3de77e245a66"
-    sha256 cellar: :any,                 x86_64_linux:      "d336cc5802b4e3d7cf89bc9bbe9a0f931bcee356744e94c209e2dab78ee92cef"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/coder-2.39.7"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6796cf904b180012a9db81c87c34c2d6a7541deca1dab30de0439c16d5b3681e"
   end
 
   # TODO: unpin go@1.26 when coder supports go 1.27

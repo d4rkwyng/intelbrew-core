@@ -14,7 +14,8 @@ class Simdutf < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/simdutf-9.6.0"
-    sha256 cellar: :any, sonoma: "9f1ba4d0684b143455ebf0295786b5a9066c8d005442ecbdde743a595282fe6e"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "2a3667a72815733ea3c9405b2fe90543ae19846c68f6979430a307f861aa72bb"
   end
 
   depends_on "aklomp-base64" => :build
@@ -22,6 +23,17 @@ class Simdutf < Formula
   depends_on "icu4c@79"
 
   uses_from_macos "python" => :build
+
+  on_macos do
+    # Intelbrew: simdutf only builds atomic_* with std::atomic_ref (libc++ 19+, Apple clang 17+).
+    depends_on "llvm" => :build if DevelopmentTools.clang_build_version <= 1699
+  end
+
+  # Intelbrew: build with brew llvm on Apple clang 16; see the llvm build dep above.
+  fails_with :clang do
+    build 1699
+    cause "simdutf's atomic_* functions need std::atomic_ref (__cpp_lib_atomic_ref, libc++ 19+)"
+  end
 
   deny_network_access!
 

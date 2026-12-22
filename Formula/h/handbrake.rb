@@ -84,6 +84,10 @@ class Handbrake < Formula
 
     inreplace "contrib/ffmpeg/module.defs", "$(FFMPEG.GCC.gcc)", "cc"
 
+    # Intelbrew: HandBrakeCLI's link line names libhvf, which the builder's Sonoma SDK lacks;
+    # nothing in HandBrake uses it, so drop it for older SDKs (the builder's is Sonoma).
+    inreplace "test/module.defs", "iconv hvf", "iconv" if OS.mac? && !File.exist?("#{MacOS.sdk_path}/usr/lib/libhvf.tbd")
+
     if OS.linux? && Hardware::CPU.arm?
       # Disable SVE2 for ARM builds, as it causes issues with the x265 module.
       inreplace ["contrib/x265_10bit/module.defs", "contrib/x265_12bit/module.defs", "contrib/x265_8bit/module.defs"],
