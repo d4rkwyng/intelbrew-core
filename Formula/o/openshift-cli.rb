@@ -1,9 +1,9 @@
 class OpenshiftCli < Formula
   desc "OpenShift command-line interface tools"
   homepage "https://www.openshift.com/"
-  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.4/openshift-client-src.tar.gz"
+  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.5/openshift-client-src.tar.gz"
   # This project employs synchronized versioning so the sha256 may not change on version bumps
-  sha256 "6acdaff67c91809f3b6bcd79d60b1c9cc658454b1ffd94420af47891e067763d"
+  sha256 "856e523435f5e9336a5ea1015c31650d52c757fe9f525e2cc516c5655e8a5084"
   license "Apache-2.0"
   head "https://github.com/openshift/oc.git", shallow: false, branch: "main"
 
@@ -13,9 +13,8 @@ class OpenshiftCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openshift-cli-5.0.4"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "bd4d65a134171bb6b05b72e1d1399ebce70c6549d72089135a4499cd22d85b41"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openshift-cli-5.0.5"
+    sha256 cellar: :any_skip_relocation, sonoma: "bf15bc34aecb1579d5adf3d7d1b963ef206d435525c4fc6e9bbac037fe71fed8"
   end
 
   depends_on "go" => :build

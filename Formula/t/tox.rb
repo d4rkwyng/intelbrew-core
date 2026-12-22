@@ -3,16 +3,16 @@ class Tox < Formula
 
   desc "Generic Python virtualenv management and test command-line tool"
   homepage "https://tox.wiki/en/latest/"
-  url "https://files.pythonhosted.org/packages/35/06/081ce5b8ec533c73415e49ff1d2cea6c965b448aa40b2e971ad4474e65fa/tox-4.68.4.tar.gz"
-  sha256 "4a93500ed1c70217ef6e77f32bbc692d81d3ae29fa9b14945ad99d4c4139f756"
+  url "https://files.pythonhosted.org/packages/46/4f/fbad4a8d9f0f98e2244d60ee9ba4e3588b4100d272bbbc0b1182267fdbc5/tox-4.71.1.tar.gz"
+  sha256 "edb1f1c35f37ad6a8e67d3ce0cf9c06d176da33bf1b6e1f1751e502b8e2a6d20"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tox-4.68.4"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "3e73f3d916fe9e9325d76facec709c98e8df89cecb5ae649c8e1ed75a8a7b4bd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tox-4.71.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "fbd97738fbd7252e9789c568e3907f50aadcd0fcec3c3dc17a116768f3b769df"
   end
 
+  depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin
   depends_on "python@3.15"
 
   resource "cachetools" do
@@ -31,8 +31,8 @@ class Tox < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/95/a2/adc9a21c8f6de30a0851a76d169b1a46e0abf98decb4866fb23a8a742fd1/filelock-4.5.3.tar.gz"
-    sha256 "d61a1ef06e7eb38e07eff592fc365bbb57e1811fc3f916cd571518a1f2743f60"
+    url "https://files.pythonhosted.org/packages/fd/31/6a97257d2f6c287adae314ac5cdaf20fd89d700497daacbb16b9fa415b73/filelock-4.7.0.tar.gz"
+    sha256 "e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076"
   end
 
   resource "packaging" do
@@ -41,8 +41,8 @@ class Tox < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz"
-    sha256 "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
+    url "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz"
+    sha256 "95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"
   end
 
   resource "pluggy" do
@@ -51,13 +51,13 @@ class Tox < Formula
   end
 
   resource "pyproject-api" do
-    url "https://files.pythonhosted.org/packages/10/3b/a5020c28c6eb0c229c00e44eea6c7e6a355321252466047f5d64cbf6d65b/pyproject_api-1.14.0.tar.gz"
-    sha256 "0e7e323dcb69cb06550bc67345deb4ff4fab7f044919cf57d116bd56e5bc2102"
+    url "https://files.pythonhosted.org/packages/f2/d8/0dd1483be29d70eea2563ef6971ad898fce9a803400ac0ce5bf6fd0f7357/pyproject_api-1.14.2.tar.gz"
+    sha256 "ca518ea59b8640691cda7dbb5ece3f3006c784a468640fc1bfa8cb18c8d9f9b3"
   end
 
   resource "python-discovery" do
-    url "https://files.pythonhosted.org/packages/6a/8a/53cb3824e3537c053b38f0c6d7d7b4d3c51ef12dce3302a7827de2592ab2/python_discovery-1.9.12.tar.gz"
-    sha256 "93619c779007782b254b76b3c1015707534eea8fc06e0a4a2ca9140c80671b4e"
+    url "https://files.pythonhosted.org/packages/bb/5b/1d6f44ff97f88e99aa3aded23f86bf39b31344f5264624075d9e460a780c/python_discovery-1.9.15.tar.gz"
+    sha256 "8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12"
   end
 
   resource "tomli-w" do
@@ -66,8 +66,8 @@ class Tox < Formula
   end
 
   resource "virtualenv" do
-    url "https://files.pythonhosted.org/packages/5f/29/1a2afd47532a4cd4e86ca275ee25ef88e51450de129e8ab0844a3eff0a3a/virtualenv-21.17.5.tar.gz"
-    sha256 "b72bad7321b6ef64c933d54c6249b6f1b33b5e69739a70426046f01dcc102622"
+    url "https://files.pythonhosted.org/packages/d8/fe/7ffc0db3b7c8b7e0dcfbfd5e4299022eaf6d49dcb826fd7fb3e614bce2ba/virtualenv-21.19.0.tar.gz"
+    sha256 "123b198e16bd4700b02c01513d1c3c4e97fb0efb19cdb76c434bb1a3585e9d05"
   end
 
   allow_network_access! [:build, :test]

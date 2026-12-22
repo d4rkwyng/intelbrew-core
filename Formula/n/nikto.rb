@@ -12,13 +12,9 @@ class Nikto < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "21bb35d9213ae3d6c9dbff0a4fd8bffe51f26cc97134d186ed4e72d0f63f7f9a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7c35f535d8885c015724569ceb2757ecb3b175f2d53f65e38aac053c73984c5b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7c35f535d8885c015724569ceb2757ecb3b175f2d53f65e38aac053c73984c5b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7c35f535d8885c015724569ceb2757ecb3b175f2d53f65e38aac053c73984c5b"
-    sha256 cellar: :any,                 arm64_linux:       "9c1746d64ddadf53574d7822e4cddb553cffa71b8ff5989c36dfa1ee8af14a2a"
-    sha256 cellar: :any,                 x86_64_linux:      "aa2f53f705ee66143958a1ae0d3aab24ff94b6734966975d2833797fe1c4dc28"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nikto-2.6.1_1"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "9aa856a76d754114cd6e8bf4d706c2429d2380cd09ffa49e61739413d4d9e6e5"
   end
 
   uses_from_macos "perl"

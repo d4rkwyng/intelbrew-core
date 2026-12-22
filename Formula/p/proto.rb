@@ -1,8 +1,8 @@
 class Proto < Formula
   desc "Pluggable multi-language version manager"
   homepage "https://moonrepo.dev/proto"
-  url "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.0.tar.gz"
-  sha256 "d1dfd8d311090166850e59fdbab08f53b39c0b240b860c490def639376863db4"
+  url "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.1.tar.gz"
+  sha256 "72627f73478b48d003f796e957d0022ac6e1f14b7a3df74cbd03d3a145265dd0"
   license "MIT"
   head "https://github.com/moonrepo/proto.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Proto < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/proto-0.65.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "33b6ff28f96d89e3b27b9d73282ddd386f917232475f1420fabe2ebea8153759"
+    manifest_sha256 "4ead7bc0bd84e46fdba999fac5c3b39c45f4aff9fce9743b35d9bb328e1ac1cb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "33a345e667dcd63f1f4d198f37678f7353697e9b69366e26f3133eb4c3e112af"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d113e6d338bfd3afee365f2fa81d23b9d53f7b64a9f73c83da3045e6cb58bd6a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "406af6bd04bb3e9995376cc32cf46086fc4a4eca1cbe296eeae24bec668f9bc0"
+    sha256 cellar: :any,                 arm64_linux:       "ba0b379aef507fadea85d6ce09286b171184d7d9305737d14ff44b55c16bf2aa"
+    sha256 cellar: :any,                 x86_64_linux:      "a1da2e6bf1f2a5749901233a32404e42666ae0c54cacd18736d65bc9922a4416"
   end
 
   depends_on "pkgconf" => :build

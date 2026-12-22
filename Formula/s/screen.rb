@@ -1,16 +1,15 @@
 class Screen < Formula
   desc "Terminal multiplexer with VT100/ANSI terminal emulation"
   homepage "https://www.gnu.org/software/screen/"
-  url "https://ftpmirror.gnu.org/screen/screen-5.0.3.tar.gz"
-  mirror "https://ftp.gnu.org/gnu/screen/screen-5.0.3.tar.gz"
-  sha256 "941c98ffecdca4bff4bbd1cd6f08fbd18967353affc46521040a999dafbd39a2"
+  url "https://ftpmirror.gnu.org/screen/screen-5.0.4.tar.gz"
+  mirror "https://ftp.gnu.org/gnu/screen/screen-5.0.4.tar.gz"
+  sha256 "8abd465f20e7f5e0eb506557bfdb8f9dea411667a34403aad20b6391c718aa21"
   license "GPL-3.0-or-later"
   head "https://git.savannah.gnu.org/git/screen.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/screen-5.0.3"
-    rebuild 1
-    sha256 sonoma: "c5e96eb7f14867934631f0ea16b50a0c04af544977a6af94444f02c817225f83"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/screen-5.0.4"
+    sha256 sonoma: "0e95c3576fade1769338f2e5b1bfb62d6331248275020afc57b8d1543dda5810"
   end
 
   depends_on "autoconf" => :build

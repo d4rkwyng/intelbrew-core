@@ -9,12 +9,9 @@ class Rojo < Formula
   head "https://github.com/rojo-rbx/rojo.git", branch: "master"
 
   bottle do
-    manifest_sha256 "9a59f10cba180d3e83f9777fe04d7fb6d1c4ee131d68bbec79fdb46709fe1283"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "61ba15af0e8b0de99e4f422bbbedc198e07cc80d73cced727f28c4c922586068"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "12056fa1d5649268c607bd2073e3486d281d8c3954c53f8493ced5bf6e481954"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9feae41868c08f2563d09a372cc71cce8c8c132ae9d694f7ef015294b46b40ce"
-    sha256 cellar: :any,                 arm64_linux:       "b192ccac4cd1014bb18fd7338a2377083676ea2ca44b1aeebe772778403b083c"
-    sha256 cellar: :any,                 x86_64_linux:      "e659f92d186f114eaca69e44c0b70b0cbb40f25c91348d60ae6bf1f8ddefe1d3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rojo-7.8.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "54e6f1410fcacac8ca8b052f87aef7739cddf7f7b7a4504193ec4dbe723e4ad9"
   end
 
   depends_on "pkgconf" => :build

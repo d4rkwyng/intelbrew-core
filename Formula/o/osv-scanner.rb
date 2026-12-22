@@ -4,11 +4,12 @@ class OsvScanner < Formula
   url "https://github.com/google/osv-scanner/archive/refs/tags/v2.8.0.tar.gz"
   sha256 "24f5d55b3ae6b0deb77591112a10d9646d337cbeeb3226c655ca75b5cc62a25d"
   license "Apache-2.0"
+  revision 1
   head "https://github.com/google/osv-scanner.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "8a9098f2129413f93aa1acc56fd21f00964e4401e9afc8b1c6804785c4da8340"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.0_1"
+    sha256 cellar: :any_skip_relocation, sonoma: "0fbac1414797ac8e81e5ce5f9df8d817c0cfcf80ab9b447471976bf43b946009"
   end
 
   depends_on "go" => :build
@@ -21,6 +22,7 @@ class OsvScanner < Formula
   end
 
   def install
+    ENV["CGO_ENABLED"] = "0"
     system "go", "build", *std_go_args, "./cmd/osv-scanner"
   end
 

@@ -2,8 +2,8 @@ class Vim < Formula
   desc "Vi 'workalike' with many additional features"
   homepage "https://www.vim.org/"
   # vim should only be updated once a day
-  url "https://github.com/vim/vim/archive/refs/tags/v9.2.1559.tar.gz"
-  sha256 "4b56eb773002eb1c0b80505fecf21e1505880dceb03817572f0b33b578a20403"
+  url "https://github.com/vim/vim/archive/refs/tags/v9.2.1563.tar.gz"
+  sha256 "9e404c8faa78fbdce286c812ab5c39218d165ee06a744b8db7f37f776716a3d9"
   license "Vim"
   compatibility_version 1
   head "https://github.com/vim/vim.git", branch: "master"
@@ -21,8 +21,8 @@ class Vim < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1559"
-    sha256 sonoma: "5adbe60f5d71d1547856b4c8e4bff3e4a3b02be1f25f9a2abfd14bb8900854bf"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1563"
+    sha256 sonoma: "985e40907fde8343b4bc068c98c4a5c98d35b98304235f599dcf2ef28260444a"
   end
 
   depends_on "gettext" => :build

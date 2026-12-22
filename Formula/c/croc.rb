@@ -1,8 +1,8 @@
 class Croc < Formula
   desc "Securely send things from one computer to another"
   homepage "https://github.com/schollz/croc"
-  url "https://github.com/schollz/croc/archive/refs/tags/v11.7.4.tar.gz"
-  sha256 "e27a943811ced886d652a52682f41816cc02d13a2b6c9fe7eb94fdb2f9f1e440"
+  url "https://github.com/schollz/croc/archive/refs/tags/v11.7.5.tar.gz"
+  sha256 "431ac4c914ee8dd4ff4a0557a683000da47c5a7dcdb4f22a8a99ea48cf717e99"
   license "MIT"
   head "https://github.com/schollz/croc.git", branch: "main"
 
@@ -15,8 +15,8 @@ class Croc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/croc-11.7.4"
-    sha256 cellar: :any_skip_relocation, sonoma: "0488987acfe81647151bd6853e2963e7031fffa8aa3aba2ba46f8d0962999302"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/croc-11.7.5"
+    sha256 cellar: :any_skip_relocation, sonoma: "a1ed551450795787f2cda8a5a6669d9c25bff31e8b862052fe8247fd6559f701"
   end
 
   depends_on "go" => :build

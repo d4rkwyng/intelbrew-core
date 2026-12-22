@@ -1,8 +1,8 @@
 class DartSass < Formula
   desc "Reference implementation of Sass, written in Dart"
   homepage "https://sass-lang.com/dart-sass"
-  url "https://github.com/sass/dart-sass/archive/refs/tags/2.2.0.tar.gz"
-  sha256 "f2e7df29505f0420769accae34896b5def0b4b543dbdadd37abcf10c78cb0925"
+  url "https://github.com/sass/dart-sass/archive/refs/tags/2.3.0.tar.gz"
+  sha256 "cd7cc45b865709b8079dec380af1dd2479cc073a943ee0deb94e97067c4c53c7"
   license "MIT"
   compatibility_version 1
 
@@ -13,8 +13,8 @@ class DartSass < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sass-2.2.0"
-    sha256 cellar: :any, sonoma: "2a8eeb53bf29021b76564076c377355290a16bb6d72284e902e2c2013d978b56"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sass-2.3.0"
+    sha256 cellar: :any, sonoma: "1021838312bc380ddc4fcef524fd91c833143d58922a3e8f85ef349c57c3debb"
   end
 
   depends_on "buf" => :build

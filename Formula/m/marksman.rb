@@ -7,12 +7,9 @@ class Marksman < Formula
   head "https://github.com/artempyanykh/marksman.git", branch: "main"
 
   bottle do
-    manifest_sha256 "6194847d9f2edfb77052dc8e12b7a3192db0360ef143662a0f3db6f280913123"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "865d644385700adfc554861d1eba18070cc6fe12a375e5ecf1c430a45376bedf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1192b34bb0aa51dddc81024d41982de9dc6e2dddf2558c1e304ec4ab7bca6581"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f9d2d17e960ff45ddbb8b2c6f5a1739fe6b2b1cd477b92236dc8fad4cfa5274b"
-    sha256 cellar: :any,                 arm64_linux:       "8a5c620e206ddc437d54e13f554254f71c2cfcd64be65d8b23785358c91ecf13"
-    sha256 cellar: :any,                 x86_64_linux:      "b34d4848c1ae5e2d770aeee841d4a890511d93c791d4b73ebd27b120f2016a43"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/marksman-2026-12-18"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "b97fe2741cba477462254e9a1cc5339a608c122a0252878bb263490c21bad6fd"
   end
 
   depends_on "dotnet@10"

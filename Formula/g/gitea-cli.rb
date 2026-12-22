@@ -7,12 +7,9 @@ class GiteaCli < Formula
   head "https://gitea.com/gitea/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "02f60a75df89091e0bd75d8ed31668c25975a8742b846b03561a79e51f2ccb45"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b8db248773bcd45ccbba87871ee5e3f1dc83fbba9eb424675630160a616ee3db"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b8db248773bcd45ccbba87871ee5e3f1dc83fbba9eb424675630160a616ee3db"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b8db248773bcd45ccbba87871ee5e3f1dc83fbba9eb424675630160a616ee3db"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "389d30f3288f44b5eb11b43b3fc5a1556e68661731eef04bd4fd19d7e2ec0fef"
-    sha256 cellar: :any,                 x86_64_linux:      "2824035bcdbba7a80fb35c82ab2a20973f309350a53d426e7aeef9ba2af3951a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gitea-cli-2.3.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6e3c1555d71accf35a8c5dcab0372f8d13af8e6000ed5a4f558a963a0f7e53ff"
   end
 
   depends_on "go" => :build

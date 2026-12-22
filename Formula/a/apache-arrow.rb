@@ -5,13 +5,13 @@ class ApacheArrow < Formula
   mirror "https://archive.apache.org/dist/arrow/arrow-26.0.1/apache-arrow-26.0.1.tar.gz"
   sha256 "1dd1b6701d9de58a4ed82b107539682f46ef6b9e22747e18e03204125c05a987"
   license "Apache-2.0"
-  revision 5
+  revision 6
   compatibility_version 4
   head "https://github.com/apache/arrow.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/apache-arrow-26.0.1_5"
-    sha256 cellar: :any, sonoma: "f8efe77f78ee05a71e8030f5f5282164067ea2913f8f7c7f72209dcc102bea16"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/apache-arrow-26.0.1_6"
+    sha256 cellar: :any, sonoma: "7718597ccc1bbcead0aeaca3d237a4895588097faf871228c8f144291e689436"
   end
 
   depends_on "boost" => :build

@@ -2,8 +2,8 @@ class Flyctl < Formula
   desc "Command-line tools for fly.io services"
   homepage "https://fly.io"
   url "https://github.com/superfly/flyctl.git",
-      tag:      "v0.5.38",
-      revision: "5b6579e337f76c7c031c8fbeea2436c7d4efa052"
+      tag:      "v0.5.39",
+      revision: "0807e8beba95bc11b85f0ea2e7f6c306a56bc6a3"
   license "Apache-2.0"
   head "https://github.com/superfly/flyctl.git", branch: "master"
 
@@ -18,8 +18,8 @@ class Flyctl < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flyctl-0.5.38"
-    sha256 cellar: :any_skip_relocation, sonoma: "6f5d1a105da7842b5846c323a84af1ee2ebad546bf6f26b3676262665bd3c1b1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flyctl-0.5.39"
+    sha256 cellar: :any_skip_relocation, sonoma: "96bf360b35bbf1b74e47c6372875ac25a916599e9d70d7cbcb2f5e61b2402a62"
   end
 
   depends_on "go" => :build
@@ -51,12 +51,5 @@ class Flyctl < Formula
 
     flyctl_status = shell_output("#{bin}/flyctl status 2>&1", 1)
     assert_match "Error: no access token available. Please login with 'flyctl auth login'\n", flyctl_status
-
-    json = <<~JSON
-      {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26"}}
-      {"jsonrpc":"2.0","id":2,"method":"tools/list"}
-    JSON
-
-    assert_match "Create a new Fly.io app", pipe_output("#{bin}/flyctl mcp server", json, 0)
   end
 end

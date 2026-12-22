@@ -1,14 +1,13 @@
 class Nghttp2 < Formula
   desc "HTTP/2 C Library"
   homepage "https://nghttp2.org/"
-  url "https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.gz"
-  sha256 "0cdd35ecec77919b4b7b245f87fe8d2216e3d62da854eb0838c594ff058042fc"
+  url "https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.gz"
+  sha256 "443b05d6cae9ffe934257d350c6fb93a68d0a082503f09030a08f4b32d798dcd"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nghttp2-1.71.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "14493e7eeb6749def703ab6adb262acab60fd14c48cb4a12676cc070bc068358"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nghttp2-1.72.0"
+    sha256 cellar: :any, sonoma: "57bbb65029bc063783512562bbf51b35ce7c84e4785b22b3a96c5004c1344106"
   end
 
   head do
