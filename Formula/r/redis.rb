@@ -23,7 +23,8 @@ class Redis < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/redis-8.12.2"
-    sha256 cellar: :any, sonoma: "3e4b4af969e36364875f2eeb41fbeea9540cd4291238ceb25da17d84f6ea1144"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "bcd0e5a0db63a263445a683d14e1437987b8954ff411d52bedc7509e43f8bee8"
   end
 
   depends_on "autoconf" => :build

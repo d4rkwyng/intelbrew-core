@@ -2,8 +2,8 @@ class DartSdk < Formula
   desc "Dart Language SDK, including the VM, dart2js, core libraries, and more"
   homepage "https://dart.dev"
   url "https://github.com/dart-lang/sdk.git",
-      tag:      "3.14.4",
-      revision: "d3a238dfe09ec01d7a421364e6bca21e8d677ad3"
+      tag:      "3.14.5",
+      revision: "5c0d316d3a95d591473122071ac829c1b04b2d23"
   license "BSD-3-Clause"
   compatibility_version 4
 
@@ -13,8 +13,8 @@ class DartSdk < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sdk-3.14.4"
-    sha256 cellar: :any, sonoma: "69f7ddb284a6d1debd4047d370433b195c948c8b00d01d40d30eff8a8c1e303a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dart-sdk-3.14.5"
+    sha256 cellar: :any, sonoma: "517bd5567a2fc9a3ee2ed6133c427d80f22d8e68e43cbc29323209ff81311ad6"
   end
 
   depends_on "ninja" => :build
@@ -31,8 +31,8 @@ class DartSdk < Formula
   # always pull the latest commit from https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main
   resource "depot-tools" do
     url "https://chromium.googlesource.com/chromium/tools/depot_tools.git",
-        revision: "85d0a225084de9575bd1ae560bd94f313c6dc4db"
-    version "85d0a225084de9575bd1ae560bd94f313c6dc4db"
+        revision: "b2a311149f6f3cc58159b0efaff73fbcea20b6fd"
+    version "b2a311149f6f3cc58159b0efaff73fbcea20b6fd"
 
     livecheck do
       url "https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main?format=JSON"

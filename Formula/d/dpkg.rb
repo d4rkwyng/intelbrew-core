@@ -16,8 +16,8 @@ class Dpkg < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dpkg-1.23.12"
-    rebuild 1
-    sha256 sonoma: "bdf8ceb457d20f14f4d7b486b385162991233c5c91b34cb0db425127e02ffc6e"
+    rebuild 2
+    sha256 sonoma: "848e895f7af3a67edf7f51db09c4535c5af225024d21e6e7db08f3b9ec2f1fa1"
   end
 
   depends_on "gettext" => :build

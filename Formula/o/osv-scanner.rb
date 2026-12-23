@@ -8,8 +8,8 @@ class OsvScanner < Formula
   head "https://github.com/google/osv-scanner.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.0_1"
-    sha256 cellar: :any_skip_relocation, sonoma: "0fbac1414797ac8e81e5ce5f9df8d817c0cfcf80ab9b447471976bf43b946009"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "3a1b810883bd81a8da38f72ebd61e602ab47590db96913cc714bf53c5b2c6375"
   end
 
   depends_on "go" => :build

@@ -14,7 +14,8 @@ class Clamav < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/clamav-1.5.5"
-    sha256 sonoma: "6eaa15172f4ca3e6cf72cbcbce27bf3274a694ed8c0261ecd8470b51942eab08"
+    rebuild 1
+    sha256 sonoma: "a21df5243e842cc106859653b5eada83543a350c572fc90efb0e38278ccca729"
   end
 
   depends_on "cmake" => :build

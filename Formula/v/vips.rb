@@ -12,12 +12,9 @@ class Vips < Formula
   end
 
   bottle do
-    manifest_sha256 "624a7006a683df49bf78c8ea296254b5674894de084cf2551c87a0df85a31670"
-    sha256 arm64_golden_gate: "d46b18299368605590142ba347097192b826b1a61206fa30cb0e543c618ed900"
-    sha256 arm64_tahoe:       "ff3929a3c8b66bea90d068a0f6b03d6cc35082f573873b772728836d7cb28090"
-    sha256 arm64_sequoia:     "6d298f3b5eee9c239ecd6bdf4bb2e16b74affc8aad95df1f90c31958d6c48a6f"
-    sha256 arm64_linux:       "196654e0613fa3522cca7bb5ba2c17ba95dd8c3ae5770301a4ce30695b9f1a7c"
-    sha256 x86_64_linux:      "9bffdc17fa4423f88e70f3251f630642b567a956b7aac10fe5bb68776738b47f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vips-8.19.0"
+    rebuild 1
+    sha256 sonoma: "7bd43fb72fc35c79a085c98ec4d64c9a05d5d36a447745926ee99a9665d43478"
   end
 
   depends_on "gettext" => :build

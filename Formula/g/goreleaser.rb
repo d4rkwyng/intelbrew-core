@@ -2,8 +2,8 @@ class Goreleaser < Formula
   desc "Deliver Go binaries as fast and easily as possible"
   homepage "https://goreleaser.com/"
   url "https://github.com/goreleaser/goreleaser.git",
-      tag:      "v2.20.6",
-      revision: "2d96a9c89438b9655b82562b95d986f40caee54c"
+      tag:      "v2.20.7",
+      revision: "e30a3e02f04f0ee596546ab8b78932ee714721b7"
   license "MIT"
   head "https://github.com/goreleaser/goreleaser.git", branch: "main"
 
@@ -13,8 +13,8 @@ class Goreleaser < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/goreleaser-2.20.6"
-    sha256 cellar: :any_skip_relocation, sonoma: "81908d7d533a680ad326bda94e00cef2c57d402e6bd680b9e8a54f21d1001c36"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/goreleaser-2.20.7"
+    sha256 cellar: :any_skip_relocation, sonoma: "228d03d61edc4682c5932ea5fbde95dce4e758f607abd83891d5ab8d6519824f"
   end
 
   depends_on "go" => :build

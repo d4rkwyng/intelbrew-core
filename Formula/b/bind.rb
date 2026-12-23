@@ -26,7 +26,8 @@ class Bind < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bind-9.20.32"
-    sha256 sonoma: "b7194f0b72fe13dfaf5c0ae5c5ac2df0ea909638786c5a658e40f7c021f71992"
+    rebuild 1
+    sha256 sonoma: "00a41a862ec1147d21b9bc7ec0730347bd0f016dc566ebf78747829f29ddb176"
   end
 
   head do

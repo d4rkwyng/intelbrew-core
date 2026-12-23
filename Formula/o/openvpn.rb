@@ -14,7 +14,8 @@ class Openvpn < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openvpn-2.7.10"
-    sha256 sonoma: "f2f4821235ada4468834cff5f1fca6d6dd247dca74ce9a112864d3194acc831a"
+    rebuild 1
+    sha256 sonoma: "ac00b90b42977f0a8023a42d9b292377c383baeba988d0f009a26b499be91a58"
   end
 
   depends_on "pkgconf" => :build

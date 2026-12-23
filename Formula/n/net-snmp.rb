@@ -15,8 +15,8 @@ class NetSnmp < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/net-snmp-5.9.5.2_2"
-    rebuild 2
-    sha256 sonoma: "d436e99fad88d9603d24b128c56c74d0467a8a6d2533b88327c7d3f74ec268fd"
+    rebuild 3
+    sha256 sonoma: "e1acdb6d5dcade0bf946354ff59687ccba009eddeaef2bfa2beff5ee92f9fd95"
   end
 
   keg_only :provided_by_macos

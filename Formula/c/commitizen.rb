@@ -9,8 +9,8 @@ class Commitizen < Formula
   head "https://github.com/commitizen-tools/commitizen.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.20.5"
-    sha256 cellar: :any, sonoma: "7cebacc9b492401558a5d6bfe7276c6692d0a59b11f3dfaacde4784738982462"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.20.6"
+    sha256 cellar: :any, sonoma: "b2364d9f6e2ce84f9b5610b0d22561fa90a868916e0c8a3bbfbb59d782122b42"
   end
 
   depends_on "rust" => :build

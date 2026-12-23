@@ -7,8 +7,8 @@ class Jackett < Formula
   head "https://github.com/Jackett/Jackett.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jackett-0.25.232"
-    sha256 cellar: :any, sonoma: "37ed85c2cb96d6748095451500f84fa37b84a4be1276d1c3b74ebcf2f77fdb95"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jackett-0.25.242"
+    sha256 cellar: :any, sonoma: "fd3e407179f1822078baede955db829614dfd2a38591bbafe94bfa72e2a2800a"
   end
 
   depends_on "dotnet@10"

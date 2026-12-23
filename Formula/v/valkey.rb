@@ -15,8 +15,8 @@ class Valkey < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/valkey-9.2.2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "dea81b66ef5111fc07a0a7d91b023ebf9c080006de13bf05a0dbc31c1306382d"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "35e02b84ec524affd264e8381bd4928695c1032c835bcc837b35bc301e3776a2"
   end
 
   depends_on "openssl@4"

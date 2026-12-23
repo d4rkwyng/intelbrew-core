@@ -7,8 +7,8 @@ class OpenCodeReview < Formula
   head "https://github.com/alibaba/open-code-review.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/open-code-review-1.14.17"
-    sha256 cellar: :any_skip_relocation, sonoma: "6ddb90890d81f2f4b84445dc0867029692b5226c0fb3bff7bca255716545a485"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/open-code-review-1.15.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "9b1831ebef2f98d20423638da76b10f79ad95de03c40aa4cb5fefb884693545d"
   end
 
   depends_on "go" => :build

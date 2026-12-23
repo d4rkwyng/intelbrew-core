@@ -38,8 +38,8 @@ class Php < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php-8.6.1"
-    rebuild 1
-    sha256 sonoma: "b112df3ae070a0d1afb1b74b1f9ebc4b0ae507493463f5c456371c0fcdb5c6cf"
+    rebuild 2
+    sha256 sonoma: "aacdfa68118527d6831f07d0f8bdd3517e92a6afa96da1ee8069d5d3dfe955a5"
   end
 
   head do

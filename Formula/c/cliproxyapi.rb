@@ -13,8 +13,8 @@ class Cliproxyapi < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cliproxyapi-8.1.33"
-    sha256 sonoma: "e1bff2208aa3665446b0c278f336850cbe3035b8a3020916cc257c86d8efa818"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cliproxyapi-8.1.35"
+    sha256 sonoma: "234dc0e02624f45ed7c4e32193a284a7c0957f55e0e4632fb81e25fc1aedca1b"
   end
 
   depends_on "go" => :build

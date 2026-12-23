@@ -21,8 +21,8 @@ class Vim < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1563"
-    sha256 sonoma: "985e40907fde8343b4bc068c98c4a5c98d35b98304235f599dcf2ef28260444a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1569"
+    sha256 sonoma: "772d6265340568cbe5834b10875da83a353b73d72abe08b8517d2a804b0eaa40"
   end
 
   depends_on "gettext" => :build

@@ -13,12 +13,9 @@ class Poppler < Formula
   end
 
   bottle do
-    manifest_sha256 "50ba300f96b0d6279c40fe5c39aee8ac67a2b6f794a8634e6066ab0feaee1ab3"
-    sha256 arm64_golden_gate: "99b29258cf0d2efaf63c723cb044cd405d23c385a59048195c25d4d8f93cce4d"
-    sha256 arm64_tahoe:       "65fbff2e8b9194373b666bac4f73540378bbe0a464cd77f7f1f2b280a0cefca3"
-    sha256 arm64_sequoia:     "22deacd14681f3a323f86b53f20a8e09c150327610156e982b7b7b46ccc311bb"
-    sha256 arm64_linux:       "9cc67375e95d17a7ef0582155c9b8ee18d7fc2d0aba94eda0b0c65766e88d53b"
-    sha256 x86_64_linux:      "e5b3770809152a99d32bd93283955fefeb1360048eb1d4a27b7fbf87865b7438"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/poppler-26.12.0"
+    rebuild 1
+    sha256 sonoma: "2b0d622dc549578a07cf173f33a701cf750bc997171a82650daed97ccfa597ee"
   end
 
   depends_on "cmake" => :build
@@ -47,6 +44,8 @@ class Poppler < Formula
   on_macos do
     depends_on "gettext"
     depends_on "gpgme"
+    # Intelbrew: poppler needs std::ranges::contains (libc++ 19+, Apple clang 17+).
+    depends_on "llvm" => :build if DevelopmentTools.clang_build_version <= 1699
   end
 
   on_linux do
@@ -64,6 +63,12 @@ class Poppler < Formula
       url "https://poppler.freedesktop.org/"
       regex(/href=.*?poppler-data[._-]v?(\d+(?:\.\d+)+)\.t/i)
     end
+  end
+
+  # Intelbrew: build with brew llvm on Apple clang 16; see the llvm build dep above.
+  fails_with :clang do
+    build 1699
+    cause "poppler needs std::ranges::contains (libc++ 19+)"
   end
 
   deny_network_access!

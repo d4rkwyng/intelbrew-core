@@ -1,14 +1,14 @@
 class CloudSqlProxy < Formula
   desc "Utility for connecting securely to your Cloud SQL instances"
   homepage "https://github.com/GoogleCloudPlatform/cloud-sql-proxy"
-  url "https://github.com/GoogleCloudPlatform/cloud-sql-proxy/archive/refs/tags/v2.28.3.tar.gz"
-  sha256 "badb2859a320b0da4d700f623260d4685744c4ce6992f8fd6e7ab67933293aba"
+  url "https://github.com/GoogleCloudPlatform/cloud-sql-proxy/archive/refs/tags/v2.28.4.tar.gz"
+  sha256 "95c522af4f71ab29483b7c27d02e762b47ce2a97315369afd885537bbbc639d2"
   license "Apache-2.0"
   head "https://github.com/GoogleCloudPlatform/cloud-sql-proxy.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cloud-sql-proxy-2.28.3"
-    sha256 cellar: :any_skip_relocation, sonoma: "1563df48a5abd786ee706291fab26e628890ab4d9d73f93897236aab01e85c75"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cloud-sql-proxy-2.28.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "802225beb36697aa8dbd515d4fcf09b22ee1fc0a0a165125b8caac5eed56d478"
   end
 
   depends_on "go" => :build

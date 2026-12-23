@@ -36,8 +36,8 @@ class PhpAT83 < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/php@8.3-8.3.38"
-    rebuild 1
-    sha256 sonoma: "3a42f639b76e18c9c93ee4d6a9621399a163e64f242dc56b35b49cfc0329aab5"
+    rebuild 2
+    sha256 sonoma: "02411a1ba7917616d9f60e5411f03f726a03f3c8194d0bcee37e6facc6f13b31"
   end
 
   keg_only :versioned_formula

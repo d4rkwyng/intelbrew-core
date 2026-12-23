@@ -16,8 +16,8 @@ class Nginx < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nginx-1.31.11"
-    rebuild 1
-    sha256 sonoma: "e4def24f9c997a5e59942d67816fc5b9fc42d9e0d4382f2f27cf5d992ed67922"
+    rebuild 2
+    sha256 sonoma: "3dd762651097ca8dc5b05aafea284afcd6c1db75037174740f735f9f1fcf3f15"
   end
 
   depends_on "openssl@4"

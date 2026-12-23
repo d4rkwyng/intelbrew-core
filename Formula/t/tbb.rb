@@ -1,14 +1,18 @@
 class Tbb < Formula
   desc "Rich and complete approach to parallelism in C++"
   homepage "https://uxlfoundation.github.io/oneTBB/"
-  url "https://github.com/uxlfoundation/oneTBB/archive/refs/tags/v2023.2.0.tar.gz"
-  sha256 "80cb62e62defeee67ea1885a6f72d97ac81404f8fde9cded62fb51524808a30c"
+  url "https://github.com/uxlfoundation/oneTBB/archive/refs/tags/v2023.3.0.tar.gz"
+  sha256 "f2d7d19d8ae965723bf28d39325c29b1eee4c2f7529adbd8a5853017014e0c20"
   license "Apache-2.0"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tbb-2023.2.0"
-    sha256 cellar: :any, sonoma: "4eaa15d4f791301e83d2aade37216dd0f173cbfd474d59de055f121861ee8cdb"
+    manifest_sha256 "e1222f7c71ce57529dbe3bc4ddbabf952f7febaf6efaf688e035a9ee2e8fb0c9"
+    sha256 cellar: :any, arm64_golden_gate: "0eba2d475191fd415e234942644f48d5a5f3f48a0dee30843f6875dcae94a267"
+    sha256 cellar: :any, arm64_tahoe:       "bb0da2f6a4f2d9360ef732529c401ba9d3b6b3323d6612136a3f5ceb69e52ae8"
+    sha256 cellar: :any, arm64_sequoia:     "9feb932c2415b7086c3ae49cb7dcf9eb994feff07e8b1dc0a78856a71d90712b"
+    sha256 cellar: :any, arm64_linux:       "6a5d614d5f266547e2008f660a4b72712c8ac2963ae1288d6ad069473f2c7d78"
+    sha256 cellar: :any, x86_64_linux:      "5989590e2d23fb9d4423d83fa240d84f11b9ac560528c0a2ed7166d1996c9b76"
   end
 
   depends_on "cmake" => :build

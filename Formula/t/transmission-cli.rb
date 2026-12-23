@@ -12,7 +12,8 @@ class TransmissionCli < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/transmission-cli-4.1.5"
-    sha256 sonoma: "74928c0c9cb542d09e1c2ee0c2da25a6c66eb6fa215f5359961a550c69a4381a"
+    rebuild 1
+    sha256 sonoma: "08f90d0e25f8bd0b87f3b7a6c752e2f9993e865af84e1a0576f67e3910a7f96a"
   end
 
   depends_on "cmake" => :build

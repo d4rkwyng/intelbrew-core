@@ -12,12 +12,9 @@ class Gdal < Formula
   end
 
   bottle do
-    manifest_sha256 "9d1ee94bc2940fb38bd63bba80c40b5f6fce915aef817e8fa729d538b127f7b9"
-    sha256 arm64_golden_gate: "8ddf0e6e143a60702e6462d1740ca30d7a7041fb83b1e3193ce7dade3203a76b"
-    sha256 arm64_tahoe:       "0bb6b900f570900567fb9647b680ffaa8ed497726343cbd548e4d5295bd7b184"
-    sha256 arm64_sequoia:     "bbab3ead2c499e3bd646b38389fcfcbaa405b6e0c209427d0fe1a7e78c82101a"
-    sha256 arm64_linux:       "2389b6748486524bb88dc74ec04f3c99f588411d48e8ed8aec7eb289bba99c18"
-    sha256 x86_64_linux:      "3f212f3e65677883c8da3b620dd967aa1f73c0d6e21ec620214a621b2dffb7e4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gdal-3.13.4"
+    rebuild 1
+    sha256 sonoma: "41b09d57042420808df77cc04cc538c26029c3ff40556dba3eee60a050a0bb59"
   end
 
   head do

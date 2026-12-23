@@ -11,13 +11,9 @@ class Ghidra < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "c4d489947c5900047ce75a1a1286d4bc606ecfa53fddd9ef192d6fc9ddf47679"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f20f3c3ca9eb0a3ce8fa9522b16f251e937f54e33624b8e1e16eabf99a9188e4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cee537edc3ede3db751094a5eb02716250d64c78b8036d0ccc2d5b6f2870f8f5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "42603290241b67c44e61bd05c3c4f17f269c4ef589466d12c0fc6ed32fbcf57c"
-    sha256 cellar: :any,                 arm64_linux:       "a423890ed68d0cec935ff9914090ed47340eb2464d59b0df8d9c41749c251586"
-    sha256 cellar: :any,                 x86_64_linux:      "b1d670605a0d35241a7b3302e8b599fea64a8e46c572f4b0ab85b3d54e0d30d9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ghidra-12.2"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "d88d5b7735fbd6bae5d13b4bd13172d1e5beef9f383e21f93e615f099e11111b"
   end
 
   depends_on "gradle" => :build

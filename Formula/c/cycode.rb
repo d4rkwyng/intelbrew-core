@@ -9,8 +9,8 @@ class Cycode < Formula
   head "https://github.com/cycodehq/cycode-cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cycode-3.29.0"
-    sha256 cellar: :any, sonoma: "457b847215f2802646e365bb6b800497e414aae4eb85e7507f0034545526ca13"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cycode-3.29.1"
+    sha256 cellar: :any, sonoma: "7196e14e7a09635b4e0d184b966c6459fee2d14ac649e6b669f6f3b18ec659da"
   end
 
   depends_on "certifi" => :no_linkage

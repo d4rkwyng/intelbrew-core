@@ -8,12 +8,9 @@ class Jadx < Formula
   head "https://github.com/skylot/jadx.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c6bc7e5e8d6a4746b0b333f27e46e30e3cd6e7d0203986633d05bed5ee7609cf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3eaadb1ed17c35dd08c3c454cc2a79bd849cf7b44166c68da926ea893e28e543"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3eaadb1ed17c35dd08c3c454cc2a79bd849cf7b44166c68da926ea893e28e543"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3eaadb1ed17c35dd08c3c454cc2a79bd849cf7b44166c68da926ea893e28e543"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9f2dc450cbf7dacdd4e5a9022f25d6f33b29f76de6fa50940b98147938a8cb47"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "9f2dc450cbf7dacdd4e5a9022f25d6f33b29f76de6fa50940b98147938a8cb47"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jadx-1.5.7"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "466529b061073a5ab641be4ae2f907aadf8f0d3fc1b695554249b6f33c78930c"
   end
 
   depends_on "gradle" => :build

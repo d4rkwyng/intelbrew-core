@@ -2,8 +2,8 @@ class Flyctl < Formula
   desc "Command-line tools for fly.io services"
   homepage "https://fly.io"
   url "https://github.com/superfly/flyctl.git",
-      tag:      "v0.5.39",
-      revision: "0807e8beba95bc11b85f0ea2e7f6c306a56bc6a3"
+      tag:      "v0.5.40",
+      revision: "96425ecdba322561584f0e15e72527c950cb7ef2"
   license "Apache-2.0"
   head "https://github.com/superfly/flyctl.git", branch: "master"
 
@@ -18,8 +18,8 @@ class Flyctl < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flyctl-0.5.39"
-    sha256 cellar: :any_skip_relocation, sonoma: "96bf360b35bbf1b74e47c6372875ac25a916599e9d70d7cbcb2f5e61b2402a62"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/flyctl-0.5.40"
+    sha256 cellar: :any_skip_relocation, sonoma: "4d33c00e047d00e247c302378d8db3aa696e45e7a37742737c570670370c7ca4"
   end
 
   depends_on "go" => :build

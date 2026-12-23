@@ -9,8 +9,8 @@ class Httpd < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/httpd-2.4.72"
-    rebuild 1
-    sha256 sonoma: "a712626ebe4e41805fac229a2143528d016f2db32849422e351a1e6c2e04eeb0"
+    rebuild 2
+    sha256 sonoma: "e8ac2f5028c5066094a8f0eab85d05222f463856b7420ed9fb543cd3ea2f65c1"
   end
 
   depends_on "apr"

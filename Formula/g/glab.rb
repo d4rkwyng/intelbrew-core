@@ -2,8 +2,8 @@ class Glab < Formula
   desc "Open-source GitLab command-line tool"
   homepage "https://gitlab.com/gitlab-org/cli"
   url "https://gitlab.com/gitlab-org/cli.git",
-    tag:      "v1.140.0",
-    revision: "4f7fcdcd05f877a586ed541e6e19a3395c7d5c1c"
+    tag:      "v1.141.0",
+    revision: "891223a45848a277aa6baec87b1dfaa1a336a5c3"
   license "MIT"
   compatibility_version 1
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
@@ -11,8 +11,8 @@ class Glab < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glab-1.140.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "612f801c4f50ebcfd7b5f4dd9e9a1b9c4e52346cb36bd75b4073e70cc4737992"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glab-1.141.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "2b8fd20752026842beda29ff39f7a98387135ce00a94b7fc1feefa56a6728811"
   end
 
   depends_on "go" => :build

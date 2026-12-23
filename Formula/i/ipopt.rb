@@ -8,13 +8,9 @@ class Ipopt < Formula
   head "https://github.com/coin-or/Ipopt.git", branch: "stable/3.14"
 
   bottle do
-    manifest_sha256 "8bd9d5053e32ee1f2faa864fea517bd59c3692733bda034698c6b0072b0aa05c"
-    sha256 cellar: :any, arm64_golden_gate: "6d411466685323eaf4fdfbefd4da8dbb35c7a20c844b8221ce62466debe96362"
-    sha256 cellar: :any, arm64_tahoe:       "e4b7041cb746ff1320d6106736541a4e2de198683cbfd425430ed720e6c1f1b8"
-    sha256 cellar: :any, arm64_sequoia:     "8920dc5c3ce9bb6a7394111af6a136c3a9569f39c073c5825d6e3aeac33c2448"
-    sha256 cellar: :any, arm64_sonoma:      "f8743bed926e11ceb367300edcf3ffbc94f22011449348953b92daa404b63ee7"
-    sha256 cellar: :any, arm64_linux:       "d4e412e60add7a503b878dbd1d145d7cc5a67885294a3de3e17810477b1ae294"
-    sha256 cellar: :any, x86_64_linux:      "822e41f4859327dc1beb834e1ccc1a50da15befee522c3b77003d0ce2260b860"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ipopt-3.14.20"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "ef0a5f4ef09f6030a9eb2daf81d2a8529fbb8e5ebd5fe9030bb4508f21ba4cc5"
   end
 
   depends_on "openjdk" => :build

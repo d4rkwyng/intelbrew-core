@@ -19,7 +19,8 @@ class Rpm < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rpm-6.1.1"
-    sha256 sonoma: "872e50b910ec2650c55109bb40820887094c75f59772d61ceef05581c78d3df4"
+    rebuild 1
+    sha256 sonoma: "838953f62555522f326ec302c7872bb7d5db028e7be01dd9dbda7c69576493dd"
   end
 
   depends_on "cmake" => :build

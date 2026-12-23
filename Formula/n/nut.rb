@@ -14,8 +14,8 @@ class Nut < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nut-2.8.5_1"
-    rebuild 1
-    sha256 sonoma: "f97174a546becee63d1aa5ec91f202d05e0f20d8cb70fc8d74bf6a67c3a03052"
+    rebuild 2
+    sha256 sonoma: "198425fddb10a686f4b3a2e29bd58c89e5f2c78e0e84382a576dabae8c16c142"
   end
 
   head do

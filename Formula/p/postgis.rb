@@ -13,12 +13,9 @@ class Postgis < Formula
   end
 
   bottle do
-    manifest_sha256 "62437290b5403daaffe51635a94790c52fadf5dedca6cfcf7d90d2b1b559b6dc"
-    sha256 cellar: :any, arm64_golden_gate: "2f1b9274adde3ae5b09e919d926aa7b62a18c328818fc6462da83aa775dcb400"
-    sha256 cellar: :any, arm64_tahoe:       "4f77712e7ce00b697325f79378c905070cad295fc0cc41695f3b542712719ea9"
-    sha256 cellar: :any, arm64_sequoia:     "3e0e225813f837b098e9b4886df6e83967306a0b73d77d08213071dfd5bc3011"
-    sha256 cellar: :any, arm64_linux:       "820375324dab8f12786ebb1973563d866611384f1958b00241a2ac0506803f81"
-    sha256 cellar: :any, x86_64_linux:      "d903bee5848976f685fa56e942acbb1b6b264f7cad4645c0fb955a849a580873"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgis-3.7.0_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "ba99ea590a71b059b98953962036b57bddcbdb9b283115504b4030c5653fefa3"
   end
 
   head do

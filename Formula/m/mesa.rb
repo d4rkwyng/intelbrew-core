@@ -3,8 +3,8 @@ class Mesa < Formula
 
   desc "Graphics Library"
   homepage "https://www.mesa3d.org/"
-  url "https://archive.mesa3d.org/mesa-26.3.2.tar.xz"
-  sha256 "a517285df253e605b5f5cb3ed600c2b2d44540e32ce46aa118d244bec89b103d"
+  url "https://archive.mesa3d.org/mesa-26.3.3.tar.xz"
+  sha256 "36d5dd6f96244ceb3ab27e93cd20da63c8c57800151d032955d4d7adc81df025"
   license all_of: [
     "MIT",
     "Apache-2.0", # include/{EGL,GLES*,vk_video,vulkan}, src/egl/generate/egl.xml, src/mapi/glapi/registry/gl.xml
@@ -24,9 +24,8 @@ class Mesa < Formula
   head "https://gitlab.freedesktop.org/mesa/mesa.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mesa-26.3.2"
-    rebuild 1
-    sha256 sonoma: "5118fabd96c8354ab5fbf9afe5742d462327d95c6b8b9c8397789a42e2edb1a0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mesa-26.3.3"
+    sha256 sonoma: "b24472991850ae44a0547668a866dfb97d4550f438330c5c61aca2e2a8b250b9"
   end
 
   depends_on "bindgen" => :build
@@ -114,8 +113,8 @@ class Mesa < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "glxgears.c", :test do

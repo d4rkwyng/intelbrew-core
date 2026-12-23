@@ -1,8 +1,8 @@
 class Scrcpy < Formula
   desc "Display and control your Android device"
   homepage "https://github.com/Genymobile/scrcpy"
-  url "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.1.tar.gz"
-  sha256 "af919613f5676cd5310e5b0a4a9bbf58f8f34dd35ff34f00d3ba5f2d93958763"
+  url "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.2.tar.gz"
+  sha256 "c920f5d70b2eec242cf8f227e68ad01a8e75e2e7328ee579940d937986f2ff34"
   license "Apache-2.0"
 
   livecheck do
@@ -12,8 +12,8 @@ class Scrcpy < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/scrcpy-5.1"
-    sha256 sonoma: "f38e4c9b31b1076782c9ad9160a53b450783f063386e84a6e9f53f232ae2fd18"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/scrcpy-5.2"
+    sha256 sonoma: "82a85ad5ec850f2b2624eff951042a2a3fe47be2902264901f03670fb679d917"
   end
 
   depends_on "meson" => :build
@@ -28,8 +28,8 @@ class Scrcpy < Formula
   end
 
   resource "prebuilt-server" do
-    url "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-server-v5.1", using: :nounzip
-    sha256 "7adb82c9634e015df3b34d7eef44a2a0fde4cd2a5d302a886e438e47f15c1739"
+    url "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-server-v5.2", using: :nounzip
+    sha256 "24c077cb675b72adfa759e9d46a561585201a999fba172e196de85c71aae7e56"
 
     livecheck do
       formula :parent
