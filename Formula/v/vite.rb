@@ -6,12 +6,9 @@ class Vite < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "0f1e2880e1f207573f649b1bb70f171026bf19a0442280c126cee4e9b1843104"
-    sha256 cellar: :any,                 arm64_golden_gate: "286f75c9bc0a8f491dbc7d64942dda4dfc3b056dc3cda69cfe88b81a8def3153"
-    sha256 cellar: :any,                 arm64_tahoe:       "286f75c9bc0a8f491dbc7d64942dda4dfc3b056dc3cda69cfe88b81a8def3153"
-    sha256 cellar: :any,                 arm64_sequoia:     "286f75c9bc0a8f491dbc7d64942dda4dfc3b056dc3cda69cfe88b81a8def3153"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a32b2555aedcb09b37f73a5a4b410b0b128ecd2309ba71c96e67803f0da8cb67"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8cfd88a2c0264303fb78b4ed82244fa38fcfe8f30ff127922b99743a651e7223"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vite-8.4.5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "ddfc0dda4a75060e5c486704e7a9d69c7a3eefd3063760beb13507654618be21"
   end
 
   depends_on "node"

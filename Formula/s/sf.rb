@@ -6,12 +6,9 @@ class Sf < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "630d79240a281b1e5ec198d874c1f96e28188bf4195bbafeb31952c45fc0abd9"
-    sha256 cellar: :any, arm64_golden_gate: "c781204ebf5ac9684e1f93658714b531cbfc53938d8613210edfc2b805296b35"
-    sha256 cellar: :any, arm64_tahoe:       "c781204ebf5ac9684e1f93658714b531cbfc53938d8613210edfc2b805296b35"
-    sha256 cellar: :any, arm64_sequoia:     "c781204ebf5ac9684e1f93658714b531cbfc53938d8613210edfc2b805296b35"
-    sha256 cellar: :any, arm64_linux:       "32aec43e8d9e1e74393980cee29c1631a96991111f11973a910fdacc817560ac"
-    sha256 cellar: :any, x86_64_linux:      "b1ef3f247a292c3c73138d18a48d2ce49fd69582274fcfda7d9af8403854e9a2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sf-2.162.7"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "348a2ea128b4f2ce6c72adbb033da09b63bf93f68fdaa7d238b1e10e74e0ac13"
   end
 
   depends_on "node"

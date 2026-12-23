@@ -7,12 +7,9 @@ class AutoEditor < Formula
   head "https://github.com/WyattBlue/auto-editor.git", branch: "master"
 
   bottle do
-    manifest_sha256 "66d2d8347609e813337934207ba206fe185665dbde3d710e8ae1820d03517eb2"
-    sha256 cellar: :any, arm64_golden_gate: "29abd0c6395fa05deb4de35eb4316a970a06190416768fbed9ebdb6415aab7d7"
-    sha256 cellar: :any, arm64_tahoe:       "ebdb33c4e467cfef2f816333c66a2c070bcd97dc55e76cdf05faf47e6d2486b0"
-    sha256 cellar: :any, arm64_sequoia:     "ed84b7a57a524576d6c994c81d428fb0ca8ecb4e616a71b591b9ec3f744a6b9c"
-    sha256 cellar: :any, arm64_linux:       "2d559edb557852c60e228315632262c32f7ab62c33322c23555bf9b4f3642155"
-    sha256 cellar: :any, x86_64_linux:      "34708c6a0fde8176d2d3017669e3576e8747080141ced3b4faffb834212aa1c6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/auto-editor-31.13.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "27966a4a1fea237b5b9ea896f58d77999a787cdad28f4ef58919e1ede072ba50"
   end
 
   depends_on "nim" => :build

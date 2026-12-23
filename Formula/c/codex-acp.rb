@@ -7,12 +7,9 @@ class CodexAcp < Formula
   head "https://github.com/agentclientprotocol/codex-acp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f12812c1aa9de8ea5e976e6ac176ce9f1336870e14253942a9b2eeda79744065"
-    sha256 cellar: :any, arm64_golden_gate: "9c30d516cb74b1c0ebd86be75dd6e3593ba133e190cd4c0e32d1ecd3cd13fa28"
-    sha256 cellar: :any, arm64_tahoe:       "9c30d516cb74b1c0ebd86be75dd6e3593ba133e190cd4c0e32d1ecd3cd13fa28"
-    sha256 cellar: :any, arm64_sequoia:     "9c30d516cb74b1c0ebd86be75dd6e3593ba133e190cd4c0e32d1ecd3cd13fa28"
-    sha256 cellar: :any, arm64_linux:       "af3bb459082ea81e492cd49586f5472630377e4dbfa69963c83a8f3ac84a28a8"
-    sha256 cellar: :any, x86_64_linux:      "81a3d8979b1e516791c09b51ff23bde185eba34a0ad89d8254dd5997f9353eaa"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/codex-acp-2.16.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "5966eb1e49da51b10f411f2d44bc365cf81a1e690ba0bc45e4ede460a11de0cf"
   end
 
   depends_on "node"

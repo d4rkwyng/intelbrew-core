@@ -6,12 +6,9 @@ class Heroku < Formula
   license "ISC"
 
   bottle do
-    manifest_sha256 "ca6fea9fcb172a0a0b5fa1202293c9a66435076ebe1aceda63d1d5dfc57795e3"
-    sha256 cellar: :any, arm64_golden_gate: "e17560a7bcae99ad44a5701f681383bc98ccdc1162ed6c2e4d596b3b2a69cc15"
-    sha256 cellar: :any, arm64_tahoe:       "e17560a7bcae99ad44a5701f681383bc98ccdc1162ed6c2e4d596b3b2a69cc15"
-    sha256 cellar: :any, arm64_sequoia:     "e17560a7bcae99ad44a5701f681383bc98ccdc1162ed6c2e4d596b3b2a69cc15"
-    sha256 cellar: :any, arm64_linux:       "c8a869c3cdbcaaca645af0304daab7a4c81e3c3d171736f4d31b251c8248c412"
-    sha256 cellar: :any, x86_64_linux:      "f31d580756978942855ce640eb0c33d38b2188d5c47045d8dcc6636f9b7f960a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/heroku-11.15.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "f6a4d8f81ca07df844fac644bb98a3cae9a0ac64d2e904e5ac6cbb17508bf6e3"
   end
 
   depends_on "node"

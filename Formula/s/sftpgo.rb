@@ -11,12 +11,9 @@ class Sftpgo < Formula
   end
 
   bottle do
-    manifest_sha256 "fbebcf1803c60eef6ab66f3a68d0d30fc313973ce5c25afd476939608e03a9a3"
-    sha256 arm64_golden_gate: "60e55e6af6d7430109f288eee29310214637c771446bb8cac1b6252f63abb3bf"
-    sha256 arm64_tahoe:       "dc472f6f576a01ab436041527d020a03ab2a9d319bd6f2fa7c9be41dc67a9610"
-    sha256 arm64_sequoia:     "3cabcbd9da9052901b4c8c637a1385fda9ad2df5ef28a7f55d6efd3ef492780f"
-    sha256 arm64_linux:       "21d965613b705008a90ed776775f4adab5672cbde72c7f2c19d9c4e29b3b7a7f"
-    sha256 x86_64_linux:      "2f9c506ad6704e5d89794a0ae390237f7438e2e51c572e0334d4b507e6e18583"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sftpgo-2.8.0"
+    rebuild 1
+    sha256 sonoma: "b57022f24258acfcceb7a463b71909c02b27adc2b285752d960f3b423e7f1c2c"
   end
 
   depends_on "go" => :build

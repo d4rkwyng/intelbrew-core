@@ -6,12 +6,9 @@ class OpenclawCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "74c0f332240634bdb132724d39a150d74b6e982d9fa4802b7522545f7e08ed0c"
-    sha256               arm64_golden_gate: "77fea6cadc8f15f1ff159b69c87616211c0fc8d8350902593b9a41750c3559c9"
-    sha256               arm64_tahoe:       "77fea6cadc8f15f1ff159b69c87616211c0fc8d8350902593b9a41750c3559c9"
-    sha256               arm64_sequoia:     "77fea6cadc8f15f1ff159b69c87616211c0fc8d8350902593b9a41750c3559c9"
-    sha256 cellar: :any, arm64_linux:       "db7c6ab9dcefd54d63d4484f6bfd3c1694dd73016f16345303c43818ef7a5ca4"
-    sha256 cellar: :any, x86_64_linux:      "5be08c3f7987ce200e04f2de7ea4b9ef5a308f78c3e8e26da8d35d34cc6f44c5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openclaw-cli-2026.12.17"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "cbd8158248e6fd7c33bf3e2ce80a3d8829ed676418b745d8ad9f72f78ce7ac2b"
   end
 
   depends_on "esbuild"

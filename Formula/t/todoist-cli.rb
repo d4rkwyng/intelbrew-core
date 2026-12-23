@@ -6,12 +6,9 @@ class TodoistCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "31e9d0b964bd7c97c4ee655f8443a6e795203847519fd85f751e60f5fd6ad37e"
-    sha256 cellar: :any,                 arm64_golden_gate: "82c09da798c8ba8fc5eb88fa1074240c87ec1410eae2925ecefc43e606476f06"
-    sha256 cellar: :any,                 arm64_tahoe:       "9c2e98075801af018362a30656b2bf77492afe76ea1a743dc417a7f156020d87"
-    sha256 cellar: :any,                 arm64_sequoia:     "383b90ae954b172998d40c57f6303765881fc102e8b4c645fd71e68389654ced"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7a801abce089f9414f8cf73706e28c534c0a480eee38e08d1881994423a0c892"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a757b23fb36afef74494984e1b911d9b43d5a021d3da4fd778af04717be98c05"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/todoist-cli-8.0.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "edb2df585aa931bfc4ccd13a3a899a3e1484ceb2dfabed0804c55ce31f861cb1"
   end
 
   depends_on "rust" => :build

@@ -12,12 +12,9 @@ class Tfswitch < Formula
   end
 
   bottle do
-    manifest_sha256 "fb7a5da189af71862f9acc16355d6837dcb30cb6eaa117e33a3b2893809d440f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7793ed0ab651b97d149bb6f9b65e2a4831bf74ad91878d32108229eefceff199"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7793ed0ab651b97d149bb6f9b65e2a4831bf74ad91878d32108229eefceff199"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7793ed0ab651b97d149bb6f9b65e2a4831bf74ad91878d32108229eefceff199"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "03b85a59d67ea8d2dab81f6aeb916094ecdd4d6bf40d373928502b06bfd940e1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "fa3c81c6bbcfba7a883d69c3e873cde2b0fb250db5bbbfdc8108fc3f1bcb030c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tfswitch-1.22.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "4c99ca7f4aed3943d0b0df96ae22acee849f975e9925098ed375335a730f6a64"
   end
 
   depends_on "go" => :build

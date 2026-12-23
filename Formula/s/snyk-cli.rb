@@ -6,12 +6,9 @@ class SnykCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "ddd07af1817a02be0fe0230a4950a5dca141e1efed7d7451adcf6e1024ac042d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fdf8cd8bc4130e2dc500d67d9dbaedaf90009ee8eeaff7a75303beb14bc193bc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fdf8cd8bc4130e2dc500d67d9dbaedaf90009ee8eeaff7a75303beb14bc193bc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fdf8cd8bc4130e2dc500d67d9dbaedaf90009ee8eeaff7a75303beb14bc193bc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d7b47ff947789a9595b81a10f621731e5820dcf220243670bba01c973d538aa2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "17434a81ee30c5c606ed12a620c89f353059c39bdcef41b43e525ca9dee93cd5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/snyk-cli-1.1310.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "7fb7669e9bff36858611fe77bdcdb27f7f85417d61042d004cc4c9c19e15f2c8"
   end
 
   depends_on "node"

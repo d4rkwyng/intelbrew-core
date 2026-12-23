@@ -10,12 +10,9 @@ class Pulumi < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "1f43719f18fe5382de4d54691a1d789bd8604db00dd0c92e00b8a406e602eb67"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cbbf9cd1a5f22bc6b7d181e652f16fe41d841b79ba8461fcffb2fccb744803b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b6473ec2364f771bf8bf65724491da5cf877a202553da87d63a373426e34a889"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "95bccfa1b79761a1bfb6afc26ebfbd2b8e7f71eb638418217408f1c5b96b09e4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a40637208ee6e897a0ca6eb288a427e8ff7107e6a1b7076fb0b2be55d69f3e40"
-    sha256 cellar: :any,                 x86_64_linux:      "2e176eb5e4b19189b3e9e8b76b72ca10ab74a3e5edbb9818819d9355708abf0b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pulumi-3.283.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "5eb142552a509461a251f9bd9132f8d05538c4727501df81b32970c92bad1452"
   end
 
   depends_on "go" => :build

@@ -10,12 +10,9 @@ class Renovate < Formula
   end
 
   bottle do
-    manifest_sha256 "bed6bfd630739ae506c5ba4d14b4c0ec406bd8acdfc4e05716bd6dfbf86b0f02"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dccee86dc0cad7a8ff0bf534ba6a1e431c3ed176db52d9cb43830cae365dfc94"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dccee86dc0cad7a8ff0bf534ba6a1e431c3ed176db52d9cb43830cae365dfc94"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dccee86dc0cad7a8ff0bf534ba6a1e431c3ed176db52d9cb43830cae365dfc94"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3b16e2f93683fec2232186f1387549d0c58a5ff031f10549fc196818ba2e38ed"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3b16e2f93683fec2232186f1387549d0c58a5ff031f10549fc196818ba2e38ed"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/renovate-45.47.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "036234eab1a6df663a219222c868f5ed7d0d92e5fe136ca0f511389c750db65e"
   end
 
   depends_on "node"

@@ -16,12 +16,9 @@ class HermesAgent < Formula
   end
 
   bottle do
-    manifest_sha256 "335468360c6fb94f71e48719ea68d2c625ba5b23979f2f3ca4d2d5824163b4fb"
-    sha256 cellar: :any, arm64_golden_gate: "30a8960ce7bb452756f1c16ad729f563b4d1ec1ecec2dbb91dcf362164121e68"
-    sha256 cellar: :any, arm64_tahoe:       "cfdbdbff73901691faf881622ed3d220704f18f500c9241299ddd302640f4382"
-    sha256 cellar: :any, arm64_sequoia:     "1208d615b4d0776eca38b6e272b8ebefc34bda098bfd88a15f5436e765ffafcd"
-    sha256 cellar: :any, arm64_linux:       "23c6d81744a6b3dd2bbbb123940cab485b436c88aca83a11bf512a1632ccb5d4"
-    sha256 cellar: :any, x86_64_linux:      "4448b7d8e69193c91aeb34a153f47b96252d3b002c2da5cc3fb8ab498ac2ebcb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hermes-agent-0.22.4_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "7f7eed765caee2699ed7f429b0b88d21a2c02c79cbbc9e7b1054ab3481895eb8"
   end
 
   depends_on "pkgconf" => :build

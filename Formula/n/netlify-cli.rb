@@ -6,12 +6,9 @@ class NetlifyCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "7d304a9565da7e9237b10c9989d040d1373d864129bfd6c2deb56e6a00c45bf4"
-    sha256 cellar: :any, arm64_golden_gate: "dc03f4cb11d234072a990dd360890f9b0bcf9a70f2f555f173d9a8031f0439da"
-    sha256 cellar: :any, arm64_tahoe:       "cdce02deef557742cd482155e0cf1b6929a64d52a3fb28a601ae9bb7f33daabf"
-    sha256 cellar: :any, arm64_sequoia:     "270f2824d6480c8f0e3e4bbe8e4c2e2d72e340855fec567e7180097a49a84973"
-    sha256 cellar: :any, arm64_linux:       "8bc4b7df9aadae381cb2256f93aee149d4aaeee2bfc34e6eed88f50a25150444"
-    sha256 cellar: :any, x86_64_linux:      "d093c1b6792448be26de29b32042faa8b12d2107a4eec5bb7e2e3302e5add325"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/netlify-cli-27.33.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "39c5312a496573b68d7ac2a2ffd542c00bdc163a291296fc298016d2ce2cb0e0"
   end
 
   depends_on "pkgconf" => :build

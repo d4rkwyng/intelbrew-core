@@ -6,12 +6,9 @@ class MermaidCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "41708a82353e90bf2759ef11da5dc8e4e2a16808d725c5cdc05d37b61d40c7c9"
-    sha256 cellar: :any,                 arm64_golden_gate: "a5b6816648c0c22bfb1f81cca48b6a32aaf736cd9c5744c3d58009f79d381ac5"
-    sha256 cellar: :any,                 arm64_tahoe:       "a5b6816648c0c22bfb1f81cca48b6a32aaf736cd9c5744c3d58009f79d381ac5"
-    sha256 cellar: :any,                 arm64_sequoia:     "a5b6816648c0c22bfb1f81cca48b6a32aaf736cd9c5744c3d58009f79d381ac5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5db5c3112b4d7289537303fccc21ef54afe1ba928e8c0ea10bfd6272143d7bf4"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "26c2af00ff0c3cd74fd83cd61a7d6d9f23703148ed27884dfe7d305b7b5e1b5e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mermaid-cli-12.2.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "6a981a1900c87c62b1e3eeec287f92fb2ae0caa48217b78287c88506ff8560b8"
   end
 
   depends_on "node"

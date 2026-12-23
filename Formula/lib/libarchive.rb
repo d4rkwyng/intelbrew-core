@@ -1,8 +1,8 @@
 class Libarchive < Formula
   desc "Multi-format archive and compression library"
   homepage "https://www.libarchive.org"
-  url "https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz"
-  sha256 "a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2"
+  url "https://www.libarchive.org/downloads/libarchive-3.8.12.tar.xz"
+  sha256 "eee4c0cd98fd69ca77fa1d8aaca8fc5ecbb93551f3f577ab4fa81cee86faa950"
   license "BSD-2-Clause"
   compatibility_version 1
 
@@ -12,9 +12,8 @@ class Libarchive < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libarchive-3.8.11"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "303e0d9f49e7da1b6c0c2c90310292ad1dd482dd4f193271a127689677d8e27b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libarchive-3.8.12"
+    sha256 cellar: :any, sonoma: "dfd7df24980db1fbbbd8a830d650530f6c6bd5db7cb214be8ee4da0e0f7a2a11"
   end
 
   keg_only :provided_by_macos
