@@ -14,12 +14,9 @@ class Dolt < Formula
   end
 
   bottle do
-    manifest_sha256 "22e2bf1a4b193ccdef31210e333bfa73a6972c246034a49cca8fd5b6b7344223"
-    sha256 cellar: :any, arm64_golden_gate: "f20199329de6ccfee22cfd8c2267124ce2856e36be4162c2d617232a85351b0b"
-    sha256 cellar: :any, arm64_tahoe:       "a946ae5b27630afb606f3bc13d2f0c90e7da0b66d1a0a5cdca99f9452aca5af5"
-    sha256 cellar: :any, arm64_sequoia:     "b032e6249912cbe370cb84c1fdbf4873ec928c1f4406d674ded072be4a86d42f"
-    sha256 cellar: :any, arm64_linux:       "b72338d8f9e5f47f4812874dc63037b5ca5da3955f86cdc36bbb1cc6f29b6aca"
-    sha256 cellar: :any, x86_64_linux:      "987c7938720af146ade976f9a62929cb486b9a2744789e0c9c2551a816569928"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dolt-2.9.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "5f3ddd666703eeb279288f2e03c8bd3bdca9e5aa77df935d91183c7ba7777bde"
   end
 
   depends_on "go" => :build

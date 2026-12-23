@@ -1,15 +1,18 @@
 class OsvScanner < Formula
   desc "Vulnerability scanner which uses the OSV database"
   homepage "https://google.github.io/osv-scanner/"
-  url "https://github.com/google/osv-scanner/archive/refs/tags/v2.8.0.tar.gz"
-  sha256 "24f5d55b3ae6b0deb77591112a10d9646d337cbeeb3226c655ca75b5cc62a25d"
+  url "https://github.com/google/osv-scanner/archive/refs/tags/v2.8.1.tar.gz"
+  sha256 "eba6c3a264d1ef8e663cce858ce38374738f25b96251a0bcf93b1bfafc0c389d"
   license "Apache-2.0"
-  revision 1
   head "https://github.com/google/osv-scanner.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osv-scanner-2.8.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "3a1b810883bd81a8da38f72ebd61e602ab47590db96913cc714bf53c5b2c6375"
+    manifest_sha256 "5e3dc105a50a5b3c673d81afbd53e8368e2f2c887603343a3a00cebbbc26b546"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b6ac10a29f3ba2d265c03453aeab16b7a924debc039d939c32adc0cf8846d55e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b6ac10a29f3ba2d265c03453aeab16b7a924debc039d939c32adc0cf8846d55e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b6ac10a29f3ba2d265c03453aeab16b7a924debc039d939c32adc0cf8846d55e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c518f432936200115faf33cac327a1075377f3f9e6a8db7fb90607e0cf11ebfd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "5cbe6261e0b65a7cd5829613c7a649ec3e632146665b4a58403068eae7b7bacc"
   end
 
   depends_on "go" => :build

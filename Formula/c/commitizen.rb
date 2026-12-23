@@ -3,14 +3,18 @@ class Commitizen < Formula
 
   desc "Defines a standard way of committing rules and communicating it"
   homepage "https://commitizen-tools.github.io/commitizen/"
-  url "https://files.pythonhosted.org/packages/91/dc/c2854b1e0fd62cae14f79ab478e8f212308508347807a9953c7f9bb56ad5/commitizen-4.20.5.tar.gz"
-  sha256 "18231276395f24feb40c76d438493cbf8e33d1dfcf2f182af5b09eb705e1fc94"
+  url "https://files.pythonhosted.org/packages/94/4a/0e8afb78ef3ad484470170d0b6c4101da822c8219cceeb685e496da827e3/commitizen-4.20.6.tar.gz"
+  sha256 "a1870eb4354ae8bce445e47dfb845be298696a766380e1b635f91c61ca0b03d7"
   license "MIT"
   head "https://github.com/commitizen-tools/commitizen.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.20.6"
-    sha256 cellar: :any, sonoma: "b2364d9f6e2ce84f9b5610b0d22561fa90a868916e0c8a3bbfbb59d782122b42"
+    manifest_sha256 "c66650d49ad44653046bb7c7f295de709943e00e2d6848d5423fe4c7be5bce48"
+    sha256 cellar: :any, arm64_golden_gate: "6d844014ed298a4183b840db3332a724cebb12fdd421ca95aa69179a3a7d836b"
+    sha256 cellar: :any, arm64_tahoe:       "be66297ced349887d30a2502e64790c05038754f1d62dffb5e052b361728000f"
+    sha256 cellar: :any, arm64_sequoia:     "2a90c654d7ac27561ae79ff772f842aa6bf85cb9db42e4eb42be148361e57f0e"
+    sha256 cellar: :any, arm64_linux:       "ef752bcb882c674cde7dd2a859be10fce2c304153159ec63146895450848d0ee"
+    sha256 cellar: :any, x86_64_linux:      "0c76aa36e12956fd8c5db76628ed98b6a6c2817e72e6ef78d491b6200d7d28ee"
   end
 
   depends_on "rust" => :build
