@@ -6,12 +6,9 @@ class PiCodingAgent < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "7dbde7a421e56615adf693932f40e38cfb69a3dcaa0e2c2d0f6c3cab513b26d0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "be80507dcbab47f537231359bdb24a32caa5dd912e92eaf6010f458f4e446b1a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be80507dcbab47f537231359bdb24a32caa5dd912e92eaf6010f458f4e446b1a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "be80507dcbab47f537231359bdb24a32caa5dd912e92eaf6010f458f4e446b1a"
-    sha256 cellar: :any,                 arm64_linux:       "eef0d46c2a4c37b36ffa166b5dfc5bcdcb23d99c50505c91165e3c4bca07b203"
-    sha256 cellar: :any,                 x86_64_linux:      "fd1e926fbdba2cd65f1748bc7cc1c653cceb08af709e45245eee8b588701f3a6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pi-coding-agent-1.11.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "ba1b3d2d0478a0e5723a908b61069a52953b51613b67ffeddf113fa4a3f9066f"
   end
 
   depends_on "node"

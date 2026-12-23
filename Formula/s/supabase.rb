@@ -12,12 +12,9 @@ class Supabase < Formula
   end
 
   bottle do
-    manifest_sha256 "19dd71c85ad1e0322fbffa272f084881192141bff36500c9e9306fa614f0841a"
-    sha256 arm64_golden_gate: "958ea2c69cb613a0f173d545a0dd0a934af29331dcbc54cf392bab8a90ed75d4"
-    sha256 arm64_tahoe:       "20ffbd5717982d5efbefc090c16d0b44fdb0b12f90ed0af166ad810bec2ed19a"
-    sha256 arm64_sequoia:     "056836db6cff200ad81b1f19289a0e7f06b34c2003a6cbbb58399ea134fc1311"
-    sha256 arm64_linux:       "dc703b6fd20b7759f4c47524281990420b889c5fc42b2d563649ad6b2c997fc5"
-    sha256 x86_64_linux:      "385775c1cc917daa1003de5f0c9fa0a922a5025f3b7deb76b1f4b586c4380f6b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/supabase-3.8.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "5650cf2b605dc3b4c8d885055bcc589ce8b0c116e4d7ecd74e4f21005e8c3c79"
   end
 
   depends_on "bun" => :build

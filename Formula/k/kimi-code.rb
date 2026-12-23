@@ -6,12 +6,9 @@ class KimiCode < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "590d9f2d40766e3f1cc817ce222175fa23fd522c4b9b89f239163c71db243335"
-    sha256 cellar: :any, arm64_golden_gate: "26e785f73bc9429964828fb52bcc291e72147982140b94dc3740f6d4f6f80b2b"
-    sha256 cellar: :any, arm64_tahoe:       "26e785f73bc9429964828fb52bcc291e72147982140b94dc3740f6d4f6f80b2b"
-    sha256 cellar: :any, arm64_sequoia:     "26e785f73bc9429964828fb52bcc291e72147982140b94dc3740f6d4f6f80b2b"
-    sha256 cellar: :any, arm64_linux:       "17738431d6927ca93888c9602900e66cbe255ba6196500742ade5587e2b92f4f"
-    sha256 cellar: :any, x86_64_linux:      "184c0c4b5c2943f9d060e7637bc826ecc9c345833c64de83593724ebf87fc55e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kimi-code-2.10.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "d776e99c5a2ded85e76dad53ff7e7ac7fef3f817c81b75e8d3885878f0492bad"
   end
 
   depends_on "node"

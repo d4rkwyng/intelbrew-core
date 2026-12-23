@@ -13,12 +13,9 @@ class WhisperCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "9b942da6fcc2f6c703cac72a2be8c98b74e67369a7d3079920be839bab107f79"
-    sha256 cellar: :any, arm64_golden_gate: "d117c2ce6d54f7c47dcb8bd245165bb0df3a1434ac126d5d7ba12f3fb8dc641b"
-    sha256 cellar: :any, arm64_tahoe:       "8399aa3bbc282efe6b063cc3c97952b41ff117e309f79b5cf0f9e6f40944f46a"
-    sha256 cellar: :any, arm64_sequoia:     "0e028d24f8e0a5d7bf7f8167d81d6034458228dbe75fc17e1a1ed1e07390efa4"
-    sha256 cellar: :any, arm64_linux:       "424d67446e4fd2f0a7ae331ccdc8e002f93ca9f7c643e44995d1e6f3f282e798"
-    sha256 cellar: :any, x86_64_linux:      "6792fe5f842d493a0e86edeee2b865baa276299a9edeaa8fc1ddcbb4d132bf03"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/whisper.cpp-1.9.6"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "390dd785cad48c91f69bf026547dca496d548fe736f242f25ff809424aa77656"
   end
 
   depends_on "cmake" => :build

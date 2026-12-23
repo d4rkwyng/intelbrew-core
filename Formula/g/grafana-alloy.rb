@@ -12,12 +12,9 @@ class GrafanaAlloy < Formula
   end
 
   bottle do
-    manifest_sha256 "5dd0b85d493299952015338d7ecf756af196d4470094e78f4c1a6cbde8c56010"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f58ace34e9b892259b93067a6c0b9633bc1519154056148e8e512792c8d7cd65"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c804a5fc799b1884d61ec4d6e1a668e55373e542f42b6f034223e5e2a1f933e3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "99e2f91f41d8561c6b9b00440fe9a08405512bb3b077da26186f164633d9fd25"
-    sha256 cellar: :any,                 arm64_linux:       "a24324eb48ae25d569b56c8c7407349eabe570878cfc314b1d2acdd38ebbf830"
-    sha256 cellar: :any,                 x86_64_linux:      "e03531c472b8c299e753e138dfb60c342a0fe02160a749ac8030edb9e626b504"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/grafana-alloy-1.23.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6747ac2d45a504b0cf9261c8b461bc630468425053c966c1a891f46ffc2fe2ed"
   end
 
   depends_on "go" => :build

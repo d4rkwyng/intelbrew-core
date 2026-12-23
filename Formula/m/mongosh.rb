@@ -7,12 +7,9 @@ class Mongosh < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "653f02354341861edcbf7332f4bcdabe8002fa044dc00f00ac90d6d778f8ff10"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3b9d8e1ca981caf6eb888a9a5832274e6f86e1f16b695495678750690321cf0f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3b9d8e1ca981caf6eb888a9a5832274e6f86e1f16b695495678750690321cf0f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mongosh-2.14.4"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "ffb5a2873eecfe96f5c13cc7e7e770d09a528d10b8e0914b04c8e7ff88b759c1"
   end
 
   depends_on "node"

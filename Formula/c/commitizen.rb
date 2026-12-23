@@ -9,12 +9,9 @@ class Commitizen < Formula
   head "https://github.com/commitizen-tools/commitizen.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c66650d49ad44653046bb7c7f295de709943e00e2d6848d5423fe4c7be5bce48"
-    sha256 cellar: :any, arm64_golden_gate: "6d844014ed298a4183b840db3332a724cebb12fdd421ca95aa69179a3a7d836b"
-    sha256 cellar: :any, arm64_tahoe:       "be66297ced349887d30a2502e64790c05038754f1d62dffb5e052b361728000f"
-    sha256 cellar: :any, arm64_sequoia:     "2a90c654d7ac27561ae79ff772f842aa6bf85cb9db42e4eb42be148361e57f0e"
-    sha256 cellar: :any, arm64_linux:       "ef752bcb882c674cde7dd2a859be10fce2c304153159ec63146895450848d0ee"
-    sha256 cellar: :any, x86_64_linux:      "0c76aa36e12956fd8c5db76628ed98b6a6c2817e72e6ef78d491b6200d7d28ee"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.20.6"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "979f8f90e46efa8a6f1955de21ae8ac4a0ceffbfe5d05791b77f79dff9206122"
   end
 
   depends_on "rust" => :build

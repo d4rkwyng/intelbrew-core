@@ -13,8 +13,8 @@ class Nikto < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nikto-2.6.1_1"
-    rebuild 2
-    sha256 cellar: :any_skip_relocation, sonoma: "9aa856a76d754114cd6e8bf4d706c2429d2380cd09ffa49e61739413d4d9e6e5"
+    rebuild 3
+    sha256 cellar: :any_skip_relocation, sonoma: "da7cfdc961ee898e9009e918ac4353581f4e429e3cfb245daadb4ec3034d7ba8"
   end
 
   uses_from_macos "perl"

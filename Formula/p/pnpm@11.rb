@@ -14,12 +14,9 @@ class PnpmAT11 < Formula
   end
 
   bottle do
-    manifest_sha256 "59e590880c29255e913aaeb36b1c910f8d653f1c9eb2ecd2effe52db652494ed"
-    sha256 cellar: :any,                 arm64_golden_gate: "f7502379423f21e21f4502f64243f0227e5f6ac08b25396c856d13dd7381a6d9"
-    sha256 cellar: :any,                 arm64_tahoe:       "f7502379423f21e21f4502f64243f0227e5f6ac08b25396c856d13dd7381a6d9"
-    sha256 cellar: :any,                 arm64_sequoia:     "f7502379423f21e21f4502f64243f0227e5f6ac08b25396c856d13dd7381a6d9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "673352c5c6b6247573eb376cf430eeb2b70c713782ccb14c8654097c3f5259b5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "673352c5c6b6247573eb376cf430eeb2b70c713782ccb14c8654097c3f5259b5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pnpm@11-11.29.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "3a3bf95745e3ea54b78934d5ef472ce97baf3b444e8f5238ad1d268c7029c2e2"
   end
 
   keg_only :versioned_formula

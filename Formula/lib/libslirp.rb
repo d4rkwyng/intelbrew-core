@@ -1,8 +1,8 @@
 class Libslirp < Formula
   desc "General purpose TCP-IP emulator"
   homepage "https://gitlab.freedesktop.org/slirp/libslirp"
-  url "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz"
-  sha256 "8e6419aba575d9b35a188ae3c1f2c4ba5140469100823561122bd890e5b94bae"
+  url "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.9/libslirp-v4.9.9.tar.gz"
+  sha256 "687025a9920bbb2ac22359b7fba0a29f445d2707d40e3177b1c4609f5cadf2e3"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -12,8 +12,8 @@ class Libslirp < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libslirp-4.9.8"
-    sha256 cellar: :any, sonoma: "29faa3c932ef0dcbfc623ee8baa3122f88550ec84e3d42f9342475d9e4acac16"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libslirp-4.9.9"
+    sha256 cellar: :any, sonoma: "88c65726e85295f9759eb37b9e41235832d101d5051f58518c590967c2d3bbba"
   end
 
   depends_on "meson" => :build

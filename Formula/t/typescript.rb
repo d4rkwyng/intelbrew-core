@@ -12,12 +12,9 @@ class Typescript < Formula
   end
 
   bottle do
-    manifest_sha256 "2b2635a2b99b4f5fdadbe7f1c267f641d8005a11e2c8ef2f7dcaf5cd30797963"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "964fe53952a04ee3aac60d103c916a2b4a7950fb22df0a26cb32dba869ecc11a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "964fe53952a04ee3aac60d103c916a2b4a7950fb22df0a26cb32dba869ecc11a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "964fe53952a04ee3aac60d103c916a2b4a7950fb22df0a26cb32dba869ecc11a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "70579d35e03bc5b851e338aef8398257df7f99b1ad3791c99b730b20dff559a2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6a18fc102360e5188be0b2f2868b1321291d6b28b4050c2c03bbe3ed23689191"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/typescript-7.1.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "df0f65e9f195ceef55532c442b23a1b452291bb321f945449d474f0e19175b75"
   end
 
   depends_on "go" => :build

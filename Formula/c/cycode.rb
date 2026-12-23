@@ -9,12 +9,9 @@ class Cycode < Formula
   head "https://github.com/cycodehq/cycode-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4cd679eb1dbf39fa7b6fff8423e50059401b7f0e97c1869ebfce7fbaee3cd285"
-    sha256 cellar: :any, arm64_golden_gate: "f5d0cf82711e70b0a00adcdb1beb78b065a497b949472f60b45cb82ca5b6ac67"
-    sha256 cellar: :any, arm64_tahoe:       "aa2cfbdeab3539255b56ee74083faa8328243a4882d0cc358a45cdbe4ab91f25"
-    sha256 cellar: :any, arm64_sequoia:     "de9d895bb94fdb7337ee8fdac77fa6c0ee14054bc5f5f3aaf5b754d6cd3a142c"
-    sha256 cellar: :any, arm64_linux:       "c36053dd0921b1e5a36638cc0763716b908eb476ac0876d8e1888df359a69269"
-    sha256 cellar: :any, x86_64_linux:      "a08b969cf99586084c0b4d82c8fe3f9a5aa16d32749895d9fa8d14936e1312d1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cycode-3.29.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "45165a030b2d054ad397f136ea0e87a9dca70a427a4f933dcc0dbc22d3706258"
   end
 
   depends_on "certifi" => :no_linkage

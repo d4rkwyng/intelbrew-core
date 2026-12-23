@@ -1,8 +1,8 @@
 class Biome < Formula
   desc "Toolchain of the web"
   homepage "https://biomejs.dev/"
-  url "https://github.com/biomejs/biome/archive/refs/tags/@biomejs/biome@2.6.11.tar.gz"
-  sha256 "2d995b1295949c52e2de7dff7f7f0dc7e2d2300c8cd1457d59deb3b4456a193a"
+  url "https://github.com/biomejs/biome/archive/refs/tags/@biomejs/biome@2.6.12.tar.gz"
+  sha256 "cc09654435a55849d9852af815674501778fa4eb5616f464404ec70e6b537c1e"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/biomejs/biome.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Biome < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/biome-2.6.11"
-    sha256 cellar: :any_skip_relocation, sonoma: "bf809792bdfefaa17f39071a7356e9bf70010d9c03c65678eb169e91aa121dec"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/biome-2.6.12"
+    sha256 cellar: :any_skip_relocation, sonoma: "75137bcd98577dd4af237b248b389478e6b920f6800a84e794686dc87c2c0196"
   end
 
   depends_on "rust" => :build

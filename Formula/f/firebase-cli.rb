@@ -6,12 +6,9 @@ class FirebaseCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c1966ed535d29dac1bdee41320586f281763248c3f61a3971cc8d85749834a48"
-    sha256 cellar: :any, arm64_golden_gate: "2ffaad2ee20504bb94afec3ad7233334920d2079ad58774ec04fe530265ecc56"
-    sha256 cellar: :any, arm64_tahoe:       "2ffaad2ee20504bb94afec3ad7233334920d2079ad58774ec04fe530265ecc56"
-    sha256 cellar: :any, arm64_sequoia:     "e4c5daf9d44c27f6c36dc68a5dda3ca326c91edae6762e31653604f65b6364aa"
-    sha256 cellar: :any, arm64_linux:       "143d121100285a2617f6490c43aa48deec6722bbc1988ba9224ff318f9bc62a8"
-    sha256 cellar: :any, x86_64_linux:      "02dd00c3371e98d10a59e903fa90f132e27bf04e4d1d8bcf86d89a9861683192"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/firebase-cli-16.0.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c4a0df87c658bc36949dea5e9cb3da938c00df3c6bcb4db21bd75bf31b8f207b"
   end
 
   depends_on "node"

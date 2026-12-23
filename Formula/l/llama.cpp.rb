@@ -16,12 +16,9 @@ class LlamaCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "71fdf7b6b963f4d8afe28f1d17acd85d7539c1a7b0c8946fab81366b70d410df"
-    sha256 cellar: :any, arm64_golden_gate: "99f5074549c5cba199774e45a98534ef2e0382e171877e754e998d5ded320db2"
-    sha256 cellar: :any, arm64_tahoe:       "3be9bc82d27393b10e7486bd95ac32fd4f81a99e4dbb91c17ac7f26ba65b9684"
-    sha256 cellar: :any, arm64_sequoia:     "bf7370553a69a70bf0d550345177b322c2ca77f1253ac39513df37a509b2d095"
-    sha256 cellar: :any, arm64_linux:       "dd0468e2850b920bd280b959330dffee49561d71718e4d3d5a6806c1b0bd9627"
-    sha256 cellar: :any, x86_64_linux:      "a35caf1529cd1d12c06a39b9093b5af760946236b5d3d325ad9367184184eb79"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/llama.cpp-1.2.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "36aadb4e65c0f232acbbf09fde2fa0e2e756d9a46f5fece06f179f8f3fdd97fb"
   end
 
   depends_on "cmake" => [:build, :test]

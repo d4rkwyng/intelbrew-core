@@ -6,12 +6,9 @@ class QwenCode < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "e6763061bfbcae62af64117c1d0c1d266fe69ed5da007a25b29d2151f40c67f3"
-    sha256               arm64_golden_gate: "f1229526bbffa3cd71b7950090683b28bab979b54249ec44c3f09abe23c23bc9"
-    sha256               arm64_tahoe:       "f1229526bbffa3cd71b7950090683b28bab979b54249ec44c3f09abe23c23bc9"
-    sha256               arm64_sequoia:     "f1229526bbffa3cd71b7950090683b28bab979b54249ec44c3f09abe23c23bc9"
-    sha256 cellar: :any, arm64_linux:       "5aa3cafa338b4255684f74cabe8f71060af1e74f218802fe475b5aed0b82505a"
-    sha256 cellar: :any, x86_64_linux:      "84184af1bbd76a5e3c3e4af4f8280021e5ad8c37c3e91f9706562084a76ba24b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qwen-code-0.30.9"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "65db23fe01ef726dd8018742a0e1f91b60ff76072309ed28a7c1b4519b223952"
   end
 
   depends_on "node"

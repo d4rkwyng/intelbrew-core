@@ -8,12 +8,9 @@ class Verdict < Formula
   head "https://github.com/sandialabs/verdict.git", branch: "master"
 
   bottle do
-    manifest_sha256 "52e9f825e858fe4e85ddb02075d813d07752ea30281d5f141155942d822c9582"
-    sha256 cellar: :any, arm64_golden_gate: "35dad742642b6a22b28beb8b6156e2016cdb4acea899f1f1b6104f7d7212e7ae"
-    sha256 cellar: :any, arm64_tahoe:       "5596a8cf780e7705d7be4f19bdd46e060a2ebaeea6ee6622b95274df9b107528"
-    sha256 cellar: :any, arm64_sequoia:     "2f44e1b14ce7360b4e1d4c81ac0dc63b7465aba1281b40ddd0052ca2b2189079"
-    sha256 cellar: :any, arm64_linux:       "17f7d29099e5641747c227962bcc34c9496ceebc804577e7c1d2f6d15c994410"
-    sha256 cellar: :any, x86_64_linux:      "7c5924db03993c340bee0e0eb2a8187206c750c7138c9a2fba83446ef4a5b307"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/verdict-1.4.5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "95c1b40bf3105d5505c9f168cf6174fd9ad4f59387ccbe3534a43969631185ae"
   end
 
   depends_on "cmake" => :build

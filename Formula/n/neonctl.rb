@@ -6,12 +6,9 @@ class Neonctl < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "eb833d4ee7e45ca0767767ef40ad7b6e688efe48c29394a6402482c3ae12911b"
-    sha256 cellar: :any,                 arm64_golden_gate: "2b24bbe60aae6be2aaf1cbd2e1d491aa3851453d3bf67d13db2227d558499a51"
-    sha256 cellar: :any,                 arm64_tahoe:       "2b24bbe60aae6be2aaf1cbd2e1d491aa3851453d3bf67d13db2227d558499a51"
-    sha256 cellar: :any,                 arm64_sequoia:     "2b24bbe60aae6be2aaf1cbd2e1d491aa3851453d3bf67d13db2227d558499a51"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b498ef2400e36fa5ea6d615ed0fe5b305d3f80a1b2694d291886056c4cf0d91b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "5d7e640f3fb71545dcb3c0206a7f720e2a36fff942c030621c1efab824fd59bb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neonctl-9.22.5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "54ad36ffe007e3be3bed1002f953616bd9fab132412f41af51ecb260204e405d"
   end
 
   depends_on "esbuild" # replaces the bundled copy

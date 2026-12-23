@@ -1,14 +1,14 @@
 class AwsCIo < Formula
   desc "Event driven framework for implementing application protocols"
   homepage "https://github.com/awslabs/aws-c-io"
-  url "https://github.com/awslabs/aws-c-io/archive/refs/tags/v1.1.4.tar.gz"
-  sha256 "61940296eab29fdfc2b3d8c8c53f78ae7fed238cc7182588964427b62adfe22f"
+  url "https://github.com/awslabs/aws-c-io/archive/refs/tags/v1.1.5.tar.gz"
+  sha256 "011fbb286f96a1fa937ca98173a7680b5156e87856c8a9dcbba5169f6f93757a"
   license "Apache-2.0"
   compatibility_version 3
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-c-io-1.1.4"
-    sha256 cellar: :any, sonoma: "8936413dbfa1e56a9ff25f7d10fae96c2d357a7ddb214732228b4451626d83e8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-c-io-1.1.5"
+    sha256 cellar: :any, sonoma: "6ca13258efd70e63ff539e21b88661e5aaeb4bedcdbab7c7bb152f41a92a9842"
   end
 
   depends_on "cmake" => :build

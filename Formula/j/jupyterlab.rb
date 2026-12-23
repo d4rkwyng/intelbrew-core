@@ -12,12 +12,9 @@ class Jupyterlab < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "e1f157e1cc9bcd72c5c6980ea557bd92c653adba0792dfb162effc8aede0649f"
-    sha256 cellar: :any, arm64_golden_gate: "2bf8532e651098cab60c541442382c12d476e74132715d4941a17a0829d094a9"
-    sha256 cellar: :any, arm64_tahoe:       "3bf2baa4431a0061ac6e033d1e4377305cd435688f7ae163024d3bc9193fb51b"
-    sha256 cellar: :any, arm64_sequoia:     "d775aa18717dbaff712d7a26d450b7fe994c220f269ffc3e011c5d5bb4ead6d9"
-    sha256 cellar: :any, arm64_linux:       "dff5b9b4140f155a5e295b4cf1eb8d583ee645dde14d62d81a51561242804448"
-    sha256 cellar: :any, x86_64_linux:      "e596c32dc986200427f3c12bc74771ab1f1e3cbd457bceb27b6d4fe52b6db885"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jupyterlab-4.7.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "de3673a197ae98b82d4838f306ccf4ce5067dba3ca863e185b100b5dc0a2aad7"
   end
 
   depends_on "autoconf" => :build # for turbohtml

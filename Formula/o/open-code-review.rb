@@ -7,12 +7,9 @@ class OpenCodeReview < Formula
   head "https://github.com/alibaba/open-code-review.git", branch: "main"
 
   bottle do
-    manifest_sha256 "98a37ec77f382ee3bcbfba0282336b4bfe2252a82c2ce48c2e72645ed67d1591"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c2d033cba265033bf6db6672c0f59ce231ee614734e872d4258969d5bd7b7f09"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c2d033cba265033bf6db6672c0f59ce231ee614734e872d4258969d5bd7b7f09"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c2d033cba265033bf6db6672c0f59ce231ee614734e872d4258969d5bd7b7f09"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c4762c662207084d99ce4f7d935877dda33ae6aeacccda1b3b8118130b31cf09"
-    sha256 cellar: :any,                 x86_64_linux:      "78c44af05a9ee12d5c1dd111b7986a8654a8cc570a8f4d323a118e88860fb5af"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/open-code-review-1.15.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "4b733af49f42dba215f204bab2b07cef55d99e97812c7a039b9cfc00639a3e0c"
   end
 
   depends_on "go" => :build
