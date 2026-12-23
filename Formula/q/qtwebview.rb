@@ -16,12 +16,9 @@ class Qtwebview < Formula
   end
 
   bottle do
-    manifest_sha256 "d3e4a373c3b654cacaa72ddf6fd09f70f39756976f8f8d59ea57642d6f61e572"
-    sha256 cellar: :any, arm64_golden_gate: "abe3de94afe97a43327ff5f464b656438cfa83ce0469be3c8c036f1f029b0e58"
-    sha256 cellar: :any, arm64_tahoe:       "2e970d2e5a47ed3dfb5fb453ace980b83f0668abea31ec0f24740a4c329a2373"
-    sha256 cellar: :any, arm64_sequoia:     "23efc7d576d910fb1fd064f53f383b174039f9be850ea3bb26f1da1ac82542c9"
-    sha256 cellar: :any, arm64_linux:       "969b606b2e27009400018febd81b2c968f17f362bc40458f19439b8c743a9e8c"
-    sha256 cellar: :any, x86_64_linux:      "a0f8cbb43b00fd572163a3902908b4191feaf922594dde0c9ac23e33786fbe0a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtwebview-6.12.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "cc99e5b6ed8f6aa7c320f484161d5b51eb71f6ebbdfb1a2f4e9746a8e6817d92"
   end
 
   depends_on "cmake" => :build

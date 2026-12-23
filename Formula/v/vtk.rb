@@ -13,12 +13,9 @@ class Vtk < Formula
   end
 
   bottle do
-    manifest_sha256 "72a6c3f7da7ca24334874a1dc84bc54d673e97114c7c0eacb2a9a79512fb0e92"
-    sha256 cellar: :any, arm64_golden_gate: "cbb96f14a1c3cc8f374c8b9d8fad9f17bc30a85351676fc2ed792184e7b998af"
-    sha256 cellar: :any, arm64_tahoe:       "0bd7525d23ead34293100ddd7edf4b41158f37de468833c267b6cd0881bde83a"
-    sha256 cellar: :any, arm64_sequoia:     "6b713a715dc6f8e636821e58b6e4e24cd7ef4d6e3cb1e96c9db545308ae658fe"
-    sha256 cellar: :any, arm64_linux:       "ed10d32af5a592052b15cb44a1e887bc95b0a61c7a6b3d226bee858b8595f58e"
-    sha256 cellar: :any, x86_64_linux:      "e7e0d944496643b57c5de114f2f549e495e79cec521c6c2de2c5f2db7254678f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vtk-9.7.3"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "cdc2189da6ac2d3a49018a95a35ed27b61f9611046cd77dad241c7fcb841456a"
   end
 
   depends_on "cmake" => [:build, :test]

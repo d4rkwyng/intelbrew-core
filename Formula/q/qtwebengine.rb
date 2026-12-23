@@ -35,12 +35,9 @@ class Qtwebengine < Formula
   end
 
   bottle do
-    manifest_sha256 "e10426264fa7d1f40d1c0369efe0df515e4aa6d566234409fda6dbaac87e9874"
-    sha256 cellar: :any, arm64_golden_gate: "37a61b325bc6e5fa1e9c9773520154b8070b328e395f14b4654df6f9388a9dac"
-    sha256 cellar: :any, arm64_tahoe:       "7abd587c217e417ebfb71f9f8fe6cb19e6222eae05b8e3b5a988ce6f1ff0820f"
-    sha256 cellar: :any, arm64_sequoia:     "cc5384e1eaa3d61a654eb6b11272af0a02f2a10ee5f2dbc3668311dac799fa67"
-    sha256 cellar: :any, arm64_linux:       "087a79cacf40f1844968dfcfcef4816fd3d7a10dd3dccb6c1e6c3fcaf5e8d966"
-    sha256 cellar: :any, x86_64_linux:      "23839d606fb860f1214b55fbeb2e0fde961d1d3eeb8cb893dd2365306150e44e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtwebengine-6.140.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "38713be97492b11b7d60ea208ab892dc66013ed1d9cc92217698baddb56c7fcd"
   end
 
   depends_on "cmake" => [:build, :test]

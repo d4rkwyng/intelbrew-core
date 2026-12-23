@@ -30,12 +30,9 @@ class Opencv < Formula
   end
 
   bottle do
-    manifest_sha256 "69b95d2f405c7c72ce3cef2266953649f09b7f2bb4089916bb3bd538cddff81b"
-    sha256 arm64_golden_gate: "ab8f68f111aa41be9bcda6306989dcbf6989cd923d824cb0f4bb2bb7808a2bbc"
-    sha256 arm64_tahoe:       "a0355085ecdb61bf21f0369cbf0ce871a0769eced8d11f6b1e30ff23ce4c2d6c"
-    sha256 arm64_sequoia:     "44a7e1e1a06832690433d29f0506f42c4629ccbc3610ae9b0335f4f4c997594e"
-    sha256 arm64_linux:       "be2a40dbdb987cd89cbdcec538c263c1bc81e411653cba6ca0c61193b84d7ab3"
-    sha256 x86_64_linux:      "5ff391d9ee93b99328edd39d8c20a11ff6b004fca7c79c465200e999e9c98505"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opencv-5.1.0_5"
+    rebuild 1
+    sha256 sonoma: "cda4a73935e4ac0b32e4e28cce6e4e11e798e2f4b5624c11c839f067acba33d2"
   end
 
   head do

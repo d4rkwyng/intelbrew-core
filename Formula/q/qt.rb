@@ -18,12 +18,9 @@ class Qt < Formula
   end
 
   bottle do
-    manifest_sha256 "97b921f221104cbb0e6aec8b142c32c8a549176d6cef994673fc1ac44a135d5b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "08299eef289fb36ab8ac122c71601002920ca8f8a58223765eaaad51a80f6d16"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "08299eef289fb36ab8ac122c71601002920ca8f8a58223765eaaad51a80f6d16"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "08299eef289fb36ab8ac122c71601002920ca8f8a58223765eaaad51a80f6d16"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d8494611427f6599ffc203efa5c420ef57cbe0a8ffa46e01dfd7162c021beb23"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d8494611427f6599ffc203efa5c420ef57cbe0a8ffa46e01dfd7162c021beb23"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qt-6.12.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "93041baac7cc64ccddfa05be8de5079573ae912218479ba5e3507d468346066c"
   end
 
   depends_on "cmake" => :test

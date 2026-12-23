@@ -7,12 +7,9 @@ class Pyqt < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "7a0ffbc3b267fd4726206b6decffe0c7ba65579552644fa48b3e5695972d6203"
-    sha256 cellar: :any, arm64_golden_gate: "9e626cf5fd9cad2410d58867c679f8d6a204cf748aaaf8a58dec3a65eb36de4b"
-    sha256 cellar: :any, arm64_tahoe:       "5319ef47c9648093c3bc5fad8cc0653372ea497398ca8d6bedc58ea7ae0cf33a"
-    sha256 cellar: :any, arm64_sequoia:     "52f037779e20e84df0e76fc892803fdd3aebb5b1ff72955fbf7defd21a227bbe"
-    sha256 cellar: :any, arm64_linux:       "1c0b210e9d8cc58410a1a3daaa1e69ce9398c62a8fa899db7b6b989120c050cb"
-    sha256 cellar: :any, x86_64_linux:      "80bfa784c83d57b4945418bf7edaaced9b1f647585718ec209192fef11c42ddc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pyqt-6.12.2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c7b916213c2dd9ddb9f6ff35175d10e1371f836f2bd3ad9f5b2b6efe7f460d6c"
   end
 
   depends_on "pyqt-builder" => :build
