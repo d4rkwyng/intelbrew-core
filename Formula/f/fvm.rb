@@ -1,13 +1,13 @@
 class Fvm < Formula
   desc "Manage Flutter SDK versions per project"
   homepage "https://fvm.app"
-  url "https://github.com/leoafarias/fvm/archive/refs/tags/4.3.3.tar.gz"
-  sha256 "1329a9920ed1fefebf36d5a3ff4d1de2ebf26b7021c6dec2ba455a8f7c55a57d"
+  url "https://github.com/leoafarias/fvm/archive/refs/tags/4.4.0.tar.gz"
+  sha256 "979d9267fc83abe5417f96707af81c13193db44b4b84596d5ee347e846ebf421"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fvm-4.3.3"
-    sha256 cellar: :any, sonoma: "ff4f13cc6b1d45eff071d6205b7d79e5fb3d668d9a2b888d28d66d06fd293730"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fvm-4.4.0"
+    sha256 cellar: :any, sonoma: "03ef0749efa2d319b749274aa9f048bc04f032abfa3ef17389f5338782451750"
   end
 
   depends_on "dart-sdk" => :build

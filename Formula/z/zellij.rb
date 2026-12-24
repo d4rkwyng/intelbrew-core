@@ -1,14 +1,14 @@
 class Zellij < Formula
   desc "Pluggable terminal workspace, with terminal multiplexer as the base feature"
   homepage "https://zellij.dev"
-  url "https://github.com/zellij-org/zellij/archive/refs/tags/v0.46.1.tar.gz"
-  sha256 "f512621f3f54970ba46fc736e0f6581a438db9da1e5c3a8b69b314296f938a80"
+  url "https://github.com/zellij-org/zellij/archive/refs/tags/v0.46.2.tar.gz"
+  sha256 "ddaa85dd6c8e773a1486ab27de85e3b9b87e7f2a068b8e9a9e06d38ee005cd85"
   license "MIT"
   head "https://github.com/zellij-org/zellij.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zellij-0.46.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "fa72917efbbcc02c96aee784d5614ea2d1c40f30a4faf831c6d40c58fd006576"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zellij-0.46.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "5e9e0947d0d3b2fa279a71ae2adaafdd116e241f436d1e0097ba805c0c4d7f21"
   end
 
   depends_on "rust" => :build

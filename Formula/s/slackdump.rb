@@ -7,12 +7,9 @@ class Slackdump < Formula
   head "https://github.com/rusq/slackdump.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bb354a6626b2302e4e37218edf27ae0e461e50ede363d3042af067a56b06ce0f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "034d538117d39c042cade1b8f638fdf54d901e9918490315b2883c047533aa59"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "034d538117d39c042cade1b8f638fdf54d901e9918490315b2883c047533aa59"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "034d538117d39c042cade1b8f638fdf54d901e9918490315b2883c047533aa59"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ea84f7dca0c23596d658cc433ce19ff65cac95fe6529157500a42fc30bdff545"
-    sha256 cellar: :any,                 x86_64_linux:      "be4018e0db34772b59df182ef1604eeff35ef908fd12def673123f2df964926c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/slackdump-4.6.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "e783bef7e220da551388146821d95dfeadfd792883aceeeebcb94107cae8ddff"
   end
 
   depends_on "go" => :build

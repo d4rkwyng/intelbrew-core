@@ -1,8 +1,8 @@
 class AliyunCli < Formula
   desc "Universal Command-Line Interface for Alibaba Cloud"
   homepage "https://github.com/aliyun/aliyun-cli"
-  url "https://github.com/aliyun/aliyun-cli/archive/refs/tags/v3.7.2.tar.gz"
-  sha256 "d5fc673e9e6288139da38aae803bd409c96fb7b7dd1820fda2436212e1a5f0f9"
+  url "https://github.com/aliyun/aliyun-cli/archive/refs/tags/v3.7.4.tar.gz"
+  sha256 "06eb8ff9a5b94c576eca29c268cab1f79eec0622b6cd8ccf8653192a644144dc"
   license "Apache-2.0"
   head "https://github.com/aliyun/aliyun-cli.git", branch: "master"
 
@@ -12,16 +12,16 @@ class AliyunCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aliyun-cli-3.7.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "e9435920efe7b3f0959522fd9073c55d854b4fd773a2f53096b925a43e836888"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aliyun-cli-3.7.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "a79aebd333e8b70dbc16ac1b61b715de66ee8f84fe0c49e1921588ae82dad5b7"
   end
 
   depends_on "go" => :build
 
   resource "aliyun-openapi-meta" do
-    url "https://github.com/aliyun/aliyun-openapi-meta/archive/94df71d0eac14f54c76d9355f234c7fbb93b11ac.tar.gz"
-    version "94df71d0eac14f54c76d9355f234c7fbb93b11ac"
-    sha256 "2d3bf4dadf9f1b03c2ae44c94ada8907efbd8a6f9229fdb3644361b7f3c8a733"
+    url "https://github.com/aliyun/aliyun-openapi-meta/archive/cf2b21f163f5f8feb594c65167bc70997b0e438e.tar.gz"
+    version "cf2b21f163f5f8feb594c65167bc70997b0e438e"
+    sha256 "b837ebe5bd482cc53969d97b4c7ca001e703d7a44f79386ac604c86565a932dd"
 
     livecheck do
       url "https://api.github.com/repos/aliyun/aliyun-cli/contents/aliyun-openapi-meta?ref=v#{LATEST_VERSION}"

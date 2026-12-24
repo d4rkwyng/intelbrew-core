@@ -9,12 +9,9 @@ class Pgcli < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "c3ccfc43c51e2f17fcca08434c1dcf4aca8c231183894159c1445afcf3798040"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d4a9756e2f3f17db1d071b92274cb0dca6809676c3666f3b5c0260a68405d08f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2e25df516b7a2bbad229d4e18e78c06cd91c1446f8dd53677254f1fc5770554f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "471c18ee48cdf22e3e2c44d1ff0b93e5df789204db3b61e3c923cf60d5e0374d"
-    sha256 cellar: :any,                 arm64_linux:       "57a70e6f28256cf7e22ffb969a0289651e25332010ecb5f98e71572e96c65a3a"
-    sha256 cellar: :any,                 x86_64_linux:      "a356ac578c5277190fdc88db4eb0a56f6962a93f9b4153ad81b77017368e54fd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pgcli-4.7.1_1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "f1789b24e45e83ae45ed81366ab449da2cd22f23595dc32dcd4183fa9d9a1b0f"
   end
 
   depends_on "libpq"

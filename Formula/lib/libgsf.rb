@@ -1,15 +1,14 @@
 class Libgsf < Formula
   desc "I/O abstraction library for dealing with structured file formats"
   homepage "https://gitlab.gnome.org/GNOME/libgsf"
-  url "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.61.tar.xz"
-  sha256 "59698b8fdf3db2dae03bb492826168dd9073ff762ccc11e980306aabe97087aa"
+  url "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.62.tar.xz"
+  sha256 "2d6fa7887b7081e0391af6532c23c9cbb6d4ab10ee8bfe7f7ee503668dcc6de5"
   license "LGPL-2.1-only"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgsf-1.14.61"
-    rebuild 1
-    sha256 sonoma: "cfaaede4fef95c8a109117963b271ddd22b598fbed49547855caa3c50c9d8ef8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgsf-1.14.62"
+    sha256 sonoma: "08427861e20f1f79cbf2086b3b08ed23cdf294ca602aa9525a7095cb30b4d3d3"
   end
 
   head do

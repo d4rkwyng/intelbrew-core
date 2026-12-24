@@ -1,10 +1,9 @@
 class Postgis < Formula
   desc "Adds support for geographic objects to PostgreSQL"
   homepage "https://postgis.net/"
-  url "https://download.osgeo.org/postgis/source/postgis-3.7.0.tar.gz"
-  sha256 "832bbf50f2b6f57fab053bc9676b3bfe641e5bf966cdcb28c7926f8d4b3c5e04"
+  url "https://download.osgeo.org/postgis/source/postgis-3.7.1.tar.gz"
+  sha256 "2ea6a877939b9c9dcaad640d588f47e3e691b65df2159bfea55d5c910a213aad"
   license "GPL-2.0-or-later"
-  revision 1
   compatibility_version 2
 
   livecheck do
@@ -13,9 +12,8 @@ class Postgis < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgis-3.7.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "ba99ea590a71b059b98953962036b57bddcbdb9b283115504b4030c5653fefa3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgis-3.7.1"
+    sha256 cellar: :any, sonoma: "5e19145a6626702d8fcebb414a63c51c43cbe448db2773946c54e985a2194e10"
   end
 
   head do

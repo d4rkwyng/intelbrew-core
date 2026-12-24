@@ -1,15 +1,14 @@
 class GitPkgs < Formula
   desc "Track package dependencies across git history"
   homepage "https://git-pkgs.dev"
-  url "https://github.com/git-pkgs/git-pkgs/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "baed53b93bd3bfe4bf97cfcde5ecce4bec841825eea8e4030b51ef543c2a09ef"
+  url "https://github.com/git-pkgs/git-pkgs/archive/refs/tags/v0.23.0.tar.gz"
+  sha256 "8923eec50386eaa6e02a7ea8a3efa3bd5e4bc99501b3938ecfc2bdd9ae38d738"
   license "MIT"
   head "https://github.com/git-pkgs/git-pkgs.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-pkgs-0.22.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "0edb109aacdc803e74cc2bcc020c29766ed8bbf3a2aa0a45b73d310b2e047de4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-pkgs-0.23.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "7af2ea7bf5e27507bfcbf87dc78cdd9cf11a30115fd1be4e43a0311a02636c6d"
   end
 
   depends_on "go" => :build

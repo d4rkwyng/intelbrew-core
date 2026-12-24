@@ -8,7 +8,8 @@ class Render < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/render-2.46.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "c02040cf18f0535e5c11e96f3dd6a955cbcad048b51c1e4f264756199468f263"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "85992cd61701358a1bb535e58ad9fe998a4a328a3fa5a8a84f28c7162e430b43"
   end
 
   depends_on "go" => :build
@@ -22,6 +23,7 @@ class Render < Formula
   def install
     ldflags = %W[-X github.com/render-oss/cli/pkg/cfg.Version=#{version}]
     system "go", "build", *std_go_args(ldflags:)
+    generate_completions_from_executable(bin/"render", shell_parameter_format: :cobra)
   end
 
   test do
