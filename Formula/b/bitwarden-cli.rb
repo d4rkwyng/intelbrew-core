@@ -12,9 +12,12 @@ class BitwardenCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/bitwarden-cli-2026.11.2"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "4fe42e99df902ecce458d9a47453ddaa5fd9f56cbf3c9537ec3be0cd3b7a8a0b"
+    manifest_sha256 "46c7e6224a81de2ff1c39ea8d846d9bb517bf3fd5a69080a780c2689ef033f0a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "56a3e5a5e43a1f4a38e7ebef4f0ae609cf8d02b83daaf53ab799bdc5cdada711"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "56a3e5a5e43a1f4a38e7ebef4f0ae609cf8d02b83daaf53ab799bdc5cdada711"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b1e370507b26cabd2a55a7e2ab9f8f43a426e8eb6087b538a23c86f6cf83678"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "56a3e5a5e43a1f4a38e7ebef4f0ae609cf8d02b83daaf53ab799bdc5cdada711"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "56a3e5a5e43a1f4a38e7ebef4f0ae609cf8d02b83daaf53ab799bdc5cdada711"
   end
 
   depends_on "node"
