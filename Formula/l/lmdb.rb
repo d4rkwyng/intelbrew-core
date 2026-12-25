@@ -1,8 +1,9 @@
 class Lmdb < Formula
   desc "Lightning memory-mapped database: key-value data store"
   homepage "https://www.symas.com/lmdb.php"
-  url "https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.3/openldap-LMDB_1.0.3.tar.bz2"
-  sha256 "015f482ba647e926fbddc9cea49ed59281229c12896cd18675484c36712b98bd"
+  url "https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.4/openldap-LMDB_1.0.4.tar.bz2"
+  mirror "https://ftp2.osuosl.org/pub/blfs/conglomeration/LMDB/openldap-LMDB_1.0.4.tar.bz2"
+  sha256 "844c2417d258d4a525fa8072631e597366d819427d4f4a3ba949cba0b908fc3e"
   license "OLDAP-2.8"
   version_scheme 1
   compatibility_version 1
@@ -14,12 +15,13 @@ class Lmdb < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lmdb-1.0.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1a6d581bc8d884aaef603d88cfd125a5d571e2db7bd3f9a056655271afed9115"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lmdb-1.0.4"
+    sha256 cellar: :any, sonoma: "b386c0b2549bf5275e933c38af840395f5b96b48a9a593f271634675b7659875"
   end
 
   depends_on "pkgconf" => :test
+
+  deny_network_access!
 
   def install
     cd "libraries/liblmdb" do
