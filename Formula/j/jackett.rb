@@ -7,8 +7,12 @@ class Jackett < Formula
   head "https://github.com/Jackett/Jackett.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jackett-0.25.267"
-    sha256 cellar: :any, sonoma: "465bef60c0d1a1ea9ec8a00bb49b9ec18b1e9b174419299cba85adcacf97d188"
+    manifest_sha256 "eb4e373e548ce16ca28d2ff22c46daa35af97055aa555bc00a4ce0ccf23c21b4"
+    sha256 cellar: :any, arm64_golden_gate: "a52a38bc591a5dd7cac3dc3d215f7dcaaa842c0380f60a0566fd330f7c10330c"
+    sha256 cellar: :any, arm64_tahoe:       "5e75ca5979a128d90771ea144e682be7ce5d0be2b93d7375a3941859cc97ce86"
+    sha256 cellar: :any, arm64_sequoia:     "faaad8b780b04dc26e1473a18889591a63f961f1ce08d761699f7d68d3a0bb24"
+    sha256 cellar: :any, arm64_linux:       "25383cbf83b951006ab79b18fb49d7b3b6a523727053948a19e90b8091d3afa1"
+    sha256 cellar: :any, x86_64_linux:      "98b1fcee07289f6b54dd4649b8504ab5f62e23366e3db19bad156ff9a732dd4c"
   end
 
   depends_on "dotnet@10"
