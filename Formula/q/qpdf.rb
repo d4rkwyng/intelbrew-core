@@ -8,7 +8,8 @@ class Qpdf < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qpdf-12.4.4"
-    sha256 cellar: :any, sonoma: "b8d0ece42d148e1fcffb886c256f60589cbdd24ac87793c35d927ef3ac930d13"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "d612d3a9ce677d5056786913b7476f4ab5cb092c56a191bf4756633bad65580f"
   end
 
   depends_on "cmake" => :build

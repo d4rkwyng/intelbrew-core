@@ -26,7 +26,8 @@ class MariadbConnectorC < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mariadb-connector-c-3.4.12"
-    sha256 sonoma: "78560bf7b76b17f488e22db37c07d1f6ffe50c1359e11716e8d57a134baffe0e"
+    rebuild 1
+    sha256 sonoma: "609117f23c4e3a27326b48e50155a63fc2bb811888eace200041b3129cbbbe8b"
   end
 
   keg_only "it conflicts with mariadb"

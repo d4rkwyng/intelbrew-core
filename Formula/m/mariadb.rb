@@ -19,8 +19,8 @@ class Mariadb < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mariadb-13.1.2_1"
-    rebuild 1
-    sha256 sonoma: "853c9293d2f264e4c6832d676de5c8809dfbc1dd63a030984e3e5fb50a21a8dc"
+    rebuild 2
+    sha256 sonoma: "7a66c2ddc6e0b81da81992e9f50818e32009990dc36bc8680303025c96fec6e5"
   end
 
   depends_on "bison" => :build

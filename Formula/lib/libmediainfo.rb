@@ -14,8 +14,8 @@ class Libmediainfo < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libmediainfo-26.12"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "6713dfb8f9d845c96d91f57977f285fa062ad49f97e257dee16ff8ae29d27cba"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "55780585c238a4f1dd42b0f7522c5f26f4851de1f6da09c450f9aee18b18a57f"
   end
 
   depends_on "cmake" => :build

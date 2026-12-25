@@ -17,8 +17,8 @@ class Assimp < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/assimp-6.0.6"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "5b1c149d9fec89186d09e8424e62a50a70ccf11b0cb8ca4e59052fcec2c8db11"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "daf1dbef4b8a365282e6b2f3e49ede857869236ca5e75164faff03a641b93973"
   end
 
   depends_on "cmake" => :build

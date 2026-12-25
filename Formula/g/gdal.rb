@@ -13,8 +13,8 @@ class Gdal < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gdal-3.13.4"
-    rebuild 1
-    sha256 sonoma: "41b09d57042420808df77cc04cc538c26029c3ff40556dba3eee60a050a0bb59"
+    rebuild 2
+    sha256 sonoma: "f424f9e8600458398ae897be9b45ac869aed06a078d6b2c30b4d4c893314d752"
   end
 
   head do

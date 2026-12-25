@@ -9,7 +9,8 @@ class Folly < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/folly-2026.12.14.00"
-    sha256 cellar: :any, sonoma: "50c28d3ef576d93ce6e2bf5574f3df486b00e296ac387e538a7ad712debc10c1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "cbf6576479f2a5e5eda51753a906d48a78d37e5ee60f6adf25f3236812683457"
   end
 
   depends_on "cmake" => :build
@@ -36,6 +37,13 @@ class Folly < Formula
   deny_network_access!
 
   def install
+    # Intelbrew: Apple clang 16 rejects `Policy = {}` as a non-type template default ("expected expression"),
+    # which breaks every dependent that includes folly/synchronization/Seq.h (fb303, edencommon, watchman).
+    # audit_result: false so a release that already has the fix still builds.
+    inreplace "folly/synchronization/Seq.h",
+              "seq_count_policy Policy = {}", "seq_count_policy Policy = seq_count_policy{}",
+              audit_result: false
+
     args = %w[
       -DFOLLY_USE_JEMALLOC=OFF
     ]

@@ -14,7 +14,8 @@ class Libgit2 < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libgit2-1.9.8"
-    sha256 cellar: :any, sonoma: "496cd47be0e710ca78060f4fdeb5f12595e85877d7cc629d01f1e5ab2f9ae20f"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "65233fee8ec021c6ae50cfa2b5fb5acb572a5926fdfec2c9f92b361cde6f87b0"
   end
 
   depends_on "cmake" => :build
