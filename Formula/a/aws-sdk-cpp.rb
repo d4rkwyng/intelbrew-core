@@ -1,8 +1,8 @@
 class AwsSdkCpp < Formula
   desc "AWS SDK for C++"
   homepage "https://github.com/aws/aws-sdk-cpp"
-  url "https://github.com/aws/aws-sdk-cpp/archive/refs/tags/1.11.956.tar.gz"
-  sha256 "d66ed3ddc76d7a9f4848714d83bdab0d1ff0fdc783749180ec67cc8247aff81a"
+  url "https://github.com/aws/aws-sdk-cpp/archive/refs/tags/1.11.957.tar.gz"
+  sha256 "4a23dad4f36572c049d9ade44c26f58e137df01a005f7f4ec93fa0a7c504627c"
   license "Apache-2.0"
   compatibility_version 3
   head "https://github.com/aws/aws-sdk-cpp.git", branch: "main"
@@ -12,8 +12,8 @@ class AwsSdkCpp < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-sdk-cpp-1.11.956"
-    sha256 cellar: :any, sonoma: "98507eb86f84f1f47179776366f5ca8f7332507d9aaa758992f2db2f2b0970c4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-sdk-cpp-1.11.957"
+    sha256 cellar: :any, sonoma: "1381de97c14cd8700554f09b76d655249bdd3b2d1059c62f68ffcb57fd2366c1"
   end
 
   depends_on "cmake" => :build

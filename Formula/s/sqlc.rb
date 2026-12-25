@@ -7,12 +7,9 @@ class Sqlc < Formula
   head "https://github.com/sqlc-dev/sqlc.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bcfbfbff70d206df757e3a50eb86fb2257c627c7c315984d68ecbca5c6656452"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e18ffcd348c5712568442091392a0aaf5030231f1a3e21eb1d27f7bc06e1e164"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e18ffcd348c5712568442091392a0aaf5030231f1a3e21eb1d27f7bc06e1e164"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e18ffcd348c5712568442091392a0aaf5030231f1a3e21eb1d27f7bc06e1e164"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "20399e338c49391724f51dfa634160592ab1ca1c2963d41e33b4a0e22fec981d"
-    sha256 cellar: :any,                 x86_64_linux:      "cb22465586db3ca0438b6827feaeed5caf92a43bc39868fd811a69d147d6d39d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sqlc-1.32.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "b4eebda8d071560898ead1c533887119f8c25bf010b909cd794b6dfc67e57fef"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,14 @@
 class LimaAdditionalGuestagents < Formula
   desc "Additional guest agents for Lima"
   homepage "https://lima-vm.io/"
-  url "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.1.tar.gz"
-  sha256 "5749c82356f6e6daedd1490b56ec74351df724789ba81c80eaee5b2e0e96bb99"
+  url "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.2.tar.gz"
+  sha256 "cf526bf8ae3d2afbbdbfe919ac60f0bdefff4b865de193ab2ccccb3a8be4ca14"
   license "Apache-2.0"
   head "https://github.com/lima-vm/lima.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lima-additional-guestagents-2.3.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "19377942b6e94e04f19ebd3bc43f419e6eca095ef6e701fb01702ed474df1dc6"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lima-additional-guestagents-2.3.2"
+    sha256 cellar: :any_skip_relocation, sonoma: "9316b1adda9fd6ef8867b445158f9e68192d93f468e641bb591f51a3bc92ce85"
   end
 
   depends_on "go" => :build

@@ -1,22 +1,21 @@
 class TodoistCli < Formula
   desc "Official command-line interface for Todoist"
   homepage "https://github.com/todoist/todoist-cli"
-  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.0.3.tgz"
-  sha256 "6c42d6b185d3810b8d4d79140938761865e1dea458e4ab65698feff553e831fb"
+  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.1.0.tgz"
+  sha256 "d8252c54db7b3d25a8401992a8c3de354628da8cec93ffe644974086138254cf"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/todoist-cli-8.0.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "edb2df585aa931bfc4ccd13a3a899a3e1484ceb2dfabed0804c55ce31f861cb1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/todoist-cli-8.1.0"
+    sha256 cellar: :any, sonoma: "a59cdfed417070e261ecc38e9abacc6c0dd862b7add77e2a12db732525bf069e"
   end
 
   depends_on "rust" => :build
   depends_on "node"
 
   resource "keyring" do
-    url "https://github.com/Brooooooklyn/keyring-node/archive/refs/tags/v2.1.2.tar.gz"
-    sha256 "b461a450df324a73219c6352186b95e4501b3f9099b876b023c9cdcf1d8cbf9d"
+    url "https://github.com/Brooooooklyn/keyring-node/archive/refs/tags/v2.1.3.tar.gz"
+    sha256 "e5e626dacf2a3d5474258e12a90d642631b8aa768c691def81384efd3293aca8"
 
     livecheck do
       url "https://raw.githubusercontent.com/todoist/todoist-cli/v#{LATEST_VERSION}/package-lock.json"

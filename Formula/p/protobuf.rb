@@ -1,10 +1,10 @@
 class Protobuf < Formula
   desc "Protocol buffers (Google's data interchange format)"
   homepage "https://protobuf.dev/"
-  url "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.tar.gz"
-  sha256 "d754516f16e6b7ebe8a7bb7584e58660732cfff9e26a06d559153d72ed52467d"
+  url "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protobuf-37.1.tar.gz"
+  sha256 "860ce50b453364b758cec7edd13d9adbb999e00eca5a535bc5bbe5c0d2e7cb61"
   license "BSD-3-Clause"
-  compatibility_version 8
+  compatibility_version 9
 
   livecheck do
     url :stable
@@ -12,8 +12,8 @@ class Protobuf < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/protobuf-37.0"
-    sha256 cellar: :any, sonoma: "78900db9d848b3a3c0d6506e8f864ac13ca7558b30a53c40c9c33a301732652c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/protobuf-37.1"
+    sha256 cellar: :any, sonoma: "6cc6f6bb5bd5d4c76568123378be78917cfb3aaeb4ae3378719267904a38fd0d"
   end
 
   depends_on "cmake" => :build

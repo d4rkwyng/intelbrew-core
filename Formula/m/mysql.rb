@@ -5,7 +5,7 @@ class Mysql < Formula
   mirror "https://repo.mysql.com/apt/ubuntu/pool/mysql-innovation/m/mysql-community/mysql-community_26.10.0.1.orig.tar.gz"
   sha256 "3d91f6b127ffd2fbd04794c1a11a364a4c73f89c8c44d1e2a07f5661a1b7a46a"
   license "GPL-2.0-only" => { with: "Universal-FOSS-exception-1.0" }
-  revision 1
+  revision 2
   compatibility_version 1
 
   livecheck do
@@ -15,8 +15,8 @@ class Mysql < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql-26.10.0.1_1"
-    sha256 sonoma: "83d6799f71633e6c174bf651e979e66b7a07a58ad305af61ef17085410487e1b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql-26.10.0.1_2"
+    sha256 sonoma: "2cc6f4d2d84335117de1bc7a621c5a0b40e7e5ebd0db717f3a78a5817c1fe658"
   end
 
   depends_on "bison" => :build

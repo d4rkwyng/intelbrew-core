@@ -7,7 +7,7 @@ class Opencv < Formula
     "MIT",            # modules/gapi/src/3rdparty/vasot
     "OFL-1.1-no-RFN", # modules/imgproc/fonts/
   ]
-  revision 5
+  revision 6
   compatibility_version 3
 
   stable do
@@ -30,9 +30,8 @@ class Opencv < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opencv-5.1.0_5"
-    rebuild 1
-    sha256 sonoma: "cda4a73935e4ac0b32e4e28cce6e4e11e798e2f4b5624c11c839f067acba33d2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opencv-5.1.0_6"
+    sha256 sonoma: "136b5281dea2f3642fdf9581e14b8cdcb695888aa03035add096af1f78a0e806"
   end
 
   head do

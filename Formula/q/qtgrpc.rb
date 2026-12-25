@@ -10,7 +10,7 @@ class Qtgrpc < Formula
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qtgrpcgen; qtprotobufgen
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
+  revision 2
   compatibility_version 1
   head "https://code.qt.io/qt/qtgrpc.git", branch: "dev"
 
@@ -19,8 +19,8 @@ class Qtgrpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtgrpc-6.12.1_1"
-    sha256 cellar: :any, sonoma: "e85dd9706e9355c619dc05afdff3d8a7848cb3ad478598953ae1e02140c580ed"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtgrpc-6.12.1_2"
+    sha256 cellar: :any, sonoma: "73d494bc8b8f7d916e4b8364017cef10d9cae0104eea20bcfebbfd7469cc6207"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -4,7 +4,7 @@ class Sentencepiece < Formula
   url "https://github.com/google/sentencepiece/archive/refs/tags/v0.2.3.tar.gz"
   sha256 "aeabf9b2ae1a77cda6e721ab1fb9f6e44b8ba4ddb8d7343dc5b02aec70fab324"
   license "Apache-2.0"
-  revision 1
+  revision 2
   compatibility_version 1
   head "https://github.com/google/sentencepiece.git", branch: "master"
 
@@ -14,8 +14,8 @@ class Sentencepiece < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sentencepiece-0.2.3_1"
-    sha256 sonoma: "c10f0958a7c956b43604b334fde0fba91b05294c0f78d1e26652657dc4054d8e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sentencepiece-0.2.3_2"
+    sha256 sonoma: "23a45579f945334812efe1f4808fa7a4aea6db48f6e0a9ea6237fb8aafd943c8"
   end
 
   depends_on "cmake" => :build

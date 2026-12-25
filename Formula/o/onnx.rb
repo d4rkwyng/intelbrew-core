@@ -4,11 +4,12 @@ class Onnx < Formula
   url "https://github.com/onnx/onnx/archive/refs/tags/v1.24.0.tar.gz"
   sha256 "d3ff16e69f07de9ee1447a219cf13a8a7bc20037dacf96426c22f62d2bd2eb7f"
   license "Apache-2.0"
+  revision 1
   compatibility_version 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnx-1.24.0"
-    sha256 cellar: :any, sonoma: "c97c8adcb125d9b298897fa130fc67fa0bd961154101ebc81365efed9183713e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/onnx-1.24.0_1"
+    sha256 cellar: :any, sonoma: "fc3e067cc2b8439fba67efc3b831d8cae9aad632511e890eb6fe3e80f5b35a84"
   end
 
   depends_on "cmake" => [:build, :test]

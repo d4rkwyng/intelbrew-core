@@ -6,6 +6,7 @@ class Pytorch < Formula
   url "https://github.com/pytorch/pytorch/releases/download/v2.16.0/pytorch-v2.16.0.tar.gz"
   sha256 "946cc8ab1c15a156f9721e0e6a627fce099284cce883aefe8d152706dccbb098"
   license "BSD-3-Clause"
+  revision 1
   compatibility_version 4
 
   livecheck do
@@ -14,9 +15,8 @@ class Pytorch < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pytorch-2.16.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1a43502f5327c9b3355caf0ba0a2e3aef24effaab3816a12d3db44d8ce534e17"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pytorch-2.16.0_1"
+    sha256 cellar: :any, sonoma: "6874c6b778999b212e3835f98864947c4ed9007232b82fb6ded5832384ca5869"
   end
 
   depends_on "cmake" => :build

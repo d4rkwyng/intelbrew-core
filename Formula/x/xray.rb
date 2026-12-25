@@ -12,12 +12,9 @@ class Xray < Formula
   end
 
   bottle do
-    manifest_sha256 "7cadbb4085e25a455fef7ce30359ea8b124dab1c1017e9cd55edd5502ef6817c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4b3bf8b60a312b0026db233bb5483f7a8b02f7802081e9d15e10f306dc3cf81"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e4b3bf8b60a312b0026db233bb5483f7a8b02f7802081e9d15e10f306dc3cf81"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e4b3bf8b60a312b0026db233bb5483f7a8b02f7802081e9d15e10f306dc3cf81"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "20579adb6c9fdf8d22a9de45eace1e6c1ac8a5f0d19c4f7b78a60654fcfb1d80"
-    sha256 cellar: :any,                 x86_64_linux:      "95cfe61865a8d58df68a9daf41ef5c5bff22ddd1403ca06800f6aadc5c0cc4be"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xray-26.12.22"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "abc37e9b2a561334eabaa94acb28719226c33769e04af944f6c46de24c29c110"
   end
 
   depends_on "go" => :build

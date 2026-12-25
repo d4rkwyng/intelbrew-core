@@ -1,8 +1,8 @@
 class Hdf5 < Formula
   desc "File format designed to store large amounts of data"
   homepage "https://www.hdfgroup.org/solutions/hdf5/"
-  url "https://github.com/HDFGroup/hdf5/releases/download/2.3.0/hdf5-2.3.0.tar.gz"
-  sha256 "cd462ef0578927ae75f9e010a806b0dd28f19152db2abf6919cb94f9d5b9b8b0"
+  url "https://github.com/HDFGroup/hdf5/releases/download/2.3.1/hdf5-2.3.1.tar.gz"
+  sha256 "83775fe2e37f50d49ad4b18a60a86158fe2641b2473cb209206f8da042aa86bc"
   license "BSD-3-Clause"
   version_scheme 1
   compatibility_version 1
@@ -16,8 +16,8 @@ class Hdf5 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hdf5-2.3.0"
-    sha256 cellar: :any, sonoma: "6256d5d04323c66984412d9ecb11d48830ded84544c0a7f2cf522a84526ac626"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hdf5-2.3.1"
+    sha256 cellar: :any, sonoma: "8be36c6e4c8682883c1ba943ba9af24b5d7022d903d41eef8bafd50159c98f9d"
   end
 
   depends_on "cmake" => :build

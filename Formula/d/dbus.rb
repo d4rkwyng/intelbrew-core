@@ -16,8 +16,8 @@ class Dbus < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dbus-1.16.6"
-    rebuild 1
-    sha256 sonoma: "8557bcc12d5b0afc105cb074b2da2d5f1e32a01204e8806712289141997cdb02"
+    rebuild 2
+    sha256 sonoma: "d8fc483b8a42edd172be3149b8ce57d6360cb529b5fb7970655c8626a9a5954d"
   end
 
   depends_on "docbook" => :build

@@ -1,14 +1,13 @@
 class KimiCode < Formula
   desc "AI coding agent for your terminal"
   homepage "https://moonshotai.github.io/kimi-code/"
-  url "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-2.10.2.tgz"
-  sha256 "700165bd75c38c446584e496ab9aa0ed122e92d7dcfdd72ed255a30c0d2f1828"
+  url "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-2.11.0.tgz"
+  sha256 "df597cbeddaea3a1b4ee370ddb2f5ac0b903d5ec419e93cc8259a7910a27437d"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kimi-code-2.10.2"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d776e99c5a2ded85e76dad53ff7e7ac7fef3f817c81b75e8d3885878f0492bad"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/kimi-code-2.11.0"
+    sha256 cellar: :any, sonoma: "a3856250cac3f030902a2f271a8f39f9046f944109efa08b0ee95adc301269d8"
   end
 
   depends_on "node"
