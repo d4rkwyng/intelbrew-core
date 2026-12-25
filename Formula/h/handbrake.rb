@@ -7,12 +7,9 @@ class Handbrake < Formula
   head "https://github.com/HandBrake/HandBrake.git", branch: "master"
 
   bottle do
-    manifest_sha256 "b8ab7de3b718b45eb1866bc792f1398c74efc0ded1f7e80f6605e7d063e48874"
-    sha256 cellar: :any, arm64_golden_gate: "ed4dc8514cd0999e9974c8f40f1d869d93f8c3a85565d61fecc9d4a5d2f65cbc"
-    sha256 cellar: :any, arm64_tahoe:       "8ba746807270bdf9817348774205d9fe04ad2d4b49fba2ad03850a0ef5955a55"
-    sha256 cellar: :any, arm64_sequoia:     "57cdbc65b184a936b49ac8d9949117b7a3eb85a0f95dd0373e4a15d520e33f65"
-    sha256 cellar: :any, arm64_linux:       "5c9066fbdeca7b5f52cb8261108241ae3e4b70503040b4db29956a7a406e853e"
-    sha256 cellar: :any, x86_64_linux:      "a87ce1097c470241aeafa582ea11b18a4d48e9e5a6ef27388b8ac3597e99a176"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/handbrake-1.12.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "28add6e864635294ecfd131546367c5ed525a32872cd1bef9cf23d44c39cf504"
   end
 
   depends_on "autoconf" => :build
