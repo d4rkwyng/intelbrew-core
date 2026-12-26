@@ -15,12 +15,9 @@ class Hledger < Formula
   end
 
   bottle do
-    manifest_sha256 "bca904d16b06ecf6e045236a80bad86c342898d156fc6c24ad316a94aaa6ffc9"
-    sha256 cellar: :any, arm64_golden_gate: "20364670a7a7ba02abc712c0fec62d69169993a75a2d238d69da7aab2a5e39af"
-    sha256 cellar: :any, arm64_tahoe:       "6e19afd53e792eed4d94f5eb8f6da6b5127fa58092718a3fb0327a9790562da1"
-    sha256 cellar: :any, arm64_sequoia:     "fd0d69f5bfb8571ad1e6580786e37d21be97ab5ca6c668bdef3dc73c5848ecf8"
-    sha256 cellar: :any, arm64_linux:       "447302324b9657b0f3660c9c7cc1a525912ed2de55e819649e97a8c45c851ebe"
-    sha256 cellar: :any, x86_64_linux:      "bc96405a30f6c26c39910c5ab1b2ec46eeb4125573310d3e50413333c5cca753"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hledger-2.0.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "823fd7f564ee1f93ebb6b7ede2433ebba7ea9381c131c83aaeb9836489a5a212"
   end
 
   depends_on "ghc" => :build
