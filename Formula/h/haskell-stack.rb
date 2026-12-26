@@ -13,13 +13,9 @@ class HaskellStack < Formula
   end
 
   bottle do
-    rebuild 2
-    manifest_sha256 "c0b05a131df9e9fccdb80152517e34882d5b6c0923ca22f5d95d0788a4eb5895"
-    sha256 cellar: :any, arm64_golden_gate: "41aee19bf882d7e56b7009c7397014ffd6e6a8af677f37a504d9f4f317b5359c"
-    sha256 cellar: :any, arm64_tahoe:       "33b0e3f03bfcebfc2c2b68f22d6670dbc370ad315872185995cdd6e1eb958d1e"
-    sha256 cellar: :any, arm64_sequoia:     "47648bed8a3ee354cc0ecac61af9c116ccc7e97f15c922e0a3c9a843b0922460"
-    sha256 cellar: :any, arm64_linux:       "68930400fed5bb47882ab0393ced82d90ff60caf0cd812178745bd14ab0d22b4"
-    sha256 cellar: :any, x86_64_linux:      "572ab5da58e5ece5bb6f127b48293b61a9f67dcdf88d2e2cdc10b90b847a2cdd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/haskell-stack-3.11.1"
+    rebuild 3
+    sha256 cellar: :any, sonoma: "ef1adfe5f26fbd4d7cf6cdbbaabe3144e027a022fbb6ef19a97512c7bdfdb893"
   end
 
   depends_on "cabal-install" => :build

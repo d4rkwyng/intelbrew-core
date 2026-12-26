@@ -7,12 +7,9 @@ class Et < Formula
   revision 2
 
   bottle do
-    manifest_sha256 "f7576660e537956d6f5b0a4fd5948dfc74e3859625ffd94b32ebc4777a65fa31"
-    sha256 cellar: :any, arm64_golden_gate: "5d54de4b3f154011dae1022eba0fd13cc769c8efd511559d04875b659b100a75"
-    sha256 cellar: :any, arm64_tahoe:       "9e0434fd16272c1420f1c93c4bcff91737d7141f758a51f402ed2bb8e0a6fbed"
-    sha256 cellar: :any, arm64_sequoia:     "42ed224affc3eaeb9343616a718a633998347aae0e5c92410e1b6dc627b02052"
-    sha256 cellar: :any, arm64_linux:       "177839efe54b3ecc9daf4d4ace433530fa0ef4a46b5d8cfd0826493f68d2ee4f"
-    sha256 cellar: :any, x86_64_linux:      "07db6900cec01b02ebb54713eea638ae5ddc7895b40f64ada3fc749b967d6a62"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/et-7.1.1_2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "75f58cf8b98abe49fe7012405af800128a050135b14394f64307642a6943c947"
   end
 
   depends_on "cmake" => :build

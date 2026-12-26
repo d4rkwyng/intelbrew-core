@@ -26,8 +26,8 @@ class Gcc < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gcc-16.2.0"
-    rebuild 2
-    sha256 sonoma: "e6d39826c93ab543e04bea6df0c47bb093dea94b85a4e2c93f7b99bb3683befc"
+    rebuild 3
+    sha256 sonoma: "ac9bdc9690e22e9413fe9320f636d808c71ffa9aaf99f4626ab25fb423a35a8a"
   end
 
   # The bottles are built on systems with the CLT installed, and do not work
@@ -139,6 +139,9 @@ class Gcc < Formula
       system "gmake", install_target, "DESTDIR=#{buildpath}/instdir"
       prefix.install buildpath.glob("instdir/#{opt_prefix}/*")
     end
+
+    # Intelbrew: GCC copies the builder's macOS 14 stdio.h, which breaks <stdio.h> on macOS 26.
+    rm lib.glob("gcc/current/gcc/*/*/include-fixed/stdio.h") if OS.mac?
 
     bin.install_symlink bin/"gfortran-#{version_suffix}" => "gfortran"
     bin.install_symlink bin/"gm2-#{version_suffix}" => "gm2"
