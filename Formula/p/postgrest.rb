@@ -1,8 +1,8 @@
 class Postgrest < Formula
   desc "Serves a fully RESTful API from any existing PostgreSQL database"
   homepage "https://github.com/PostgREST/postgrest"
-  url "https://github.com/PostgREST/postgrest/archive/refs/tags/v16.8.tar.gz"
-  sha256 "892403ed2f61cfa4bf457fcd0ad8ec399f5b89cdf18109ad6f9b092a2416053d"
+  url "https://github.com/PostgREST/postgrest/archive/refs/tags/v18.0.tar.gz"
+  sha256 "354b4a24a0a0a468a26fed588a91d5ff468941375c3e83e295fb74f7b94d8c85"
   license "MIT"
   head "https://github.com/PostgREST/postgrest.git", branch: "main"
 
@@ -12,13 +12,14 @@ class Postgrest < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-16.8"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "c958bd47f3e1e811f583f6037cb72a6840ba35fae0e8a753b2767668145d4b72"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgrest-18.0"
+    sha256 cellar: :any, sonoma: "a81ae9af297b0c2eab491b6705a3e752aae224b164883d24071808b137cd87aa"
   end
 
   depends_on "cabal-install" => :build
-  depends_on "ghc@9.12" => :build
+  depends_on "ghc" => :build
+  depends_on "pkgconf" => :build
+  depends_on "botan"
   depends_on "gmp"
   depends_on "libpq"
 

@@ -1,14 +1,14 @@
 class OpenCodeReview < Formula
   desc "AI-powered code review tool with deterministic pipelines and an LLM agent"
   homepage "https://open-codereview.ai"
-  url "https://github.com/alibaba/open-code-review/archive/refs/tags/v1.15.2.tar.gz"
-  sha256 "2e4aa5959a220e2f896de25cf75591e4aacca27116ba5ba0cb07bf739a98f42b"
+  url "https://github.com/alibaba/open-code-review/archive/refs/tags/v1.15.3.tar.gz"
+  sha256 "1aa46fc06d1cf75b0d5328d2bd131feb5e0ca06daee0b0a28c95025346bdb70a"
   license "Apache-2.0"
   head "https://github.com/alibaba/open-code-review.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/open-code-review-1.15.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "88a5c6525b37dccdef4294d24dd429746f95e710f1b2dd719ab1079a10fc6428"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/open-code-review-1.15.3"
+    sha256 cellar: :any_skip_relocation, sonoma: "55d2a17abdc92432431e7c242541a0f4171f0131c38a728fc3dd6d73cd639480"
   end
 
   depends_on "go" => :build

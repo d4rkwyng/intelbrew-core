@@ -13,13 +13,9 @@ class Botan < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "945ca9fb7b76169181bcfe56dd7ed9fba6656fc1718ab584f6e5c654b1de0bd8"
-    sha256 arm64_golden_gate: "49fbebcc201dafbb3e69a9f9c3f1f0f201ad23483959c617571ab2848ab1c8b7"
-    sha256 arm64_tahoe:       "72b1c1c5aeba3f20e6ce13d54bc6b22427827976c20c747b9228bd066f9f9628"
-    sha256 arm64_sequoia:     "bcdee762b2a0e8a901cd041c754ab6198b7c8b54cc33877a668b447f48cc41db"
-    sha256 arm64_linux:       "f4af003a0926688c332b3a12c0cbfee658b05271f4dc4ed7988245397dbe1b07"
-    sha256 x86_64_linux:      "928063c7cc99d6be7e4fdbf06f20392fa7498777929ecfc404d60039b0dfe3b3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/botan-3.14.1"
+    rebuild 2
+    sha256 sonoma: "f8970cf8b708b2d648540d22970fcf899268288875a00a5c60acb7d47d275a70"
   end
 
   depends_on "pkgconf" => :build

@@ -6,7 +6,7 @@ class MysqlAT80 < Formula
   url "https://cdn.mysql.com/Downloads/MySQL-8.0/mysql-boost-8.0.46.tar.gz"
   sha256 "dff4332ee7f8f37fc0516c66763600a22a81c8192c743c477b6484206e314f2f"
   license "GPL-2.0-only" => { with: "Universal-FOSS-exception-1.0" }
-  revision 7
+  revision 8
 
   livecheck do
     url "https://dev.mysql.com/downloads/mysql/8.0.html?tpl=files&os=src&version=8.0",
@@ -15,8 +15,8 @@ class MysqlAT80 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql@8.0-8.0.46_7"
-    sha256 sonoma: "f83dc8bc44449ad1ca8a9d22f90a8cd29c94779caa11cf87e901e6d74a3cea4c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mysql@8.0-8.0.46_8"
+    sha256 sonoma: "b59e07f7cf3f0617ef76089242a6aaf34e58f9eda1d8b19f9de53f84080757e5"
   end
 
   keg_only :versioned_formula

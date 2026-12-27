@@ -27,7 +27,8 @@ class Gstreamer < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gstreamer-1.28.10_2"
-    sha256 sonoma: "b1448ef8e1ac668daf3ba972efde5264c411b536b1491ca103a210cdf383b8b2"
+    rebuild 1
+    sha256 sonoma: "85be778f05c11d65716204039256819e5c35631e70b1a205abebde4e1e72413e"
   end
 
   head do

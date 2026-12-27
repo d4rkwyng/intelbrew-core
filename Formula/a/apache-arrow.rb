@@ -1,17 +1,16 @@
 class ApacheArrow < Formula
   desc "Columnar in-memory analytics layer designed to accelerate big data"
   homepage "https://arrow.apache.org/"
-  url "https://www.apache.org/dyn/closer.lua?path=arrow/arrow-26.0.1/apache-arrow-26.0.1.tar.gz"
-  mirror "https://archive.apache.org/dist/arrow/arrow-26.0.1/apache-arrow-26.0.1.tar.gz"
-  sha256 "1dd1b6701d9de58a4ed82b107539682f46ef6b9e22747e18e03204125c05a987"
+  url "https://www.apache.org/dyn/closer.lua?path=arrow/arrow-27.0.0/apache-arrow-27.0.0.tar.gz"
+  mirror "https://archive.apache.org/dist/arrow/arrow-27.0.0/apache-arrow-27.0.0.tar.gz"
+  sha256 "ba2fa116c48f99f16566729bdf9f97da38b639916ba1c6988abbb51915f4f33e"
   license "Apache-2.0"
-  revision 6
-  compatibility_version 4
+  compatibility_version 5
   head "https://github.com/apache/arrow.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/apache-arrow-26.0.1_6"
-    sha256 cellar: :any, sonoma: "7718597ccc1bbcead0aeaca3d237a4895588097faf871228c8f144291e689436"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/apache-arrow-27.0.0"
+    sha256 cellar: :any, sonoma: "c690ab3e98b0d7c1cdb2ea4d26b3fd52d9ebbbe221043dae2c772b51cd9d741f"
   end
 
   depends_on "boost" => :build

@@ -21,7 +21,8 @@ class Ghostscript < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ghostscript-10.08.1"
-    sha256 sonoma: "62af68df97f0a5f1bdfb2caf361d3753dd3863eaba878ea2ef713460d7cfc2f3"
+    rebuild 1
+    sha256 sonoma: "5cbc10a918029305c8856195838864d4896c30666ebfcaea2eb085d623a4f906"
   end
 
   head do
@@ -52,9 +53,6 @@ class Ghostscript < Formula
     depends_on "zlib-ng-compat"
   end
 
-  conflicts_with "gambit-scheme", because: "both install `gsc` binary"
-  conflicts_with "gerbil-scheme", because: "both install `gsc` binary"
-
   # https://sourceforge.net/projects/gs-fonts/
   resource "fonts" do
     url "https://downloads.sourceforge.net/project/gs-fonts/gs-fonts/8.11%20%28base%2035%2C%20GPL%29/ghostscript-fonts-std-8.11.tar.gz"
@@ -70,12 +68,14 @@ class Ghostscript < Formula
 
     configure = build.head? ? "./autogen.sh" : "./configure"
 
-    args = %w[--disable-compile-inits
-              --disable-cups
-              --disable-gtk
-              --with-system-libtiff
-              --without-versioned-path
-              --without-x]
+    args = %w[
+      --disable-compile-inits
+      --disable-cups
+      --disable-gtk
+      --with-system-libtiff
+      --without-versioned-path
+      --without-x
+    ]
 
     # Set the correct library install names so that `brew` doesn't need to fix them up later.
     ENV["DARWIN_LDFLAGS_SO_PREFIX"] = "#{opt_lib}/"
@@ -83,11 +83,17 @@ class Ghostscript < Formula
     ENV["XCFLAGS"] = ENV.cflags
     ENV["XCXXFLAGS"] = ENV.cxxflags
 
+    # NOTE: Do not use `make install` which is for installing statically linked binaries
+    # https://ghostscript.readthedocs.io/en/latest/Install.html#ghostscript-as-a-shared-object
     system configure, *args, *std_configure_args
+    system "make", "so"
+    ENV.deparallelize { system "make", "soinstall" }
 
-    # Install binaries and libraries
-    system "make", "install"
-    ENV.deparallelize { system "make", "install-so" }
+    # Avoid conflicting with gambit-scheme by renaming gsc similar to Arch Linux, Debian and Fedora.
+    # Also add symlinks so names used by statically linked binaries are available (gs, gpcl6, gxps).
+    bin.install bin/"gsc" => "gs"
+    bin.install_symlink "gpcl6c" => "gpcl6"
+    bin.install_symlink "gxpsc" => "gxps"
 
     (pkgshare/"fonts").install resource("fonts")
   end

@@ -1,15 +1,15 @@
 class Libplist < Formula
   desc "Library for Apple Binary- and XML-Property Lists"
   homepage "https://libimobiledevice.org/"
-  url "https://github.com/libimobiledevice/libplist/releases/download/2.9.0/libplist-2.9.0.tar.bz2"
-  sha256 "4319a1c0941d8f6613246d107943a153b54cc0cfc55ae40ab735a1fe253b915e"
+  url "https://github.com/libimobiledevice/libplist/releases/download/2.9.1/libplist-2.9.1.tar.bz2"
+  sha256 "6ce6f44bcf2127399c3613ecdb79691f3ec71692ce8e8938f1bee9420b8bd355"
   license "LGPL-2.1-or-later"
   compatibility_version 2
   head "https://github.com/libimobiledevice/libplist.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libplist-2.9.0"
-    sha256 cellar: :any, sonoma: "c70f6082cda1b608eaeb47258eaaaadab747409891a2e400a7c1907f732aaabb"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libplist-2.9.1"
+    sha256 cellar: :any, sonoma: "992b231aa13fc808b1feb9742b4b13abf858fee7620378355f0e94de70610238"
   end
 
   depends_on "autoconf" => :build
