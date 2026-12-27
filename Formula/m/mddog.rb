@@ -1,14 +1,14 @@
 class Mddog < Formula
   desc "GitHub-style terminal Markdown viewer with big headings, diagrams, and math"
   homepage "https://github.com/qu8n/mddog"
-  url "https://github.com/qu8n/mddog/archive/refs/tags/v2.0.3.tar.gz"
-  sha256 "31fd57a37f48d2713d4a31ae4d4e8fb80ccaf16430afcc0545f44a4ee2d1e148"
+  url "https://github.com/qu8n/mddog/archive/refs/tags/v2.0.4.tar.gz"
+  sha256 "ec961e8d98ecc54508da3c50f9042b3d75d5773f29f878a1ea47aabd0c391a0a"
   license "MIT"
   head "https://github.com/qu8n/mddog.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mddog-2.0.3"
-    sha256 cellar: :any_skip_relocation, sonoma: "b7a2caf4a2355fdfc373eca4efd17c1867b9ba9abb6ddf6dc11e98b7e272e0ab"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mddog-2.0.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "a68b2089ab127885497ea9ec7495ae261bde06ba75dbd3552500e0aa46bb066e"
   end
 
   depends_on "rust" => :build

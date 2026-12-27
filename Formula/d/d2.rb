@@ -1,14 +1,14 @@
 class D2 < Formula
   desc "Modern diagram scripting language that turns text to diagrams"
   homepage "https://d2lang.com/"
-  url "https://github.com/d2lang/d2/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "48184898c61e8c9bbbff098e52690893fa871609b2aa46bd5b8961b5b217075b"
+  url "https://github.com/d2lang/d2/archive/refs/tags/v0.12.1.tar.gz"
+  sha256 "adce18e2ed3e86152ef17a0b512e0fe4bd059fff5231368bfbd9fb9f9b5c5abe"
   license "MPL-2.0"
   head "https://github.com/d2lang/d2.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/d2-0.12.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "2182c7695c209591900c6ce65e1625911fca2afbd2a698c025b0041d287e682a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/d2-0.12.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "bf5a4382b77d41f195a6c544fb3c44151e3db32df4e3e5607929a23b4cc6b256"
   end
 
   depends_on "go" => :build

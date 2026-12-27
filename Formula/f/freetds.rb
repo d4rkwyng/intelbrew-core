@@ -1,8 +1,8 @@
 class Freetds < Formula
   desc "Libraries to talk to Microsoft SQL Server and Sybase databases"
   homepage "https://www.freetds.org/"
-  url "https://www.freetds.org/files/stable/freetds-1.6.6.tar.bz2"
-  sha256 "140a5c491fef8f4682f60454a16e8f316f73b064a27f6051f5321e4b6a7f0406"
+  url "https://www.freetds.org/files/stable/freetds-1.6.7.tar.bz2"
+  sha256 "10a76d073545dba7d9e665d3f78080ae43e317d6034a1717549c9bf10a623e42"
   license "GPL-2.0-or-later"
   compatibility_version 1
 
@@ -12,8 +12,8 @@ class Freetds < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/freetds-1.6.6"
-    sha256 sonoma: "84bb09e21aa8b1db0f7c09ffab611ffc824a660c2962da8fc8000c1493aa6ab5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/freetds-1.6.7"
+    sha256 sonoma: "25fb0b2a1a9567d0bb15b350831a1ac085c799e6f6bb5274db2dd2132940692a"
   end
 
   head do

@@ -1,14 +1,13 @@
 class Vite < Formula
   desc "Next generation frontend tooling. It's fast!"
   homepage "https://vitejs.dev/"
-  url "https://registry.npmjs.org/vite/-/vite-8.4.5.tgz"
-  sha256 "6ebb6a09b2e7d8bd5e762a1b4ff2b55dac022dcb1eef1cbadb298299fedfff66"
+  url "https://registry.npmjs.org/vite/-/vite-8.4.6.tgz"
+  sha256 "992480effc589ab2426e9826ca054eba13f23baa95fd41d49c833ba204c7187f"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vite-8.4.5"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "ddfc0dda4a75060e5c486704e7a9d69c7a3eefd3063760beb13507654618be21"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vite-8.4.6"
+    sha256 cellar: :any, sonoma: "78c74076e29ad3125d65d01b22daf62257ced8fb7e5a22fa765b904e99bd5702"
   end
 
   depends_on "node"

@@ -14,8 +14,8 @@ class Nut < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/nut-2.8.5_1"
-    rebuild 2
-    sha256 sonoma: "198425fddb10a686f4b3a2e29bd58c89e5f2c78e0e84382a576dabae8c16c142"
+    rebuild 3
+    sha256 sonoma: "a1a420a1d5360b61d657e4fffb0bceacb29bb0a776aa8213250d6b512ee03e46"
   end
 
   head do
@@ -29,6 +29,7 @@ class Nut < Formula
   depends_on "libtool" => :build
   depends_on "pkgconf" => :build
   depends_on "libusb"
+  depends_on "net-snmp"
   depends_on "openssl@4"
 
   on_linux do
@@ -56,6 +57,7 @@ class Nut < Formula
       --with-systemdtmpfilesdir=#{pkgshare}
       --with-openssl
       --with-serial
+      --with-snmp
       --with-usb
       --without-avahi
       --without-cgi
@@ -68,7 +70,6 @@ class Nut < Formula
       --without-nut_monitor
       --without-powerman
       --without-pynut
-      --without-snmp
       --without-wrap
     ]
     if OS.mac?
@@ -96,5 +97,7 @@ class Nut < Formula
 
   test do
     system bin/"dummy-ups", "-L"
+    mappings = shell_output("#{bin}/snmp-ups -F -s test -x port=localhost -x mibs=--list")
+    assert_match(/\bietf\b/, mappings)
   end
 end

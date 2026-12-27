@@ -1,14 +1,14 @@
 class Faad2 < Formula
   desc "ISO AAC audio decoder compatibility shim"
   homepage "https://freewareadvancedaudio.github.io"
-  url "https://github.com/FreewareAdvancedAudio/faad2/archive/refs/tags/2.12.0.tar.gz"
-  sha256 "69e4f048c6aec5a099b2b8ca318dcb1c224d1056be0b320e8f7d11706016b1ec"
+  url "https://github.com/FreewareAdvancedAudio/faad2/archive/refs/tags/2.12.1.tar.gz"
+  sha256 "f592b3c11d0d7dc11bf43db9acd93884e115a2e6b98c2d39a335f984776cfa7b"
   license "GPL-2.0-or-later"
   compatibility_version 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/faad2-2.12.0"
-    sha256 cellar: :any, sonoma: "4f9f28073edde2d050323e9a339d78f12f3f46ed26ebf05c4dfcb425ab656b7e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/faad2-2.12.1"
+    sha256 cellar: :any, sonoma: "826dbcdd52928cd8cf3ea057ba207cec18bb4169dfaee0aa0bba0356aa221586"
   end
 
   depends_on "cmake" => :build

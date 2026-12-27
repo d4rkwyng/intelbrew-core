@@ -6,12 +6,9 @@ class BacklogMd < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "4ec389e3d6e13b28af72919aa1730c8bbf40947ce2da54e5b15819f97ac4e464"
-    sha256 arm64_golden_gate: "5fb6a5cd215b07a594e7e75487570e35f79e1c3c70dbea138772f519248806eb"
-    sha256 arm64_tahoe:       "89c697d4a1c48df76683805c03072cf075db9df617120240ae4260a6f7ebfc23"
-    sha256 arm64_sequoia:     "4b1816b2d5afe354f6d71a191289be869d4b3e954b122bb11c64c6a17e5f4c28"
-    sha256 arm64_linux:       "a4a02bf51ce48978fddecccbd6362a5da659cef705f53eeffc1d857bf53bb7ae"
-    sha256 x86_64_linux:      "e0f9a5af57a34906ae0a2fc3fec4c5b4d090610e77cf2b4746e90e8b71b1b396"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/backlog-md-2.0.6"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "9a54510451497cbf545518b6b0c2a13e68318c4c8c485778d553b8ea079c2bab"
   end
 
   depends_on "bun" => :build

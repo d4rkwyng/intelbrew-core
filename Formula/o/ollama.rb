@@ -2,8 +2,8 @@ class Ollama < Formula
   desc "Create, run, and share large language models (LLMs)"
   homepage "https://ollama.com/"
   url "https://github.com/ollama/ollama.git",
-      tag:      "v0.40.25",
-      revision: "8a71c43b48a2f3adc89651b62d0ee95060f08cea"
+      tag:      "v0.40.26",
+      revision: "e26e8ad74e547a85e3c723c7410cee2ffe87cedf"
   license "MIT"
   compatibility_version 1
   head "https://github.com/ollama/ollama.git", branch: "main"
@@ -17,9 +17,8 @@ class Ollama < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ollama-0.40.25"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "3bf936df5ce926c934fa69d121b9d0f8337edfbf3656be5a2095feac0af75cce"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ollama-0.40.26"
+    sha256 cellar: :any, sonoma: "414958e5b5dd7d650a146036d83b9a5b20816e03470833b737f52031b4c165bc"
   end
 
   depends_on "ccache" => :build
@@ -42,8 +41,8 @@ class Ollama < Formula
   # Pinned dependency required by llama-server
   resource "llama.cpp" do
     url "https://github.com/ggml-org/llama.cpp.git",
-        tag:      "b13494",
-        revision: "22089e2be17c78565b3a63f3d3a2285ff008f83e"
+        tag:      "b13665",
+        revision: "868803eb50d0c014f8c68a6ab94a877e90920416"
 
     livecheck do
       url "https://raw.githubusercontent.com/ollama/ollama/refs/tags/v#{LATEST_VERSION}/LLAMA_CPP_VERSION"

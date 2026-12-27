@@ -12,8 +12,8 @@ class PostgresqlAT18 < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgresql@18-18.7"
-    rebuild 1
-    sha256 sonoma: "d715e21e16caac16237f479724d4277bfbe782ebaa31719cf85743b580085701"
+    rebuild 2
+    sha256 sonoma: "f1a7a318cd76ee57523ca753258ee8e1bf2002e0a07c89e3ea862f44aed94afb"
   end
 
   keg_only :versioned_formula

@@ -26,8 +26,8 @@ class Gcc < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gcc-16.2.0"
-    rebuild 3
-    sha256 sonoma: "ac9bdc9690e22e9413fe9320f636d808c71ffa9aaf99f4626ab25fb423a35a8a"
+    rebuild 4
+    sha256 sonoma: "c2336dc6b77053d43bb968823562daa52b3755c166ad324bb6b4367d0748047c"
   end
 
   # The bottles are built on systems with the CLT installed, and do not work
@@ -142,6 +142,27 @@ class Gcc < Formula
 
     # Intelbrew: GCC copies the builder's macOS 14 stdio.h, which breaks <stdio.h> on macOS 26.
     rm lib.glob("gcc/current/gcc/*/*/include-fixed/stdio.h") if OS.mac?
+
+    # Intelbrew: newer macOS lacks the build machine's versioned SDK, the compilers' built-in default. Point
+    # them at the unversioned MacOSX.sdk instead (a whole string in each program, padded to the same length).
+    if OS.mac?
+      old = "\0#{MacOS.sdk_path}\0".b
+      new = "\0/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk".b.ljust(old.bytesize, "\0")
+      programs = (bin.children + libexec.glob("gcc/*/*/*")).select { |f| f.file? && !f.symlink? }
+      changed = programs.select do |f|
+        data = f.binread
+        next false if new.bytesize != old.bytesize || data.scan(old).length != 1
+
+        mode = f.stat.mode
+        f.chmod 0755
+        f.binwrite data.sub(old) { new }
+        f.chmod mode
+        true
+      end.map { |f| f.basename.to_s }
+      missed = %W[gcc-#{version_suffix} g++-#{version_suffix} gfortran-#{version_suffix} cc1 cc1plus f951] - changed
+      missed.reject! { |n| programs.any? { |f| f.basename.to_s == n && f.binread.include?(new) } }
+      odie "Intelbrew: built-in SDK path not found in #{missed.join(", ")}" if missed.any?
+    end
 
     bin.install_symlink bin/"gfortran-#{version_suffix}" => "gfortran"
     bin.install_symlink bin/"gm2-#{version_suffix}" => "gm2"

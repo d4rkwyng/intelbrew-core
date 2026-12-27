@@ -8,12 +8,9 @@ class WasmPack < Formula
   head "https://github.com/wasm-bindgen/wasm-pack.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3d5e43f89e98f83fcedf3c26daae9702c085e8f1f98a006f995a2959551cde27"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9185cf004f9e77e9a0feb07c8aba7cbd215c65c2c0c5b1a120bb0671d3ce3a94"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b659482b90a5933cc417aa3a0b474494ff2c533c2f20d70cfc50ef72681f3dae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "97cb5d3ec430aaf20cfaa08f02e7fd0ffd1614aaae2a0955699eef7c67319b0e"
-    sha256 cellar: :any,                 arm64_linux:       "124ccfc82cab52d61966d3f0b1d7dbeb84d5849585674eb4edb212824ce84fb3"
-    sha256 cellar: :any,                 x86_64_linux:      "387475e6035f4ffa7cdcf6eb37131a744e5d87947a9b5d22a54ea9c523e599d8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wasm-pack-0.15.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "6ac1c96a6aec70b73939506623f2de74728c8aa76d731d08c99e83c730ae58f7"
   end
 
   depends_on "cmake" => :build

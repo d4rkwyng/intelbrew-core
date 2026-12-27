@@ -1,15 +1,15 @@
 class Maturin < Formula
   desc "Build and publish Rust crates as Python packages"
   homepage "https://github.com/PyO3/maturin"
-  url "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.0.tar.gz"
-  sha256 "7720884d604a2bcfa2fc1ba7af160b5937ef57469b58c6e35b7e3c948427df2a"
+  url "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.1.tar.gz"
+  sha256 "f951f7477ef10544f31993c7993be2e1206909e341941870cb58f1967a2b475d"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
   head "https://github.com/PyO3/maturin.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/maturin-1.17.0"
-    sha256 cellar: :any, sonoma: "c68cf3f1eea39f1dd49d50815d1af826541158da157ca52b65f299d8e3c18326"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/maturin-1.17.1"
+    sha256 cellar: :any, sonoma: "b5af6942c631b7cb49a3c864d4003445db46ca9a73a89417419ae1a7202f999f"
   end
 
   depends_on "pkgconf" => :build

@@ -2,17 +2,16 @@ class Odin < Formula
   desc "Programming language with focus on simplicity, performance and modern systems"
   homepage "https://odin-lang.org/"
   url "https://github.com/odin-lang/Odin.git",
-      tag:      "dev-2026-12",
-      revision: "709b1cf510c95f4890976aae2f57e06e2efde230"
-  version "2026-12"
+      tag:      "dev-2026-12a",
+      revision: "0cb00f88951f916d16aa08739f4550b7a975e555"
+  version "2026-12a"
   license "Zlib"
   compatibility_version 1
   head "https://github.com/odin-lang/Odin.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/odin-2026-12"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "eada4dd7a786131de2d6196540cddeb575e45552849b5c72477e1ba3bdf87e03"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/odin-2026-12a"
+    sha256 cellar: :any, sonoma: "c3457f23521696af21ed6b16951986402f29b520a737bbc60d97cb369f118c2d"
   end
 
   depends_on "glfw" => :no_linkage
