@@ -8,6 +8,7 @@ class Qtimageformats < Formula
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
+  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtimageformats.git", branch: "dev"
 
@@ -16,8 +17,8 @@ class Qtimageformats < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtimageformats-6.12.1"
-    sha256 cellar: :any, sonoma: "007cc23d25eb89a8dcf2651b854be91d807e608dce168950ae812c2f95c5186c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtimageformats-6.12.1_1"
+    sha256 cellar: :any, sonoma: "e7cfae58c6d1c8a25f6f68f588c488093d4b7effed6d14bdddbc0c197e440349"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -30,6 +31,7 @@ class Qtimageformats < Formula
 
   on_linux do
     depends_on "jasper"
+    depends_on "libglvnd"
   end
 
   deny_network_access!

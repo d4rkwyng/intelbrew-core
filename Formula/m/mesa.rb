@@ -20,12 +20,13 @@ class Mesa < Formula
     { "GPL-1.0-or-later" => { with: "Linux-syscall-note" } }, # include/drm-uapi/sync_file.h
     { "GPL-2.0-only" => { with: "Linux-syscall-note" } }, # include/drm-uapi/{d3dkmthk.h,dma-buf.h,etnaviv_drm.h}
   ]
+  revision 1
   compatibility_version 1
   head "https://gitlab.freedesktop.org/mesa/mesa.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mesa-26.3.3"
-    sha256 sonoma: "b24472991850ae44a0547668a866dfb97d4550f438330c5c61aca2e2a8b250b9"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mesa-26.3.3_1"
+    sha256 sonoma: "af556837b099e8f9159e4fa509043e1dd2419bdb6027555b4c20f9d4413e310e"
   end
 
   depends_on "bindgen" => :build
@@ -71,6 +72,7 @@ class Mesa < Formula
     depends_on "wayland-protocols" => :build
 
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libxml2" # not used on macOS
     depends_on "libxshmfence"
     depends_on "libxxf86vm"
@@ -193,6 +195,7 @@ class Mesa < Formula
         -Dgbm=enabled
         -Dgles1=enabled
         -Dgles2=enabled
+        -Dglvnd=enabled
         -Dglx=dri
         -Dintel-rt=enabled
         -Dlmsensors=enabled
@@ -232,5 +235,14 @@ class Mesa < Formula
     %w[glxgears.c gl_wrap.h].each { |r| resource(r).stage(testpath) }
     flags = shell_output("pkgconf --cflags --libs gl x11 xext").chomp.split
     system ENV.cc, "glxgears.c", "-o", "gears", *flags, "-lm"
+
+    (testpath/"test.vert").write <<~GLSL
+      #version 110
+      void main() {
+          gl_Position = gl_ModelViewProjectionMatrix * gl_Vertex;
+      }
+    GLSL
+    expected = "expression vec4 * (var_ref gl_ModelViewProjectionMatrix) (var_ref gl_Vertex)"
+    assert_match expected, shell_output("#{bin}/glsl_compiler --version 110 --dump-hir test.vert")
   end
 end

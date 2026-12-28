@@ -12,12 +12,9 @@ class AliyunCli < Formula
   end
 
   bottle do
-    manifest_sha256 "b0d1ce1ded915df16a7c817759f49fde7a7df562ad6a37740a52fd1498d421de"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7aed1d7cea04963fbf16958cacfb1e0cd13cae3707bc46187e7577ad4d0c96c3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7aed1d7cea04963fbf16958cacfb1e0cd13cae3707bc46187e7577ad4d0c96c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7aed1d7cea04963fbf16958cacfb1e0cd13cae3707bc46187e7577ad4d0c96c3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e42b55f6800fbe138c5d9467711043f02d1760ef95f6768e6d648d52e3e64a61"
-    sha256 cellar: :any,                 x86_64_linux:      "2f6d414218a5823b1db4c50effc97cb4e1d181c2320afe1a2588cca6e0371e9f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aliyun-cli-3.7.5"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "91cb6b82ac9456213bbdeaf21003d8ff53b26d3b679db1ef3c37c747456dfed9"
   end
 
   depends_on "go" => :build

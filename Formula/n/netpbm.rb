@@ -5,14 +5,14 @@ class Netpbm < Formula
   url "https://downloads.sourceforge.net/project/netpbm/super_stable/10.86.51/netpbm-10.86.51.tgz"
   sha256 "17d41387e7343da10925690b813ba91c6bd901b417e51500ba4272556a4e5302"
   license "GPL-3.0-or-later"
+  revision 1
   version_scheme 2
   compatibility_version 2
   head "https://svn.code.sf.net/p/netpbm/code/trunk"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/netpbm-10.86.51"
-    rebuild 1
-    sha256 sonoma: "58a3459a97ccacbabf2c4a3626ffed19d9d107103b38a73ab86e3dfaa421ac6b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/netpbm-10.86.51_1"
+    sha256 sonoma: "228404d2c2026e172d4b68cef85927d3bcfded3ce9686e60161659e05d2d954e"
   end
 
   depends_on "pkgconf" => :build

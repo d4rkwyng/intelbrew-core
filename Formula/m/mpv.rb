@@ -10,8 +10,8 @@ class Mpv < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mpv-0.42.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1ffb3719eaf24fdd5151bef21ad47a85cea7d6756beb27e22cfad7b229917906"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "cbe08d7c1add1d77e1f4f94772c76c562ca9ccc854c5c5dc0703e2cd30f7097c"
   end
 
   depends_on "docutils" => :build
@@ -40,6 +40,7 @@ class Mpv < Formula
 
   on_linux do
     depends_on "alsa-lib"
+    depends_on "libglvnd"
     depends_on "libva"
     depends_on "libvdpau"
     depends_on "libx11"
@@ -50,7 +51,6 @@ class Mpv < Formula
     depends_on "libxrandr"
     depends_on "libxscrnsaver"
     depends_on "libxv"
-    depends_on "mesa"
     depends_on "pipewire"
     depends_on "pulseaudio"
     depends_on "wayland"

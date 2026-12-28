@@ -7,10 +7,9 @@ class Xctesthtmlreport < Formula
   head "https://github.com/XCTestHTMLReport/XCTestHTMLReport.git", branch: "main"
 
   bottle do
-    manifest_sha256 "846849c27b1eea055c74937cd20075e4fa9ed0eabc7f6091e16a6dd8339d6203"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b3015180b049bcbe34c742fe3cca7efb4e4535daecbf314f6f30027d583d8ebb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3511e0946705b099d5a88b5d525ae661ddbd5febb6695bdcaae48e0f1af097f9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "207c0263c41462e99c73b3446f20ce5e62a0663f3d24be60aa281e5c039c98c3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xctesthtmlreport-4.0.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "8fe6cdb09871a262c7adeddb68cec49e5db2a638f30dcad04a515210d998f4cd"
   end
 
   depends_on :macos
@@ -40,7 +39,10 @@ class Xctesthtmlreport < Formula
   test do
     resource("homebrew-testdata").stage("SanityResult.xcresult")
     # It will generate an index.html file
-    system bin/"xchtmlreport", "-r", "SanityResult.xcresult"
+    # Intelbrew: brew's sandbox denies Xcode 16.2 its cache and the attachments' temp dir.
+    ENV["CFFIXED_USER_HOME"] = testpath
+    system bin/"xchtmlreport", "--lenient", "-r", "SanityResult.xcresult"
     assert_path_exists testpath/"index.html"
+    assert_match "testOne", (testpath/"index.html").read
   end
 end

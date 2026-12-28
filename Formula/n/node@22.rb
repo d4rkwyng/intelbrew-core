@@ -4,7 +4,7 @@ class NodeAT22 < Formula
   url "https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.xz"
   sha256 "96126a642227a60dc2c2b30d8ded771141da9e126903618e6ce2a6ac6d452102"
   license "MIT"
-  revision 1
+  revision 2
   compatibility_version 1
 
   livecheck do
@@ -13,8 +13,8 @@ class NodeAT22 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@22-22.24.0_1"
-    sha256 cellar: :any, sonoma: "bac5d5e906f3ce2aca43c78e67fc1be53b44f3caeef166d5b05b486d3275171d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node@22-22.24.0_2"
+    sha256 cellar: :any, sonoma: "dea2f58e709a5c35c6eee08283cfde41bd4368b3640c77bcbf850cd544ea201c"
   end
 
   keg_only :versioned_formula

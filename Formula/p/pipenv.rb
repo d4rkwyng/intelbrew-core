@@ -3,14 +3,14 @@ class Pipenv < Formula
 
   desc "Python dependency management tool"
   homepage "https://github.com/pypa/pipenv"
-  url "https://files.pythonhosted.org/packages/92/1d/929e1e127ff50fc398483d18a936dfb6a615555dfe18a3c67fb591a76200/pipenv-2026.17.4.tar.gz"
-  sha256 "21d068db6b34753f221bf6843ea6f332863fa0edc25f099ba1059db9e09eb40a"
+  url "https://files.pythonhosted.org/packages/25/da/1f13ed8eb88948c214be07f59f57d31be2b29a01542847466b11990c0255/pipenv-2026.18.0.tar.gz"
+  sha256 "d3c1942795dd29f57f5e80b992e4adf395282a6a8bed20d219a6e87c099acc34"
   license "MIT"
   head "https://github.com/pypa/pipenv.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pipenv-2026.17.4"
-    sha256 cellar: :any_skip_relocation, sonoma: "26093fd5ee0fc3558203df0238961facc06aa156f544cd94c879aeee2a8e3772"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pipenv-2026.18.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "95655c159e0cb663c16a18629d03f7356ededfd00970d9ed4a466d9bc0d4a31c"
   end
 
   depends_on "rust" => :build # for filelock
