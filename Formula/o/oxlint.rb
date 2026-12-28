@@ -1,8 +1,8 @@
 class Oxlint < Formula
   desc "High-performance linter for JavaScript and TypeScript written in Rust"
   homepage "https://oxc.rs/"
-  url "https://github.com/oxc-project/oxc/archive/refs/tags/oxlint_v1.99.0.tar.gz"
-  sha256 "7068c91a6a0129511005908828db5bb0616019b078d7d74d3ed2c37a51885286"
+  url "https://github.com/oxc-project/oxc/archive/refs/tags/oxlint_v1.100.0.tar.gz"
+  sha256 "d135cbb048447029b5e7520d41e2ea398bb8527cdfd0b0272d1ab4410fb186a3"
   license "MIT"
   head "https://github.com/oxc-project/oxc.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Oxlint < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oxlint-1.99.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "bbf39102e83a242676e7d91e63ec3ea094757568924cf95ff414e3217aa4c190"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oxlint-1.100.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "61a0a2d8bbcad578a44d17bca5704469b186748f8092978f44be4f72f46a5477"
   end
 
   depends_on "rust" => :build
