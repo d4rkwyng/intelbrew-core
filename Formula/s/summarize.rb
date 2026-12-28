@@ -1,14 +1,14 @@
 class Summarize < Formula
   desc "Multi-modal AI tool to extract and summarize content"
   homepage "https://summarize.sh"
-  url "https://registry.npmjs.org/@steipete/summarize/-/summarize-0.31.1.tgz"
-  sha256 "502efc607ef86047ca1e238f76fab47a08d18c2c91729552c67d055812433f0e"
+  url "https://registry.npmjs.org/@steipete/summarize/-/summarize-0.31.2.tgz"
+  sha256 "4a1860e32bce684821c884a9c8af2346e93fb8b5833aaec014df7ab39e2561ce"
   license "MIT"
   head "https://github.com/steipete/summarize.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/summarize-0.31.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "e8ba9cbc5043ae944aaa293282df160a47320cfbe877c1426832d25d13ac2c2d"
+    manifest_sha256 "7407969e873ea2ed2a7d4fbd0ff03dc3a5de19ad211cf2bfbee0843a88972e96"
+    sha256 cellar: :any_skip_relocation, all: "da747dc37f35a717996218fe7368d77c854e7e7d7ec795302ffe3880334781a0"
   end
 
   depends_on "ffmpeg"

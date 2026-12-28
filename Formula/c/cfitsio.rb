@@ -1,10 +1,10 @@
 class Cfitsio < Formula
   desc "C access to FITS data files with optional Fortran wrappers"
   homepage "https://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html"
-  url "https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.7.0.tar.gz"
-  sha256 "ce573bbea8e75b429f8c3d3e86498741ba3dc9628a1530d2f65268397ad059e8"
+  url "https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.8.0.tar.gz"
+  sha256 "eaf067d2df06a8d46da0041d2e57328b259c6de67d97dc4764081b013760cd73"
   license "CFITSIO"
-  compatibility_version 1
+  compatibility_version 2
 
   livecheck do
     url :homepage
@@ -12,14 +12,8 @@ class Cfitsio < Formula
   end
 
   bottle do
-    manifest_sha256 "d19db9287d0205892bbf2db54fc05df4dbfdab7f2fd385d217f71d3019573f61"
-    sha256 cellar: :any, arm64_golden_gate: "ab6a2edddf336e8efeb2436b4c0c85439b61131711c31286ec35f55ad135e7d7"
-    sha256 cellar: :any, arm64_tahoe:       "f9b46bf80fc9722d2b6fcc4f06ade7a3bb8a3862509fd65c62aa9b0d87b44d13"
-    sha256 cellar: :any, arm64_sequoia:     "69d71ee19fc9d2b498adbf462dbc57356854839f5911eecfccdb328105e26b9f"
-    sha256 cellar: :any, arm64_sonoma:      "86813032566ed2d9b4ef2b7c0af87b3083c10ce5366e7dbfcfc787a3cc8e700c"
-    sha256 cellar: :any, sonoma:            "16154d55f8f92bd5218f8223783ef4393a3ac01348635e76b17a6710f07563d4"
-    sha256 cellar: :any, arm64_linux:       "0de463b105296c11b1f3b66c6dfbcc3dc92d647f1acd123ea5040601416c5cf2"
-    sha256 cellar: :any, x86_64_linux:      "c2dd6ba3300813af4122055ff521728a3407d5a93bb07d307c5287088476af3f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cfitsio-4.8.0"
+    sha256 cellar: :any, sonoma: "471c473d080b6b688d559914ef9f3d532ed974a6f48ba988fabdecf2bebd428d"
   end
 
   depends_on "cmake" => :build

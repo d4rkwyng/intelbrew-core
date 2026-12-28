@@ -14,8 +14,8 @@ class Mupdf < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mupdf-1.28.7"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1563c118531fde77a843eb5a701f4998e62a84a554328183f33d17c86bff779e"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "f7ef37916b8296be7276adac810ef8c5f0d490d97b930bb9051271d820d5ee68"
   end
 
   depends_on "llvm@21" => :build # Clang 22+ issue: https://bugs.ghostscript.com/show_bug.cgi?id=709448
@@ -39,9 +39,9 @@ class Mupdf < Formula
 
   on_linux do
     depends_on "freeglut"
+    depends_on "libglvnd"
     depends_on "libx11"
     depends_on "libxext"
-    depends_on "mesa"
     depends_on "zlib-ng-compat"
   end
 

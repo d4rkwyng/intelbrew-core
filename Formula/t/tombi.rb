@@ -1,8 +1,8 @@
 class Tombi < Formula
   desc "TOML formatter, linter and language server"
   homepage "https://github.com/tombi-toml/tombi"
-  url "https://github.com/tombi-toml/tombi/archive/refs/tags/v1.12.8.tar.gz"
-  sha256 "66f6c7fd4fff014c62c2cb55ca092b0f26989112f195068094070c7f3033f1b4"
+  url "https://github.com/tombi-toml/tombi/archive/refs/tags/v1.12.9.tar.gz"
+  sha256 "9ff75ed442efad9a9429a4751cd9886633e200d3db864036fb2148d86f26274b"
   license "MIT"
   head "https://github.com/tombi-toml/tombi.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Tombi < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tombi-1.12.8"
-    sha256 cellar: :any_skip_relocation, sonoma: "4edcc1a35d1de5c7290a6272f4eed890a42c2e3728ef87364905e822324e966d"
+    manifest_sha256 "7a6a0554c4ca96a79c388733964d51b0894a575002cc033145f6b185120a8d21"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fbab52d2a036cd0b37979c4eae365f889506788d65f6ca33e4e2db7cce5c8835"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f6bf886000f7b522dd1b965310382ff14db6ddfc22e850526d3569e5b78df7b1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "03d4954065cc4980a59a8db44cd27313109fdc95797507d1329786807a9003ed"
+    sha256 cellar: :any,                 arm64_linux:       "e7ace3a4962b6e90a2c8f6e7adc1ac64e9080c48c5ce289ea4c534c9bfd36490"
+    sha256 cellar: :any,                 x86_64_linux:      "abb6229e75e22db7c3916d768d824083ca8f25d4c9f73688033555e1b409a5d4"
   end
 
   depends_on "rust" => :build

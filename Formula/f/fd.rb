@@ -4,11 +4,13 @@ class Fd < Formula
   url "https://github.com/sharkdp/fd/archive/refs/tags/v10.5.2.tar.gz"
   sha256 "8991b6504cac33c00528050622dfe3f2a0db1be1a6faf99f69b46d1a8f737dc5"
   license any_of: ["Apache-2.0", "MIT"]
+  compatibility_version 1
   head "https://github.com/sharkdp/fd.git", branch: "master"
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fd-10.5.2"
-    sha256 cellar: :any_skip_relocation, sonoma: "f842b346c0eb4aa92acfe2d4928a564180deaf71b7edae294b5d1ca6aa90664c"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "7faed0b06182022d1f57029f348f674f2f67e4c419e82656db4ea5a20dbecf8a"
   end
 
   depends_on "rust" => :build

@@ -7,11 +7,13 @@ class PiCodingAgent < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pi-coding-agent-1.12.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "1820e6607a4f16306fec61e88d8c3782448629e88f8542b8185a6eab4605d547"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "a0c5ae542331dadb0ee5165a9e5f4b8bd9b03aa449c52075658b0808ef02062b"
   end
 
+  depends_on "fd"
   depends_on "node"
+  depends_on "ripgrep"
 
   on_linux do
     depends_on "libxcb"

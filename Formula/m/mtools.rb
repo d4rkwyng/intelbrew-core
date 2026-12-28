@@ -1,15 +1,15 @@
 class Mtools < Formula
   desc "Tools for manipulating MSDOS files"
   homepage "https://www.gnu.org/software/mtools/"
-  url "https://ftpmirror.gnu.org/mtools/mtools-4.0.50.tar.gz"
-  mirror "https://ftp.gnu.org/gnu/mtools/mtools-4.0.50.tar.gz"
-  sha256 "7f078accae7551c6b3a316ccd8296357329f7bbbc09583dcd1a2bbaeb081a7a4"
+  url "https://ftpmirror.gnu.org/mtools/mtools-4.0.51.tar.gz"
+  mirror "https://ftp.gnu.org/gnu/mtools/mtools-4.0.51.tar.gz"
+  sha256 "368d0b601724513f14feed232c4deba0cf24167fdab58dd5eb3f5938e42fb817"
   license "GPL-3.0-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mtools-4.0.50"
-    sha256 cellar: :any_skip_relocation, sonoma: "729a3fc592a14fb2cf5d200c160ba11b639f71593fe2356756ecd3c5a4a2396c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mtools-4.0.51"
+    sha256 cellar: :any_skip_relocation, sonoma: "5b762730b698466c2831ab75d6cd54f263db8dff02f61b1a6874021d6aafaabc"
   end
 
   conflicts_with "mcat", because: "both install `mcat` binaries"

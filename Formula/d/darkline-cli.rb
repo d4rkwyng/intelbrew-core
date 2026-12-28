@@ -1,8 +1,8 @@
 class DarklineCli < Formula
   desc "Command-line tools for PDFs"
   homepage "https://anoma.ly/darkline/"
-  url "https://github.com/anomalyco/darkline/archive/refs/tags/v1.7.1.tar.gz"
-  sha256 "240b80567cf60af1f145dbc77918739cf6aa76998d2b4897e037912fcc3abd8f"
+  url "https://github.com/anomalyco/darkline/archive/refs/tags/v1.7.7.tar.gz"
+  sha256 "f10113847d2fa1bbdff021bf688df0456839ae81cb2c033e5331476b78967bbe"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/anomalyco/darkline.git", branch: "dev"
 
@@ -12,12 +12,12 @@ class DarklineCli < Formula
   end
 
   bottle do
-    manifest_sha256 "77db2a0a15e2877dfefb5da6e95c1f791475445ab11f086f324aca6924323c9b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "caa67f9ad728bd2b0157ac100bc62550e041c96c72a347fab8904adce5affd75"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "60f8c310e6a68d600fdb9973604ccc3c182a12956a72a29d46bece925faa7635"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c728d1bac09f7169466a935ed965f7e0bddebf8a9121381f7e02b0710611de75"
-    sha256 cellar: :any,                 arm64_linux:       "ac9a849d4781a84d9ac37075e9a75708b74cc1f42079c93d9aef25d7661baa3f"
-    sha256 cellar: :any,                 x86_64_linux:      "72d10b3af2477ac7f648a30fce1a17dc7d27009f0e791083362dc975a6a836bb"
+    manifest_sha256 "317b54326cc11adf2b38b098644da5654beff9eea35f0d0060af7445ea516ddb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "76a92af6b6ffc9af70955956cc32a70ba66c44e81f1585eb2a4c2586e30083a6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b5f38ca98565e5a97224c16202332662c4279020a098006007b0651f30d1b69d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f4e0cd5f0f97db0161909f366010a65743ebf62939a3598c17795e81e160f446"
+    sha256 cellar: :any,                 arm64_linux:       "ec88db11fa3cd5596c537b7d036ef5ccf62b41740111c03adf4f165fdda8c572"
+    sha256 cellar: :any,                 x86_64_linux:      "09645f73baab8e1d3dd3dbcdde2683a09d545eed553d537105aca27bb7591aa2"
   end
 
   depends_on "rust" => :build

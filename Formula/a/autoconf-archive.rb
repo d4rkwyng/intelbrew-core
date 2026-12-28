@@ -1,16 +1,15 @@
 class AutoconfArchive < Formula
   desc "Collection of over 500 reusable autoconf macros"
   homepage "https://savannah.gnu.org/projects/autoconf-archive/"
-  url "https://ftpmirror.gnu.org/autoconf-archive/autoconf-archive-2026.11.11.tar.xz"
-  mirror "https://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2026.11.11.tar.xz"
-  sha256 "2c18f15e2b3bb79e09622b27391df07d8608ce9f07fbfc7c1143fa683891ab26"
+  url "https://ftpmirror.gnu.org/autoconf-archive/autoconf-archive-2026.12.26.tar.xz"
+  mirror "https://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2026.12.26.tar.xz"
+  sha256 "82195c897bde411400d15addbf7c6df8c39237e3ae324b336f1beaf3b47349a9"
   license "GPL-3.0-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/autoconf-archive-2026.11.11"
-    rebuild 2
-    sha256 cellar: :any_skip_relocation, sonoma: "e97d71f44779df6d3657e6ecda7c4d76b54ffc45601fbaa0c2a80062882f0754"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/autoconf-archive-2026.12.26"
+    sha256 cellar: :any_skip_relocation, sonoma: "7c3c2f52b7df53aeeaa2063ebbec643fd5045a3b96055934d5fe74b8b1b37780"
   end
 
   depends_on "texinfo" => :build
@@ -21,7 +20,7 @@ class AutoconfArchive < Formula
 
   def install
     # Build `:all` bottle
-    contain_homebrew_prefix = %w[ChangeLog doc/ax_boost_base.texi doc/autoconf-archive.info-1 m4/ax_boost_base.m4]
+    contain_homebrew_prefix = %w[ChangeLog m4/ax_boost_base.m4 doc/autoconf-archive.info]
     inreplace contain_homebrew_prefix, "/opt/homebrew", HOMEBREW_PREFIX
 
     system "./configure", *std_configure_args

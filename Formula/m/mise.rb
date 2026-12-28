@@ -1,8 +1,8 @@
 class Mise < Formula
   desc "Polyglot runtime manager (asdf rust clone)"
   homepage "https://mise.jdx.dev/"
-  url "https://github.com/jdx/mise/archive/refs/tags/v2026.12.17.tar.gz"
-  sha256 "5d1323e746f74cdf68f497cff6c2bee266ae9b68405adb120e0ac618e6606795"
+  url "https://github.com/jdx/mise/archive/refs/tags/v2026.12.20.tar.gz"
+  sha256 "d27e7108c47bc1070b2b67787b6d0bd131619948d1a1abb632e2a66cd668383e"
   license "MIT"
   head "https://github.com/jdx/mise.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Mise < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mise-2026.12.17"
-    sha256 cellar: :any_skip_relocation, sonoma: "fdc0dae8205502170fa84f90df418997b6e8ca61950486fcf26b48f00aabe9b3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mise-2026.12.20"
+    sha256 cellar: :any_skip_relocation, sonoma: "0ea69f56eeb3735d0aaf129b65273804830db25c0675f5601336d4654d6f6cf6"
   end
 
   depends_on "cmake" => :build

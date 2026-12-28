@@ -4,7 +4,7 @@ class Gdal < Formula
   url "https://github.com/OSGeo/gdal/releases/download/v3.13.4/gdal-3.13.4.tar.gz"
   sha256 "5322358853bffd5d62f1123cfffb54197cfef71fb750fc5b5d549ad795f005ca"
   license "MIT"
-  revision 1
+  revision 2
   compatibility_version 2
 
   livecheck do
@@ -13,8 +13,8 @@ class Gdal < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gdal-3.13.4_1"
-    sha256 sonoma: "3f12757da2dff1d0c7f04047c5e5d0c18854925d65cab2ab7c69321d104a647b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gdal-3.13.4_2"
+    sha256 sonoma: "4457d4d2bd486b77502c07a33f1fa861974155a933b359b064b51a6d1b6c3067"
   end
 
   head do

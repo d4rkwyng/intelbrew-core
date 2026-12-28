@@ -4,7 +4,7 @@ class Node < Formula
   url "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.xz"
   sha256 "d8c56403ffefb6540335541eb03261a3bb107ada6f4f5798b39890f35556e1f7"
   license "MIT"
-  revision 2
+  revision 3
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
 
@@ -14,9 +14,8 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node-26.15.1_2"
-    rebuild 1
-    sha256 sonoma: "078fefda1221faf1ff743657fa6786cd09eaa12e877e24e9955190c2ed64f460"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/node-26.15.1_3"
+    sha256 sonoma: "3363bb63031f762acaba8ca26f68cddaa92efc628b787243433df31c76d7c50b"
   end
 
   depends_on "highway" => :build
