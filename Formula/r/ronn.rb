@@ -4,7 +4,7 @@ class Ronn < Formula
   url "https://github.com/rtomayko/ronn/archive/refs/tags/0.7.3.tar.gz"
   sha256 "808aa6668f636ce03abba99c53c2005cef559a5099f6b40bf2c7aad8e273acb4"
   license "MIT"
-  revision 5
+  revision 6
   compatibility_version 1
 
   livecheck do
@@ -13,13 +13,12 @@ class Ronn < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ronn-0.7.3_5"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d0f11d962a774913304528e89382652a6b8f6d36ad772b65c153a78f0279e396"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ronn-0.7.3_6"
+    sha256 cellar: :any, sonoma: "388b0c6dbbe4f12898eafb918c6a78c2ea7ca6879901c7c32c1fe5a2eddff24f"
   end
 
   depends_on "groff" => :test
-  depends_on "ruby"
+  depends_on "ruby@4.0" # hpricot does not build with Ruby 4.1
 
   on_linux do
     depends_on "util-linux" => :test # for `col`

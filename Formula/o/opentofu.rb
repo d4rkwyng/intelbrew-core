@@ -1,15 +1,15 @@
 class Opentofu < Formula
   desc "Drop-in replacement for Terraform. Infrastructure as Code Tool"
   homepage "https://opentofu.org/"
-  url "https://github.com/opentofu/opentofu/archive/refs/tags/v1.13.13.tar.gz"
-  sha256 "a2c28128e38dabc5f0bf9c3de4ae02128cc9cf9be47b041ecfcc77b1d48e35b7"
+  url "https://github.com/opentofu/opentofu/archive/refs/tags/v1.13.14.tar.gz"
+  sha256 "aa3f27f4fb16c1ed266f98d56e87deab384eb4765557341bf2349fef88e1320d"
   license "MPL-2.0"
   compatibility_version 1
   head "https://github.com/opentofu/opentofu.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opentofu-1.13.13"
-    sha256 cellar: :any_skip_relocation, sonoma: "42f14812aada77a265b79bf774bc7b8c5fe71d6ef4634f042882a2e6c11a93f3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/opentofu-1.13.14"
+    sha256 cellar: :any_skip_relocation, sonoma: "3d67188be9a93e29e6c1ab082393fec12091db88a547236042b3ee0202796356"
   end
 
   depends_on "go" => :build

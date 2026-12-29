@@ -14,8 +14,8 @@ class Openldap < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openldap-2.7.2"
-    rebuild 1
-    sha256 sonoma: "ab5bd9cf4674c8afe60c300eb62d9e92ecdac4d00ea7c9e0ca12317527112b99"
+    rebuild 2
+    sha256 sonoma: "41c90d8f393cda4816552e41cfad675120ae8f05903ad92669c0b1cef34167a1"
   end
 
   keg_only :provided_by_macos
@@ -30,7 +30,7 @@ class Openldap < Formula
   end
 
   on_linux do
-    depends_on "util-linux"
+    depends_on "libuuid"
   end
 
   fails_with :clang do

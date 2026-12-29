@@ -3,15 +3,15 @@ class Vapoursynth < Formula
 
   desc "Video processing framework with simplicity in mind"
   homepage "https://www.vapoursynth.com"
-  url "https://files.pythonhosted.org/packages/25/2e/1a5cb192ce26077c5afe9056a11b3a2d936c4e413b4fec5eee74d45bdb01/vapoursynth-82.tar.gz"
-  sha256 "1128316620890ba8e5b69c924a665f98001b2ba4230dadead0f296446ea71843"
+  url "https://files.pythonhosted.org/packages/e4/9d/b6cd6efdcb337aacd3a18726a9f9dd2b82c58434caf50826378de81960da/vapoursynth-83.tar.gz"
+  sha256 "f3aa83bb4497893f3183b69393edb2ebd2fa904696e11f0f2341ba3b9d87f365"
   license "LGPL-2.1-or-later"
   compatibility_version 2
   head "https://github.com/vapoursynth/vapoursynth.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vapoursynth-82"
-    sha256 cellar: :any, sonoma: "3272d6ba24b23674105f7960002d95bc24804be881f86aa5053d8adcd47b1668"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vapoursynth-83"
+    sha256 cellar: :any, sonoma: "c4d5e3c30c2d88f78145beefa7699ba5967158e8bb75976c1f6a0f8aa8278bc2"
   end
 
   depends_on "ninja" => :build
@@ -34,8 +34,8 @@ class Vapoursynth < Formula
 
   # Upstream pins the shader compiler to keep the accepted GLSL dialect stable.
   resource "glslang" do
-    url "https://github.com/KhronosGroup/glslang/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz"
-    sha256 "cda24ec765e6d2845d106b7caa593f34127195a88524cf87821ff0088fb6edec"
+    url "https://github.com/KhronosGroup/glslang/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz"
+    sha256 "c0e4fff6c3399ef024b01c26153763e31ac82306709c5fb02da43f37407d1e4c"
 
     livecheck do
       url :url

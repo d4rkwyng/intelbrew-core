@@ -19,14 +19,9 @@ class E2fsprogs < Formula
   end
 
   bottle do
-    manifest_sha256 "d151bc1c590672faaa332a080f21ea4cc54a35e7bfc4a4d870f3ad408abdc377"
-    sha256 arm64_golden_gate: "0973c1fb0fbc8a20d7890376c52e992ba79433ee7e3fd79a43639f318bf35ee2"
-    sha256 arm64_tahoe:       "f8024861ae8b5a645374d7960a5b5e3c41576c792712925d55deb186a74a1d06"
-    sha256 arm64_sequoia:     "753c95aef34725e1bc3a4778a6c3073596b8b3a2b32bb18ec4f361fce747813b"
-    sha256 arm64_sonoma:      "c2c812d2da0ef0aa70a6f4962c832fd6636efad99344941ce0654173e7c8a297"
-    sha256 sonoma:            "5985432543778c6ebd6358ecaa2f9fb508c1a9cc6393117597d505b489d8a7a3"
-    sha256 arm64_linux:       "7dc8e4683b77882347b8dcd2cc2b82f2943fca8c30db51795bf33d2f260fd7f5"
-    sha256 x86_64_linux:      "28c57ec49ba06d7c371755737e6ab04a23fa733ef82a83b05a9da2871e8f8215"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/e2fsprogs-1.47.4"
+    rebuild 1
+    sha256 sonoma: "db4f665c9f9d3ad8192fc144d04eea588002a38cc9b4179c3966d72ca75329c9"
   end
 
   keg_only :shadowed_by_macos
@@ -40,7 +35,8 @@ class E2fsprogs < Formula
   on_linux do
     keg_only "it conflicts with the bundled copy in `krb5`"
 
-    depends_on "util-linux"
+    depends_on "libuuid"
+    depends_on "util-linux" # for libblkid
   end
 
   deny_network_access!

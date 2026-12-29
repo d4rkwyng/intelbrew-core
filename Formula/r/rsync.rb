@@ -1,15 +1,15 @@
 class Rsync < Formula
   desc "Utility that provides fast incremental file transfer"
   homepage "https://rsync.samba.org/"
-  url "https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz"
-  mirror "https://rsync.samba.org/ftp/rsync/rsync-3.5.2.tar.gz"
-  sha256 "a10d591825251e070f74c98df3daad195def4ed81b4a2de16169026aea33f6c8"
+  url "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz"
+  mirror "https://rsync.samba.org/ftp/rsync/rsync-3.5.3.tar.gz"
+  sha256 "5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446"
   license "GPL-3.0-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rsync-3.5.2"
-    sha256 cellar: :any, sonoma: "283a1623ffe9c142a7d68571e5822fb6a39328a903b0927b46c77ea21b551e58"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rsync-3.5.3"
+    sha256 cellar: :any, sonoma: "0c83339a71088f87123fe2f8290f4c06ac43ba038d0302ac131cd2efc0e9855d"
   end
 
   depends_on "libidn2"

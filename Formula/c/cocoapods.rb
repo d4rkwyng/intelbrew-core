@@ -4,12 +4,11 @@ class Cocoapods < Formula
   url "https://github.com/CocoaPods/CocoaPods/archive/refs/tags/1.17.0.tar.gz"
   sha256 "1a3e63e815e61ad7661326d6e6ba2593328a596ceb94953d4388e3fe01e27f90"
   license "MIT"
-  revision 1
+  revision 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cocoapods-1.17.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "cf155276a3b4e78da16d0829f1f098dc041074b2259cedd02c089a872e5f656a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cocoapods-1.17.0_2"
+    sha256 cellar: :any, sonoma: "4588114f0c55f2fc31a56df9daa9000d557d98c073d3be928cb65711babd2da8"
   end
 
   depends_on "pkgconf" => :build

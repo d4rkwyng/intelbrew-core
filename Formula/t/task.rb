@@ -14,8 +14,8 @@ class Task < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/task-3.6.0"
-    rebuild 1
-    sha256 sonoma: "cdf004daa64009a9932c9eb06af601e23debbc4db20974ac05bf024f05ecad4b"
+    rebuild 2
+    sha256 sonoma: "ef787b181f3064a60d4fd98d6ddabada9be04aa164d31c6a53d38b7d064fdc93"
   end
 
   depends_on "cmake" => :build
@@ -23,8 +23,7 @@ class Task < Formula
   depends_on "rust" => :build
 
   on_linux do
-    depends_on "readline"
-    depends_on "util-linux"
+    depends_on "libuuid"
   end
 
   conflicts_with "go-task", because: "both install `task` binaries"

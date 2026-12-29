@@ -20,8 +20,8 @@ class Wget < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wget-1.25.0_2"
-    rebuild 1
-    sha256 sonoma: "e03c724236e1800bcee208b9733a751fc8a470a858f74696e9a9a94c4c9f4e13"
+    rebuild 2
+    sha256 sonoma: "a1fe239ee2055da5c18476db3e04e8f61c93cfa59590d3dfca91e7ff17584051"
   end
 
   head do
@@ -43,7 +43,7 @@ class Wget < Formula
   end
 
   on_linux do
-    depends_on "util-linux"
+    depends_on "libuuid"
     depends_on "zlib-ng-compat"
   end
 

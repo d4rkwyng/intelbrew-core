@@ -1,21 +1,15 @@
 class Jbig2enc < Formula
   desc "JBIG2 encoder (for monochrome documents)"
   homepage "https://github.com/agl/jbig2enc"
-  url "https://github.com/agl/jbig2enc/archive/refs/tags/0.32.tar.gz"
-  sha256 "5b3b1c48617e5b1608f916a78038ea867a2c9eb20c2ff34a78a48a243f655c2a"
+  url "https://github.com/agl/jbig2enc/archive/refs/tags/0.33.tar.gz"
+  sha256 "89a2b5589a13ac3360a9d2c8dd4062597d36de811930cfce6fba2344ebfc12db"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/agl/jbig2enc.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bc6dbe32eb44de4d3ad5e38d7b020182b875a579419a57cded3c955f15de1a7e"
-    sha256 cellar: :any, arm64_golden_gate: "de1fc3035b341db7402aec6a478180c5c1a12434c78727575e0fd62aec4bfba5"
-    sha256 cellar: :any, arm64_tahoe:       "9fd3c0c264b30f2a02ab8b89ac8e684ab515cd44e88cb14f679c99d25c092354"
-    sha256 cellar: :any, arm64_sequoia:     "2c317add0084e4ea90899553bd9fd59ae0fed098471da10fc94c8b01bae45973"
-    sha256 cellar: :any, arm64_sonoma:      "961556bab15d1a444bcafbd269ec257cbce72a7af3895e3fd42f728ef8b4d8d3"
-    sha256 cellar: :any, sonoma:            "b6a585484142a139e3f4098e73b93b3f47582906ee13e1c14c1c36fb86ec3d52"
-    sha256 cellar: :any, arm64_linux:       "b9a2c69947b0a64fe0345887b7a1f0cc28839cb3b2eb20dd3b8936e444a8b748"
-    sha256 cellar: :any, x86_64_linux:      "a8268db37b8aa99d56d32848d58420d851728275a699b0ef7520035c79d45f8b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jbig2enc-0.33"
+    sha256 cellar: :any, sonoma: "f97ee4c240c597197d3b6d7a07f355ca4d8e830154bd9a94eac4cc8b412c2955"
   end
 
   depends_on "autoconf" => :build

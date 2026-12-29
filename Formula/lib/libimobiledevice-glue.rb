@@ -1,16 +1,15 @@
 class LibimobiledeviceGlue < Formula
   desc "Library with common system API code for libimobiledevice projects"
   homepage "https://libimobiledevice.org/"
-  url "https://github.com/libimobiledevice/libimobiledevice-glue/releases/download/1.3.3/libimobiledevice-glue-1.3.3.tar.bz2"
-  sha256 "920ce01382a32695f49b23292b4979a03f0afd16c58e8755d8b7f41804acc1a9"
+  url "https://github.com/libimobiledevice/libimobiledevice-glue/releases/download/1.4.0/libimobiledevice-glue-1.4.0.tar.bz2"
+  sha256 "45904c8efa24e94f2dec1a13bb157daf894c76719d791b9ec12767eb1487a23b"
   license "LGPL-2.1-or-later"
   compatibility_version 1
   head "https://github.com/libimobiledevice/libimobiledevice-glue.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libimobiledevice-glue-1.3.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "d6cdd03879f2a3c6312719cf4338333c6185692591bb502b9e57b0f29a5d5f5f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libimobiledevice-glue-1.4.0"
+    sha256 cellar: :any, sonoma: "53528e695ef51f9c6f91ab057c0c90a3b56050baed2ca0ff1522fa47724fc23a"
   end
 
   depends_on "autoconf" => :build

@@ -1,14 +1,14 @@
 class Freerdp < Formula
   desc "X11 implementation of the Remote Desktop Protocol (RDP)"
   homepage "https://www.freerdp.com/"
-  url "https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.0.tar.gz"
-  sha256 "9434c15d96864f2e5693750bf87093c1fba29f89476d4bb61a5702d5955938f8"
+  url "https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.1.tar.gz"
+  sha256 "ac5139949c079ffb1ad8ff3dd25df0746f15bd41efd072dbbd66eb0e229e9e77"
   license "Apache-2.0"
   head "https://github.com/FreeRDP/FreeRDP.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/freerdp-3.35.0"
-    sha256 sonoma: "f083faf966738ec2a93be079b7091b23e1cc5c100ecccb56d5084bdd0d3623a2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/freerdp-3.35.1"
+    sha256 sonoma: "d1fddd5cf46b9ee7558a0c2ab63f484ed2a0f234b7b655ddcb1fe065081a6780"
   end
 
   depends_on "cmake" => :build

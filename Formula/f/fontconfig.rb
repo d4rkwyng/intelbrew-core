@@ -22,7 +22,8 @@ class Fontconfig < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fontconfig-2.19.0"
-    sha256 sonoma: "c6c0fb178094362f248916050171bdffe2acffa1fce5ca8cea038bdba183c664"
+    rebuild 1
+    sha256 sonoma: "b6a9dae24016174e28c1c1813480c3506512defed54fd27827550023834396d4"
   end
 
   depends_on "gettext" => :build
@@ -72,7 +73,9 @@ class Fontconfig < Formula
   end
 
   post_install_steps do
-    run "fc-cache", args: ["--force", "--really-force", "--verbose"], base: :bin
+    # Clear the caches instead of using `--force`, which adds a two second sleep
+    remove "cache/fontconfig/*.cache-*", base: :var
+    run "fc-cache", args: ["--verbose"], base: :bin
   end
 
   test do

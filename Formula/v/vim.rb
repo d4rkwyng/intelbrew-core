@@ -5,6 +5,7 @@ class Vim < Formula
   url "https://github.com/vim/vim/archive/refs/tags/v9.2.1611.tar.gz"
   sha256 "a4478176d1fc0d3adcef3ccdb32c72c8fd6179773253508d359e293613376be4"
   license "Vim"
+  revision 1
   compatibility_version 1
   head "https://github.com/vim/vim.git", branch: "master"
 
@@ -21,8 +22,8 @@ class Vim < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1611"
-    sha256 sonoma: "fffcea2098ec680ebe430caa9c08ef22c66f19db73fbfe89d47a23e7828f0ed1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vim-9.2.1611_1"
+    sha256 sonoma: "edab215d267db3b03baaf6fc7fee1993ecfef2a94455ccdbdece2b119754705c"
   end
 
   depends_on "gettext" => :build

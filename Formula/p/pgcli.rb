@@ -3,23 +3,21 @@ class Pgcli < Formula
 
   desc "CLI for Postgres with auto-completion and syntax highlighting"
   homepage "https://pgcli.com/"
-  url "https://files.pythonhosted.org/packages/3e/bd/66e94c76c8e3e52d9194eec079ab2b7a253896e6b1422d0c726094955299/pgcli-4.7.1.tar.gz"
-  sha256 "195d00ae994c89d43ed8e570ddfa0a9fb6105e6b783dfc1eb6cea9b326dc3346"
+  url "https://files.pythonhosted.org/packages/7e/17/dec89d8118088ac9e4d72e92b9ea7a994339dfaa2f4954c01e82b3498733/pgcli-4.8.1.tar.gz"
+  sha256 "620e4554f3457b55db16949224349b5aa7c0e968eefab9d87c621f332bebf557"
   license "BSD-3-Clause"
-  revision 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pgcli-4.7.1_1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "f1789b24e45e83ae45ed81366ab449da2cd22f23595dc32dcd4183fa9d9a1b0f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pgcli-4.8.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "046505c518362135bdc748ed17aedc5a4bbc4cbc2449ca7e20b9420ac09c0f9d"
   end
 
   depends_on "libpq"
   depends_on "python@3.15"
 
   resource "cli-helpers" do
-    url "https://files.pythonhosted.org/packages/e1/92/b102963bb05785dfb836d68d055693a0ac888c6b5a694aa39d69c4ec4e51/cli_helpers-2.16.0.tar.gz"
-    sha256 "0031705ca2771e9eeb0043c0cd0e2a3ac2e23120b3ab8325db6aab2ada52aa74"
+    url "https://files.pythonhosted.org/packages/d6/bc/344aff5ec6151b047d9cfdaebf2d59e1733115f6c4338530b0199bbc540f/cli_helpers-3.1.0.tar.gz"
+    sha256 "9f45f294511ed2cb7638ae87034c781df98ac3db227776ce7bad64a491cbcd23"
   end
 
   resource "click" do
@@ -43,13 +41,13 @@ class Pgcli < Formula
   end
 
   resource "psycopg" do
-    url "https://files.pythonhosted.org/packages/ec/4b/efb6c1e76188dac8eae5cf0f097eac7fc0af28691225bb673e3a19804a30/psycopg-3.3.10.tar.gz"
-    sha256 "29583a16c32c3472839df753e4297ce1b02511b3b0204d7f8e90c53de6a1d972"
+    url "https://files.pythonhosted.org/packages/dd/4d/f5955b4ab84f3625b65c54748def895646da82b5c98a89c59680401245c0/psycopg-3.3.11.tar.gz"
+    sha256 "4def5804265c295cf4ceb25687864f9e1dcb10960d2aa3696f00976e8c4583c4"
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "setproctitle" do

@@ -12,8 +12,8 @@ class PostgresqlAT16 < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/postgresql@16-16.16"
-    rebuild 2
-    sha256 sonoma: "61d08e1a943438ea42bfb8f3e5dd775de7efd5f66fa189a0dec30143f0aefc85"
+    rebuild 3
+    sha256 sonoma: "b961e0c521c02d691c13229e559702a3d4b88e77958890a562ee37e7181bcc16"
   end
 
   keg_only :versioned_formula
@@ -45,8 +45,8 @@ class PostgresqlAT16 < Formula
   end
 
   on_linux do
+    depends_on "libuuid"
     depends_on "linux-pam"
-    depends_on "util-linux"
     depends_on "zlib-ng-compat"
   end
 

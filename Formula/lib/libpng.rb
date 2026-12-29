@@ -13,8 +13,8 @@ class Libpng < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libpng-1.6.59"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "105da4bee9af4c93e697e67a95fa50505ad99b968964c85b2b7298b6609a3366"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "518d89f049409ea84c3a6a5e0ce2853f0ce5f6176896a1f5c9012e9517d740bf"
   end
 
   head do
@@ -46,7 +46,7 @@ class Libpng < Formula
     system "make", "install"
 
     # Avoid rebuilds of dependants that hardcode this path.
-    inreplace lib/"pkgconfig/libpng.pc", prefix, opt_prefix
+    inreplace [bin/"libpng-config", lib/"pkgconfig/libpng.pc"].map(&:realpath), prefix, opt_prefix
   end
 
   test do

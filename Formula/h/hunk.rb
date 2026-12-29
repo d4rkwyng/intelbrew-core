@@ -1,8 +1,8 @@
 class Hunk < Formula
   desc "Review-first terminal diff viewer for agent-authored changesets"
   homepage "https://hunk.dev/"
-  url "https://github.com/modem-dev/hunk/archive/refs/tags/v0.26.0.tar.gz"
-  sha256 "d8348c4ccbf4f71d520decfd7e8e9c4432bb5702c73ea8f8f7e869e654520a99"
+  url "https://github.com/modem-dev/hunk/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "176ac726d22637d17d037738bcf73d53ed2091d416448f4581e50f179a8e55eb"
   license "MIT"
   head "https://github.com/modem-dev/hunk.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Hunk < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hunk-0.26.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "6a83c0a9eb5a8d86905e5c277f4f4955e4b6c8b0979e1155a8730c2ba780fc2f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hunk-0.27.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "a27e0a7d0a5d190e017b027b3c6a4fb83c0cdc5de4deda9fdbd06f98ba5e3ca1"
   end
 
   depends_on "bun" => :build

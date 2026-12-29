@@ -1,8 +1,8 @@
 class Libksba < Formula
   desc "X.509 and CMS library"
   homepage "https://www.gnupg.org/related_software/libksba/"
-  url "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2"
-  sha256 "c7e7cf0fa8c556bcd80758bf2dc842bc023fd07461ea684789029db4252c1122"
+  url "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.3.tar.bz2"
+  sha256 "56738cd7b2cf8f614dd3e6da5d54108b94c554d902054426ed479b92986c7217"
   license any_of: ["LGPL-3.0-or-later", "GPL-2.0-or-later"]
   compatibility_version 1
 
@@ -12,8 +12,8 @@ class Libksba < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libksba-1.9.2"
-    sha256 cellar: :any, sonoma: "39f8452d73798abe7c5e98d60555d324ab67e0ca53185f47af89af2f176baf6c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libksba-1.9.3"
+    sha256 cellar: :any, sonoma: "d1272626f5977bd6d598f6df75b208b7a1acdfee68de0edb7490687abb32957b"
   end
 
   depends_on "libgpg-error"

@@ -4,6 +4,7 @@ class Fastlane < Formula
   url "https://github.com/fastlane/fastlane/archive/refs/tags/2.243.0.tar.gz"
   sha256 "77e1b10dd94e3aa1e6ab4bf8cf0774a541b98c63eb9c7ff4493835fd665926b9"
   license "MIT"
+  revision 1
   head "https://github.com/fastlane/fastlane.git", branch: "master"
 
   livecheck do
@@ -12,9 +13,8 @@ class Fastlane < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastlane-2.243.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "6279b9013ae22633842cfafd39a7f10cd669f681f483c051e0227c71b26b9ddc"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastlane-2.243.0_1"
+    sha256 cellar: :any, sonoma: "a5bbc219403eb269ef4a79dfe2dfa051aa175f048a6425abf6a33b5660f68c4a"
   end
 
   depends_on "openssl@4"

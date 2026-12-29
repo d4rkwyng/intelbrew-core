@@ -1,14 +1,13 @@
 class Codeburn < Formula
   desc "See where your AI coding tokens go - by task, tool, model, and project"
   homepage "https://codeburn.app/"
-  url "https://registry.npmjs.org/codeburn/-/codeburn-0.9.29.tgz"
-  sha256 "7ac5268110cd8df5e1053e5082554f1c56fa3a98c5b055db6c2e3631137b7a5d"
+  url "https://registry.npmjs.org/codeburn/-/codeburn-0.10.1.tgz"
+  sha256 "2790731c438da88430bd931ff91cc0599da5858e25458309ec856ead5c78aa12"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/codeburn-0.9.29"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "35b68010f4366c316dcfd096ca64638c63ba0570d568308d2b8a27551a421297"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/codeburn-0.10.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "d5906c07bc0599b4b8f4c2337d5a459a501fcc8f2b7329904d1f830762382a2f"
   end
 
   depends_on "node"

@@ -11,12 +11,9 @@ class Rustscan < Formula
   end
 
   bottle do
-    manifest_sha256 "40e64de6fcb91417ba6bd2ee29c8171d6b10dddf7da1d1b0240adaeaa61f7af8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "38a953d58e70f866b4342ad56f5fcd3b82937f51123d01e7a385591d96ed451b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "143d9160ef7ec350772d03bec070a2bc59838484b0aa621867c082fe9040e04c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "963c4faced555a4a5fd42d147aaea440767f1b5e076381b5edc6362e7251f9b4"
-    sha256 cellar: :any,                 arm64_linux:       "8e6717d47066e58ce280d2b6ee2365d43860a33b336a5222ce204f66ea3e0c1c"
-    sha256 cellar: :any,                 x86_64_linux:      "1dcd29ab61fecd044dde95c7c4e2a8884c72dc76d0f2fa6ad26a79c3450d2a40"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rustscan-4.0.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "a2a3b8cc8995fdf4b3fda1d62e9c5f8d3df7222dbcf7826bcfd3ef286b2ee694"
   end
 
   depends_on "rust" => :build

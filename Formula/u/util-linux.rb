@@ -12,6 +12,7 @@ class UtilLinux < Formula
     "LGPL-2.1-or-later",
     :public_domain,
   ]
+  revision 1
   compatibility_version 1
 
   # The directory listing where the `stable` archive is found uses major/minor
@@ -25,14 +26,17 @@ class UtilLinux < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/util-linux-2.42.4"
-    rebuild 1
-    sha256 sonoma: "5ee63febde60a5d8ff0623e5629f698a071194a5f3a5bb878ea5d5b52c44754e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/util-linux-2.42.4_1"
+    sha256 sonoma: "26ac3bc6d0392e094305491df53e8b912970ce61a2ecc2e99f98f19c4d2d981e"
   end
 
-  keg_only :shadowed_by_macos, "macOS provides the uuid.h header"
+  keg_only :shadowed_by_macos, "macOS provides BSD utilities"
 
+  depends_on "autoconf" => :build
+  depends_on "automake" => :build
+  depends_on "libtool" => :build
   depends_on "pkgconf" => :build
+  depends_on "libuuid"
 
   uses_from_macos "libxcrypt"
   uses_from_macos "ncurses"
@@ -55,6 +59,17 @@ class UtilLinux < Formula
   deny_network_access!
 
   def install
+    # Homebrew-specific workaround to avoid building another `libuuid`.
+    # `--disable-libuuid` should not be used as that will disable utilities too.
+    # This workaround can be avoided if Homebrew supports split/subpackage
+    inreplace_libadd_files = %w[
+      disk-utils/Makemodule.am
+      libfdisk/src/Makemodule.am
+      misc-utils/Makemodule.am
+    ]
+    inreplace inreplace_libadd_files, /\blibuuid\.la\b/, "-luuid"
+    inreplace "Makefile.am", %r{^include libuuid/Makemodule.am}, "# \\0"
+
     args = %W[--disable-silent-rules --disable-asciidoc --with-bashcompletiondir=#{bash_completion}]
 
     if OS.mac?
@@ -68,7 +83,6 @@ class UtilLinux < Formula
       args << "--disable-wall" # already comes with macOS
       args << "--disable-liblastlog2" # does not build on macOS
       args << "--disable-libmount" # does not build on macOS
-      args << "--enable-libuuid" # conflicts with ossp-uuid
     else
       args << "--disable-use-tty-group" # Fix chgrp: changing group of 'wall': Operation not permitted
       args << "--disable-kill" # Conflicts with coreutils.
@@ -82,11 +96,9 @@ class UtilLinux < Formula
       args << "--without-python"
     end
 
+    system "autoreconf", "--force", "--install", "--verbose"
     system "./configure", *args, *std_configure_args
-
-    install_args = []
-    install_args << "LDFLAGS=-lm" if OS.linux?
-    system "make", "install", *install_args
+    system "make", "install"
   end
 
   def caveats

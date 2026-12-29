@@ -1,14 +1,14 @@
 class Tmuxinator < Formula
   desc "Manage complex tmux sessions easily"
   homepage "https://github.com/tmuxinator/tmuxinator"
-  url "https://github.com/tmuxinator/tmuxinator/archive/refs/tags/v3.4.4.tar.gz"
-  sha256 "4271e36b297049db248e47dfdf2fa34bb9c33815cb1a479035fa5c7e969c1b35"
+  url "https://github.com/tmuxinator/tmuxinator/archive/refs/tags/v3.5.0.tar.gz"
+  sha256 "86d0e8f9362c462bc28963a7598a7a2806eb827822c1637e02c953064ff5cf88"
   license "MIT"
   head "https://github.com/tmuxinator/tmuxinator.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tmuxinator-3.4.4"
-    sha256 cellar: :any_skip_relocation, sonoma: "4336119deea48251cad1efaf3ac21c9f7b25a592a5c9fde9f239d2197b61b0dd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tmuxinator-3.5.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "8b59f3775c65d6b9949834b46888fa46af6859ab3f4a2ebbe8e7c2225c8f8f09"
   end
 
   depends_on "ruby"
@@ -41,6 +41,8 @@ class Tmuxinator < Formula
   end
 
   test do
+    ENV["EDITOR"] = "true"
+
     version_output = shell_output("#{bin}/tmuxinator version")
     assert_match "tmuxinator #{version}", version_output
 
