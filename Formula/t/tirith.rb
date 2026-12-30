@@ -1,8 +1,8 @@
 class Tirith < Formula
   desc "Detect terminal injection, homograph, and pipe-to-shell attacks"
   homepage "https://tirith.sh/"
-  url "https://github.com/sheeki03/tirith/archive/refs/tags/v0.5.4.tar.gz"
-  sha256 "a5f11e1b012adf5ed1322201eb304ff0af4c7e7315e4c36fc0649d3450f2d68c"
+  url "https://github.com/sheeki03/tirith/archive/refs/tags/v0.5.5.tar.gz"
+  sha256 "3e7e7df628ef15f5d8a668e4aeb12760eeaf6b3d0c1b4a007124fb19de0dc168"
   license "AGPL-3.0-only"
   compatibility_version 1
   head "https://github.com/sheeki03/tirith.git", branch: "main"
@@ -13,8 +13,8 @@ class Tirith < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tirith-0.5.4"
-    sha256 cellar: :any_skip_relocation, sonoma: "5cc93197c39bb029f0447969e7d398e083dd21af48e2e71f02f0f43f0bd18bd4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/tirith-0.5.5"
+    sha256 cellar: :any_skip_relocation, sonoma: "bf4c9c1f67f27e462cb0ca518e330ce0e43409d9ff0f44ff7932924fe2bd70ee"
   end
 
   depends_on "rust" => :build

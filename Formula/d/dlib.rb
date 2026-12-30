@@ -13,12 +13,9 @@ class Dlib < Formula
   end
 
   bottle do
-    manifest_sha256 "0089776eb5d70aa008c82cdb0f456d76c9c7e2e68332868591d4bfb5768cc9fb"
-    sha256 cellar: :any, arm64_golden_gate: "b6f6b2ed845eda910d5b67434ea9909cb70a5cc08fd5f1e70f04fe2e0e48b27e"
-    sha256 cellar: :any, arm64_tahoe:       "c06e88b703bd85b9c2909ce4c683972ea65eb5361f2f00c96bc2f7a5b13bc687"
-    sha256 cellar: :any, arm64_sequoia:     "e429fc1cbf6dcc70f37abb4d99b42e53f40724880d4145a29e6bdbd296087534"
-    sha256 cellar: :any, arm64_linux:       "cf54d2a5a4d922981183c0f803e3ae6ee195835a9a5d720dbb559a25c8ca7ab6"
-    sha256 cellar: :any, x86_64_linux:      "f910d266fe85af8dbbad6a504075db4cdeab6e3c8ee52723f6c5d8af88d28065"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/dlib-20.1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "a72cd46fda8441275af5434b6ada53a082473161da80152523c9df37526fb036"
   end
 
   depends_on "cmake" => :build

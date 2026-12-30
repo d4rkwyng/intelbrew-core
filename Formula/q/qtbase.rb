@@ -22,7 +22,8 @@ class Qtbase < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtbase-6.12.1"
-    sha256 cellar: :any, sonoma: "3b24ce74c3f8633a72d0aa2e9d47a8cd1cf4f21bce4a360deba8ec1fcfa180b8"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "26c9da18dbc712950e993eca2d948f742e530ebeec972ad017804db28adcfbc8"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -58,12 +59,12 @@ class Qtbase < Formula
     depends_on "gdk-pixbuf"
     depends_on "gtk+3"
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libice"
     depends_on "libsm"
     depends_on "libx11"
     depends_on "libxcb"
     depends_on "libxkbcommon"
-    depends_on "mesa"
     depends_on "pango"
     depends_on "systemd"
     depends_on "wayland"

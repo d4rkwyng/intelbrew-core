@@ -8,8 +8,8 @@ class Colmap < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/colmap-4.2.1_5"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "2fadb01402c0c8cbfe075e0226fcb43bc4970f7ae3ff81a0f3fa0e2544cea9a2"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "46b61306adc320a803032e332a9b178dff5b6828f3002c0be087a7790f5e4de2"
   end
 
   depends_on "cgal" => :build
@@ -39,7 +39,7 @@ class Colmap < Formula
   end
 
   on_linux do
-    depends_on "mesa"
+    depends_on "libglvnd"
   end
 
   # TODO: Restore the poselib dependency when a release includes the required solvers.

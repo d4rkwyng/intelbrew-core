@@ -1,15 +1,14 @@
 class AutoEditor < Formula
   desc "Effort free video editing!"
   homepage "https://auto-editor.com"
-  url "https://github.com/WyattBlue/auto-editor/archive/refs/tags/31.13.0.tar.gz"
-  sha256 "f02644e2253bb073f50d12fa6cd1343ffef9b956774da2fb88eec5c629869627"
+  url "https://github.com/WyattBlue/auto-editor/archive/refs/tags/31.14.0.tar.gz"
+  sha256 "94c1976193df1df68ce07d20b7f2aa9e222fea617c1e00c749e5f068b02d271a"
   license "Unlicense"
   head "https://github.com/WyattBlue/auto-editor.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/auto-editor-31.13.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "27966a4a1fea237b5b9ea896f58d77999a787cdad28f4ef58919e1ede072ba50"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/auto-editor-31.14.0"
+    sha256 cellar: :any, sonoma: "32a8d3a2ef4e1f15978279581d552b495acdb80603324e39b97dd7b217b34ba7"
   end
 
   depends_on "nim" => :build

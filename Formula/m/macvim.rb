@@ -26,10 +26,9 @@ class Macvim < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "856f686dd470bf36c21ae713524a12dcab8062a48b12f7f6580ea8eab1d7bbfd"
-    sha256 cellar: :any, arm64_golden_gate: "df63c5832eca44927f8e535a0993feb075cb8832095efebfc66bf89985259ddf"
-    sha256 cellar: :any, arm64_tahoe:       "68f31793e206594c13cea13ca4c6a735d8e323875b951dfc49a0f54dce482cfc"
-    sha256 cellar: :any, arm64_sequoia:     "632324f9c37cad8cf3cd56e199bd54d08e7001044995735fce223fd649f7f0d7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/macvim-9.2.1252_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "d584cddd1dc981ffc27ca425a4099e77f75f9c0915ac5020a3cd6cbe99dc4c2b"
   end
 
   depends_on "gettext" => :build

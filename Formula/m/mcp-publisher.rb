@@ -1,14 +1,18 @@
 class McpPublisher < Formula
   desc "Publisher CLI tool for the Official Model Context Protocol (MCP) Registry"
   homepage "https://github.com/modelcontextprotocol/registry"
-  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.48.tar.gz"
-  sha256 "12bd4dc347053cf871431fe4835163f4baddda3b4c434f007f85988a734a562c"
+  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.59.tar.gz"
+  sha256 "bc7af2a555dc0c48ba8a23eeff028ac334ab6e1c616f6872417cd441464bc3ed"
   license "MIT"
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
+  livecheck do
+    throttle days: 1
+  end
+
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mcp-publisher-1.8.48"
-    sha256 cellar: :any_skip_relocation, sonoma: "318d2de24cd2d39a18c29bc210ec7555c81cd0a9674ba2289f5ca2ae4069850f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mcp-publisher-1.8.59"
+    sha256 cellar: :any_skip_relocation, sonoma: "ec28b39336ebce350d3caecc92c974960e630bd2e2362b49927a24e9ed7c22d8"
   end
 
   depends_on "go" => :build

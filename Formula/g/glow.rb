@@ -1,15 +1,14 @@
 class Glow < Formula
   desc "Render markdown on the CLI"
   homepage "https://github.com/charmbracelet/glow"
-  url "https://github.com/charmbracelet/glow/archive/refs/tags/v3.1.0.tar.gz"
-  sha256 "84e681f919fdbc0d004d4b8bf04bf9ea270de849763f324220264f97ce98e4d6"
+  url "https://github.com/charmbracelet/glow/archive/refs/tags/v3.1.1.tar.gz"
+  sha256 "fd911d7b81962914c8ee47d0a861a3b99bd246a4acfec523b4a6169f89d92499"
   license "MIT"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glow-3.1.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "fce54441001fb5f40037a5d8c49f8b5c173057b60230df03cbb59beddfd93794"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/glow-3.1.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "b96ddbea264b09167e1e6d4d12596ca4c45d6d635bb221951a2b9e02f0b9f146"
   end
 
   depends_on "go" => :build

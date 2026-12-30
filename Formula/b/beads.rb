@@ -1,15 +1,15 @@
 class Beads < Formula
   desc "Memory upgrade for your coding agent"
   homepage "https://github.com/gastownhall/beads"
-  url "https://github.com/gastownhall/beads/archive/refs/tags/v1.4.2.tar.gz"
-  sha256 "4db31daa984c3cb5c8f7ef35b29439d1f7b002f778948cf1fc278b18f8db938f"
+  url "https://github.com/gastownhall/beads/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "1cd90e342d1f59ba122199276e16d75ab7b4efc29c7dbe9427d32efcc559e41e"
   license "MIT"
   compatibility_version 1
   head "https://github.com/gastownhall/beads.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/beads-1.4.2"
-    sha256 cellar: :any, sonoma: "e067bc30286c84bc852b0bcad2c4791c0892bb3a13b0d814c296c60ab2aa08a1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/beads-1.5.0"
+    sha256 cellar: :any, sonoma: "98f30751a1c2ba29ccc0b4cc38f9be8bd3f196f3f81cb06139eff44014688ecd"
   end
 
   depends_on "go" => :build

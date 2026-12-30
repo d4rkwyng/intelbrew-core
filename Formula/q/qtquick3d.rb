@@ -20,7 +20,8 @@ class Qtquick3d < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtquick3d-6.12.1"
-    sha256 cellar: :any, sonoma: "534bb53bcef2e9811fc198c581ab7aad4c7e57e2ae3e743b81101606f99f5600"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "9d42cbf1e92c9aa5ebc2f3683547610219d7f05da54d3c815a2e0a81c60c45d9"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -35,7 +36,7 @@ class Qtquick3d < Formula
   depends_on "qtshadertools"
 
   on_linux do
-    depends_on "mesa"
+    depends_on "libglvnd"
     depends_on "zlib-ng-compat"
   end
 

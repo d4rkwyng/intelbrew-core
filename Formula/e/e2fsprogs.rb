@@ -7,7 +7,6 @@ class E2fsprogs < Formula
     "GPL-2.0-or-later",
     "LGPL-2.0-or-later", # lib/ex2fs
     "LGPL-2.0-only",     # lib/e2p
-    "BSD-3-Clause",      # lib/uuid
     "MIT",               # lib/et, lib/ss
   ]
   compatibility_version 1
@@ -20,13 +19,15 @@ class E2fsprogs < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/e2fsprogs-1.47.4"
-    rebuild 1
-    sha256 sonoma: "db4f665c9f9d3ad8192fc144d04eea588002a38cc9b4179c3966d72ca75329c9"
+    rebuild 2
+    sha256 sonoma: "717200e46112d44dfb5af121c38dc907c45f42e6a273bd953d95a667840605bc"
   end
 
   keg_only :shadowed_by_macos
 
   depends_on "pkgconf" => :build
+  depends_on "libblkid"
+  depends_on "libuuid"
 
   on_macos do
     depends_on "gettext"
@@ -34,38 +35,31 @@ class E2fsprogs < Formula
 
   on_linux do
     keg_only "it conflicts with the bundled copy in `krb5`"
-
-    depends_on "libuuid"
-    depends_on "util-linux" # for libblkid
   end
 
   deny_network_access!
 
   def install
-    # Enforce MKDIR_P to work around a configure bug
-    # see https://github.com/Homebrew/homebrew-core/pull/35339
-    # and https://sourceforge.net/p/e2fsprogs/discussion/7053/thread/edec6de279/
-    args = [
-      "--prefix=#{prefix}",
-      "--sysconfdir=#{etc}",
-      "--disable-e2initrd-helper",
-      "MKDIR_P=mkdir -p",
+    rm_r(["lib/blkid", "lib/uuid"])
+
+    args = %W[
+      --sysconfdir=#{etc}
+      --disable-e2initrd-helper
+      --disable-libblkid
+      --disable-libuuid
     ]
     args += if OS.linux?
       %w[
         --enable-elf-shlibs
         --disable-fsck
         --disable-uuidd
-        --disable-libuuid
-        --disable-libblkid
         --without-crond-dir
       ]
     else
       ["--enable-bsd-shlibs"]
     end
 
-    system "./configure", *args
-
+    system "./configure", *args, *std_configure_args
     system "make"
 
     # Fix: lib/libcom_err.1.1.dylib: No such file or directory
@@ -76,7 +70,6 @@ class E2fsprogs < Formula
   end
 
   test do
-    assert_equal 36, shell_output("#{bin}/uuidgen").strip.length if OS.mac?
     system bin/"lsattr", "-al"
   end
 end

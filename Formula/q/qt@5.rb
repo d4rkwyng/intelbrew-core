@@ -14,14 +14,9 @@ class QtAT5 < Formula
   end
 
   bottle do
-    manifest_sha256 "e5f86afd62f5e1745f83600dbec55dd7613a7e4e4ab10508367bac729ebb57b6"
-    sha256 cellar: :any,                 arm64_golden_gate: "56ed6fe1d7e2911537eb1b2c1cdacb7e102c1f2c020d9b77242f49672fd056b6"
-    sha256 cellar: :any,                 arm64_tahoe:       "649b3d8494ceb7a957a2806451b7fc6661ea2a9fbbdd63e1174a853b4f932226"
-    sha256 cellar: :any,                 arm64_sequoia:     "f9981c2cffae3a70a3e9c09e2b581c74566a2dd9294c6dee6e01ff6facf7935f"
-    sha256 cellar: :any,                 arm64_sonoma:      "06e23a0b11dae387d4267b7f497cf57d64373094a876fdfefe1672b935976c58"
-    sha256 cellar: :any,                 sonoma:            "0811fdc7dce91d28f6c031079ec24e85f1f3bfbccbc66415e98aef7581d44e96"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "63a1e7642ed0f95ef9bde80e6620ffe648970a3f04b49180e5a6096db4c71d37"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1ea2a794903c1c9e82c6b65d1d30d58aaa19cf6e638f23ae135d9e6bf5b37ad4"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qt@5-5.15.19"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "02ce3bcb5caf4c4fdd6419c1a11fa64dd06a1311085517238b27e65f61d3b26e"
   end
 
   keg_only :versioned_formula
@@ -72,13 +67,13 @@ class QtAT5 < Formula
     depends_on "harfbuzz"
     depends_on "icu4c@78"
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libice"
     depends_on "libsm"
     depends_on "libx11"
     depends_on "libxcb"
     depends_on "libxcomposite"
     depends_on "libxkbcommon"
-    depends_on "mesa"
     depends_on "pulseaudio"
     depends_on "sdl2-compat"
     depends_on "systemd"

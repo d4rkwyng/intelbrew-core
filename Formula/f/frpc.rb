@@ -1,19 +1,15 @@
 class Frpc < Formula
   desc "Client app of fast reverse proxy to expose a local server to the internet"
   homepage "https://github.com/fatedier/frp"
-  url "https://github.com/fatedier/frp/archive/refs/tags/v0.72.1.tar.gz"
-  sha256 "9fcf620b4c56e2e6d5249ac771aa663cd41008c0de0dc63dbc24a3f891a48de1"
+  url "https://github.com/fatedier/frp/archive/refs/tags/v0.73.0.tar.gz"
+  sha256 "3ddbe2aadc56d43004a5ac140829731648e14de2fb7e443a00b3e6b3a69060fd"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/fatedier/frp.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "20f5c815aa7aadce4e4c41d778881183c9138dafc1be9299c3add556f49636ca"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "24a0547c95d4878884fbeb6e6108dba7ce31149ad89e0d8ddd8fa68c8b5aa811"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "24a0547c95d4878884fbeb6e6108dba7ce31149ad89e0d8ddd8fa68c8b5aa811"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "24a0547c95d4878884fbeb6e6108dba7ce31149ad89e0d8ddd8fa68c8b5aa811"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c51fe2f43cb38f4df83e1e2069a81f90ca1727921c08ee216f497e0877c00bf1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3c494a787f80f915414103a9d42c3326e81de622f94a8997a989b958de746001"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/frpc-0.73.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "306ed2ee0543362b2da610b976f5e4acbd013864d2da17b3e813a95206a48cd4"
   end
 
   depends_on "go" => :build

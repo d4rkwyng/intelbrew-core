@@ -1,13 +1,13 @@
 class Neonctl < Formula
   desc "Neon CLI tool"
   homepage "https://neon.com/docs/cli"
-  url "https://registry.npmjs.org/neonctl/-/neonctl-9.25.0.tgz"
-  sha256 "f18afff9ec408753ffe93d3e340e130ec5696ca93a95e7235565310d966dd90c"
+  url "https://registry.npmjs.org/neonctl/-/neonctl-9.25.2.tgz"
+  sha256 "699fc3b3f7c20fb770334107004b28388277f6bf3b4931c672b647aea86f0a38"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neonctl-9.25.0"
-    sha256 cellar: :any, sonoma: "a7556179a1b51eaf5681255146dfbc343540f435a9717606b3758c9d9664465d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/neonctl-9.25.2"
+    sha256 cellar: :any, sonoma: "0131e43921050bcef9c934eeecde3274b4928b9429d22ccbc9c74a79e5fd865e"
   end
 
   depends_on "esbuild" # replaces the bundled copy

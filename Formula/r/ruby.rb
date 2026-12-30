@@ -29,7 +29,8 @@ class Ruby < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ruby-4.1.0"
-    sha256 sonoma: "882a234dfd2beb2173f6d4899001868c0b335be1d4ebca795ae159ae2749a5da"
+    rebuild 1
+    sha256 sonoma: "bef9a8608fe3e05f006f17e757c7c8e657263e5dd0abe35063160311e86d6540"
   end
 
   head do
@@ -161,6 +162,7 @@ class Ruby < Formula
           alias :old_default_bindir :default_bindir
           alias :old_ruby :ruby
           alias :old_default_specifications_dir :default_specifications_dir
+          alias :old_default_user_install :default_user_install
         end
 
         def self.default_user_install

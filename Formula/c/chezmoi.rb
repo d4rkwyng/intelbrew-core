@@ -1,8 +1,8 @@
 class Chezmoi < Formula
   desc "Manage your dotfiles across multiple diverse machines, securely"
   homepage "https://chezmoi.io/"
-  url "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0.tar.gz"
-  sha256 "3ff7118bb99753186d2c56d30eb2dbdf23698f8c688f66bb53f57b708b2d89a2"
+  url "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1.tar.gz"
+  sha256 "9a7143f0ee47c2d2b5456e0d27de4a8d2d58a66dae6f06732667c3873b5cfb6a"
   license "MIT"
   head "https://github.com/twpayne/chezmoi.git", branch: "master"
 
@@ -14,9 +14,8 @@ class Chezmoi < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/chezmoi-2.75.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "f0b1cf9ed5434a5e0f6b3e38e87f6043e371f18f996b195b33a9ae0f583d310d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/chezmoi-2.75.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "d1895a68926aac14f783822731ca305963d3d8000d2718c0f7a9ac261d3a7e6b"
   end
 
   depends_on "go" => :build

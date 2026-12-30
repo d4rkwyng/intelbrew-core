@@ -1,13 +1,13 @@
 class Hadolint < Formula
   desc "Smarter Dockerfile linter to validate best practices"
   homepage "https://github.com/hadolint/hadolint"
-  url "https://hackage.haskell.org/package/hadolint-2.18.0/hadolint-2.18.0.tar.gz"
-  sha256 "a2af02a2233897ff637048a2ce95e34b22acd48951c6ed0aed3acf5ea3de544d"
+  url "https://hackage.haskell.org/package/hadolint-2.19.0/hadolint-2.19.0.tar.gz"
+  sha256 "5853cf91382fe9f9e4cd247fed33843094384458eab92a678bf0f2f839252273"
   license "GPL-3.0-only"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hadolint-2.18.0"
-    sha256 cellar: :any, sonoma: "f4ff006911388d21a0fb671f3afd782fffde46330654b6e6f1402f83cf999f3b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hadolint-2.19.0"
+    sha256 cellar: :any, sonoma: "87229942b18a147bd600d147f0c54cb23c60878df8325789efd1e7e350b0e8f0"
   end
 
   depends_on "cabal-install" => :build

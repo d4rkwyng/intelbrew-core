@@ -1,13 +1,13 @@
 class TodoistCli < Formula
   desc "Official command-line interface for Todoist"
   homepage "https://github.com/todoist/todoist-cli"
-  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.1.1.tgz"
-  sha256 "6c4e1ac8469f276b19eb960562a3841d4e88ca2e6c24a41e18e50beb607ecb10"
+  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.1.2.tgz"
+  sha256 "0ddcf1c3e04afc62e6122c245479f7fe62a30ca9adebcb6a26823b4d665cb1c8"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/todoist-cli-8.1.1"
-    sha256 cellar: :any, sonoma: "7113c33a50abb5fc1d2e7963a7d67bce419708e37404e3b38d7c24c8667eabdd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/todoist-cli-8.1.2"
+    sha256 cellar: :any, sonoma: "72f62f976cd13e6f0032049979b1ef42640e3f533c2bbcf017a59d3e0b778116"
   end
 
   depends_on "rust" => :build

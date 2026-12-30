@@ -1,15 +1,14 @@
 class Enchant < Formula
   desc "Spellchecker wrapping library"
   homepage "https://rrthomas.github.io/enchant/"
-  url "https://github.com/rrthomas/enchant/releases/download/v2.8.22/enchant-2.8.22.tar.gz"
-  sha256 "f3e79415f72d9a164093fda774f38744549ce7ce8203e644e3034d858204b32d"
+  url "https://github.com/rrthomas/enchant/releases/download/v2.8.23/enchant-2.8.23.tar.gz"
+  sha256 "aa9a4947d0eba335424ac8ea8710c233dd72de0c4c8bceaec59de2a12389e7fc"
   license "LGPL-2.1-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/enchant-2.8.22"
-    rebuild 1
-    sha256 sonoma: "32d7b6b21ff0b1de95e03e189ae80b6777ab11c9d343acd30f6e7ebd9d571c90"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/enchant-2.8.23"
+    sha256 sonoma: "4c2c78d05a86e2d56cda57442ed2fa86ccfc8b95eb3345b8cc7fef292819f61b"
   end
 
   depends_on "pkgconf" => :build

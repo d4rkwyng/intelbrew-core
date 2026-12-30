@@ -13,33 +13,30 @@ class Gl2ps < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gl2ps-1.4.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1070b99c6e8401e4201261b589d76097bcba6c348a5cfcf57648e105850176f5"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "985e9aebcdcd40dd44beddea837a13f947329e5559c2b440e5286af06c1cae5b"
   end
 
   depends_on "cmake" => :build
   depends_on "libpng"
 
   on_linux do
+    depends_on "freeglut" => :test
     depends_on "xorg-server" => :test
-    depends_on "freeglut"
-    depends_on "mesa"
+    depends_on "libglvnd"
     depends_on "zlib-ng-compat"
   end
 
   deny_network_access!
+
   def install
-    system "cmake", "-S", ".", "-B", "build", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", *std_cmake_args
+    system "cmake", "-S", ".", "-B", "build", *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
   end
 
   test do
-    glu = if OS.mac?
-      "GLUT"
-    else
-      "GL"
-    end
+    glu = OS.mac? ? "GLUT" : "GL"
     (testpath/"test.c").write <<~C
       #include <#{glu}/glut.h>
       #include <gl2ps.h>
@@ -73,17 +70,21 @@ class Gl2ps < Formula
     if OS.mac?
       system ENV.cc, "-L#{lib}", "-lgl2ps", "-framework", "OpenGL", "-framework", "GLUT",
                      "-framework", "Cocoa", "test.c", "-o", "test"
-
       # GLUT needs a WindowServer connection, which the test sandbox denies
       return
-    else
-      system ENV.cc, "test.c", "-o", "test", "-L#{lib}", "-lgl2ps", "-lglut", "-lGL"
     end
-    if OS.linux? && ENV.exclude?("DISPLAY")
-      system formula_opt_bin("xorg-server")/"xvfb-run", "./test"
-    else
-      system "./test"
+
+    system ENV.cc, "test.c", "-o", "test", "-L#{lib}", "-lgl2ps", "-lglut", "-lGL"
+
+    IO.pipe do |read_io, write_io|
+      xvfb = formula_opt_bin("xorg-server")/"Xvfb"
+      with_test_process(xvfb, "-displayfd", write_io.fileno.to_s, write_io => write_io) do
+        write_io.close
+        ENV["DISPLAY"] = ":#{read_io.read.strip}"
+        system "./test"
+      end
     end
+
     assert_path_exists testpath/"test.eps"
     assert_predicate File.size("test.eps"), :positive?
   end

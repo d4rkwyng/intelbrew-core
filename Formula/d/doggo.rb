@@ -1,14 +1,14 @@
 class Doggo < Formula
   desc "Command-line DNS Client for Humans"
   homepage "https://doggo.mrkaran.dev/"
-  url "https://github.com/mr-karan/doggo/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "b69036fa3d0d44e5097e60bb866710b6c0dbd3b8864c61915a8ce16d17aa2ba4"
+  url "https://github.com/mr-karan/doggo/archive/refs/tags/v1.5.1.tar.gz"
+  sha256 "45c4661e87e6283b3861a716c7e9aca7352b8a49f5c077ce2a8f0ab983b4ccc3"
   license "GPL-3.0-or-later"
   head "https://github.com/mr-karan/doggo.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doggo-1.5.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "ad2af3b5f6afa82fcd091d80b12634c35c4a8c0de1206161b921b60f28265c9d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/doggo-1.5.1"
+    sha256 cellar: :any_skip_relocation, sonoma: "f64591692fa005bade97bc17df8875bc50bbff121c21b6d56087ebf18994402b"
   end
 
   depends_on "go" => :build

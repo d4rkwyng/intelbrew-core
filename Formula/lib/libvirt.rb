@@ -14,8 +14,8 @@ class Libvirt < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libvirt-12.10.0"
-    rebuild 1
-    sha256 sonoma: "7169836f7a203bbe4760e57274fb38e119bcca39f2ef3e043b6643527ca2b72d"
+    rebuild 2
+    sha256 sonoma: "232c45fbe720c504e65c3eefb4628f3293316b550094fdbdc6717e3bd9ff66ab"
   end
 
   depends_on "docutils" => :build
@@ -43,9 +43,9 @@ class Libvirt < Formula
 
   on_linux do
     depends_on "acl"
+    depends_on "libblkid"
     depends_on "libnl"
     depends_on "libtirpc"
-    depends_on "util-linux"
   end
 
   deny_network_access!

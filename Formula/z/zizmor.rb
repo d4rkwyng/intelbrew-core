@@ -1,14 +1,14 @@
 class Zizmor < Formula
   desc "Find security issues in GitHub Actions setups"
   homepage "https://docs.zizmor.sh/"
-  url "https://github.com/zizmorcore/zizmor/archive/refs/tags/v1.33.1.tar.gz"
-  sha256 "a31b5fe6252d58fac123731de4690bad14740ef61fc98689c4e9c91ce87b5a2c"
+  url "https://github.com/zizmorcore/zizmor/archive/refs/tags/v1.34.0.tar.gz"
+  sha256 "a16f2567ba12c71a730156e49dd6dbe33093db69414e66640dee309c421c7c00"
   license "MIT"
   head "https://github.com/zizmorcore/zizmor.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zizmor-1.33.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "c157ed08ea1e1c2a5b0e2caf995acda57cfa039f9a9ac36b6f889dab61e2aaf1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/zizmor-1.34.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "612cfdf23204b0b72e9eecb307b1ccc0d6dd7d7d8e9384d45a8e1a2a3cc836cc"
   end
 
   depends_on "pkgconf" => :build

@@ -15,7 +15,8 @@ class Wxwidgets < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/wxwidgets-3.4.0"
-    sha256 cellar: :any, sonoma: "e745cec3269522de4ca2a84d6ce1ff61eb1c3a8d64615675fa6fddcdfb4d8d32"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "aedfb2bdf3ebadb75672d087d954b3424169b00952b58e8a6eb498292bd5543e"
   end
 
   depends_on "pkgconf" => :build
@@ -34,13 +35,12 @@ class Wxwidgets < Formula
     depends_on "gdk-pixbuf"
     depends_on "glib"
     depends_on "gtk+3"
+    depends_on "libglvnd"
     depends_on "libsm"
     depends_on "libx11"
     depends_on "libxkbcommon"
     depends_on "libxtst"
     depends_on "libxxf86vm"
-    depends_on "mesa"
-    depends_on "mesa-glu"
     depends_on "pango"
     depends_on "wayland"
     depends_on "zlib-ng-compat"

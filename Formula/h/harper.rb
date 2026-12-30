@@ -1,8 +1,8 @@
 class Harper < Formula
   desc "Grammar Checker for Developers"
   homepage "https://writewithharper.com"
-  url "https://github.com/Automattic/harper/archive/refs/tags/v3.4.0.tar.gz"
-  sha256 "6f2a3cf305ddeced71b560e2bf9611e03c4d8f3bed40b62e95124d3a95692fc5"
+  url "https://github.com/Automattic/harper/archive/refs/tags/v3.5.0.tar.gz"
+  sha256 "8c6c39bbc291c22eb4f905985d840f0d603cf8c6c1b21c9f9757a7e9e95310a9"
   license "Apache-2.0"
   head "https://github.com/Automattic/harper.git", branch: "master"
 
@@ -12,8 +12,8 @@ class Harper < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/harper-3.4.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "80bbfdc3bd23eefc443d6476a5e38d050838a9af641c08405ace7f7f187e96e5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/harper-3.5.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "3a287bb41b87e2e4d86faf62a29c1d60aaf79d0d33495a0e79859921eabbb2c4"
   end
 
   depends_on "rust" => :build

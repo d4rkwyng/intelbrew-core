@@ -1,10 +1,9 @@
 class Fastlane < Formula
   desc "Easiest way to build and release mobile apps"
   homepage "https://fastlane.tools"
-  url "https://github.com/fastlane/fastlane/archive/refs/tags/2.243.0.tar.gz"
-  sha256 "77e1b10dd94e3aa1e6ab4bf8cf0774a541b98c63eb9c7ff4493835fd665926b9"
+  url "https://github.com/fastlane/fastlane/archive/refs/tags/2.243.1.tar.gz"
+  sha256 "5599239ac649ab51cd7d07f5944be204f26f3041ffa9208303721266385d1ae2"
   license "MIT"
-  revision 1
   head "https://github.com/fastlane/fastlane.git", branch: "master"
 
   livecheck do
@@ -13,8 +12,8 @@ class Fastlane < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastlane-2.243.0_1"
-    sha256 cellar: :any, sonoma: "a5bbc219403eb269ef4a79dfe2dfa051aa175f048a6425abf6a33b5660f68c4a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastlane-2.243.1"
+    sha256 cellar: :any, sonoma: "dd0ca7f2b802559617753a42966296a15a280cee2ee228a478b2411ffef947f1"
   end
 
   depends_on "openssl@4"
