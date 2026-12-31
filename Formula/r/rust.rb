@@ -2,6 +2,7 @@ class Rust < Formula
   desc "Safe, concurrent, practical language"
   homepage "https://www.rust-lang.org/"
   license any_of: ["Apache-2.0", "MIT"]
+  revision 1
   compatibility_version 1
   head "https://github.com/rust-lang/rust.git", branch: "main"
 
@@ -84,11 +85,11 @@ class Rust < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rust-1.101.0"
-    sha256 cellar: :any, sonoma: "15d0190db668e782a640b9766f0d87e973ad6065a96fddf634ff2928eba71d4a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rust-1.101.0_1"
+    sha256 cellar: :any, sonoma: "cd15eb3eae742c518372a6595e972c461a53365184fc14f210ce95e93855fcf5"
   end
 
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/rust-lang/rust/issues/167894
   depends_on "libssh2"
   depends_on "llvm"
   depends_on "openssl@4"
@@ -271,8 +272,8 @@ class Rust < Formula
     # We only check the tools' linkage here. No need to check rustc.
     expected_linkage = {
       bin/"cargo" => [
-        formula_opt_lib("libgit2")/shared_library("libgit2"),
         formula_opt_lib("libssh2")/shared_library("libssh2"),
+        dep("libgit2").opt_lib/shared_library("libgit2"),
         dep("openssl").opt_lib/shared_library("libssl"),
       ],
     }

@@ -1,10 +1,9 @@
 class Groonga < Formula
   desc "Fulltext search engine and column store"
   homepage "https://groonga.org/"
-  url "https://github.com/groonga/groonga/releases/download/v16.2.0/groonga-16.2.0.tar.gz"
-  sha256 "f5140ad3a75551e95b36bd1c14fe798cfef657b2c978d0912758b781fc279f1c"
+  url "https://github.com/groonga/groonga/releases/download/v16.2.1/groonga-16.2.1.tar.gz"
+  sha256 "467b328ea7a99d49f527b7f5f90cbc044157baa961d5bbba42af5ded117aff96"
   license "LGPL-2.1-or-later"
-  revision 2
   compatibility_version 1
   head "https://github.com/groonga/groonga.git", branch: "main"
 
@@ -14,8 +13,8 @@ class Groonga < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/groonga-16.2.0_2"
-    sha256 sonoma: "f5986a36e850d06e626c3dc2132b16dc9039186b4752c76d3303f6f9e51cd5e0"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/groonga-16.2.1"
+    sha256 sonoma: "4676d41db4c8b17f8275bc1afb5e697c640de0beef90db9428f02eae06c39524"
   end
 
   depends_on "cmake" => :build

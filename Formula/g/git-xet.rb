@@ -4,6 +4,7 @@ class GitXet < Formula
   url "https://github.com/huggingface/xet-core/archive/refs/tags/git-xet-v0.2.1.tar.gz"
   sha256 "df2a90a8266918bf2aba35e22276c745d11bd9c39850410f78ebbf2b50d0c87c"
   license "Apache-2.0"
+  revision 1
 
   livecheck do
     url :stable
@@ -11,15 +12,14 @@ class GitXet < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-xet-0.2.1"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "75927489b3ba46b4f0973c71c132f7ed3ac55f896261a6f6757d06dc77971e5e"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/git-xet-0.2.1_1"
+    sha256 cellar: :any, sonoma: "829f19fd33cbc198b336b060f23c80a3120c6367e29111bea5a407d9e3aea59e"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "git-lfs"
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/huggingface/xet-core/pull/1146
   depends_on "libssh2"
   depends_on "openssl@4"
 

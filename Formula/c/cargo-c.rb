@@ -4,6 +4,7 @@ class CargoC < Formula
   url "https://github.com/lu-zero/cargo-c/archive/refs/tags/v0.10.28.tar.gz"
   sha256 "1069764333ff3ef36b8822be6a058d5241b4d12884ac003e7d66695a8a1238e9"
   license "MIT"
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -12,13 +13,13 @@ class CargoC < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-c-0.10.28"
-    sha256 cellar: :any, sonoma: "f059f92e1fa228af6469993dee7699b6f1866fd27d6d740ab42eaab8a7a1893d"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-c-0.10.28_1"
+    sha256 cellar: :any, sonoma: "ca8ba0988aff79560dba4074528cfc2c714c233cff3bbee1bab0f339dbde91db"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/rust-lang/rust/issues/167894
   depends_on "libssh2"
   depends_on "openssl@4"
 
@@ -56,8 +57,8 @@ class CargoC < Formula
     assert_match cargo_error, shell_output("#{bin}/cargo-cbuild cbuild 2>&1", 1)
 
     [
-      formula_opt_lib("libgit2")/shared_library("libgit2"),
       formula_opt_lib("libssh2")/shared_library("libssh2"),
+      dep("libgit2").opt_lib/shared_library("libgit2"),
       dep("openssl").opt_lib/shared_library("libssl"),
       dep("openssl").opt_lib/shared_library("libcrypto"),
     ].each do |library|

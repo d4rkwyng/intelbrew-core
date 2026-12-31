@@ -1,16 +1,15 @@
 class Sevenzip < Formula
   desc "7-Zip is a file archiver with a high compression ratio"
   homepage "https://7-zip.org"
-  url "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz"
-  sha256 "63bbf0ede83e4286ec8a2905ed732a12acc36dd4771984d870b054240ce761fa"
+  url "https://github.com/ip7z/7zip/archive/refs/tags/26.07.tar.gz"
+  sha256 "6e0abc1da308f547ffeb832d349de41b37c4f853e516d6fb19e7d6b5d368fa25"
   license all_of: ["LGPL-2.1-or-later", "BSD-3-Clause", "BSD-2-Clause", :public_domain]
-  revision 1
   compatibility_version 2
   head "https://github.com/ip7z/7zip.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sevenzip-26.06_1"
-    sha256 cellar: :any, sonoma: "e2ddf5cbc3e889695f563f75700fe1a3080fa614bee19d475bd5396d9236a0c8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sevenzip-26.07"
+    sha256 cellar: :any, sonoma: "ec4ef0be39858eddf01a0ed8faa2d71d1648ef998a5c09e5b89bffc5f86b8124"
   end
 
   # TODO: remove after p7zip is replaced by sevenzip

@@ -21,7 +21,8 @@ class Qtmultimedia < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtmultimedia-6.12.1"
-    sha256 cellar: :any, sonoma: "44bee7ea727b3b947a58f8aff25a631ed45c0b54a142b50490de7259ccdc69e2"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "c20f6d8476467ed81da102cb2af6c4b210befa4d2c68cc656d1e2086e6f4a137"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -46,11 +47,11 @@ class Qtmultimedia < Formula
     depends_on "ffmpeg"
     depends_on "glib"
     depends_on "gstreamer"
+    depends_on "libglvnd"
     depends_on "libva"
     depends_on "libx11"
     depends_on "libxext"
     depends_on "libxrandr"
-    depends_on "mesa"
     depends_on "pipewire"
     depends_on "pulseaudio"
   end

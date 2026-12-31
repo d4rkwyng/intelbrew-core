@@ -27,8 +27,8 @@ class Gstreamer < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gstreamer-1.28.10_2"
-    rebuild 1
-    sha256 sonoma: "85be778f05c11d65716204039256819e5c35631e70b1a205abebde4e1e72413e"
+    rebuild 2
+    sha256 sonoma: "c721001c350aedb051e4593ed104f84d2f3243ff3e7a92ae5b3cc63b30eacb96"
   end
 
   head do
@@ -132,10 +132,10 @@ class Gstreamer < Formula
     depends_on "freetype"
     depends_on "icu4c@79" # for skia
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libva"
     depends_on "libxdamage"
     depends_on "libxv"
-    depends_on "mesa"
     depends_on "pulseaudio"
     depends_on "wayland"
     depends_on "zlib-ng-compat"
@@ -246,6 +246,8 @@ class Gstreamer < Formula
     ENV["FORCE_SKIA_BUILD"] = "1" # avoid pre-built `skia`
     ENV["SKIA_GN_COMMAND"] = buildpath/"gn"
     ENV["SKIA_SOURCE_DIR"] = buildpath/"skia"
+    # Make `skia-bindings` use the same SDK as superenv rather than the newer Xcode one
+    ENV["SDKROOT"] = MacOS.sdk_path if OS.mac?
     # On macOS, `skia-bindings` crate only allows building `skia` with bundled libraries
     if OS.linux?
       ENV["SKIA_USE_SYSTEM_LIBRARIES"] = "1"
