@@ -1,13 +1,13 @@
 class OpenclawCli < Formula
   desc "Your own personal AI assistant"
   homepage "https://openclaw.ai/"
-  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.23.tgz"
-  sha256 "b375bafd49ad84f90c5a6a00c228c6b9cafeb90496c3be6a304a49a1ccfeb573"
+  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.24.tgz"
+  sha256 "f46095531dc01c22be17089396c0834e281d96a5609365a04917343fc4231a85"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openclaw-cli-2026.12.23"
-    sha256 cellar: :any, sonoma: "a07948f1496af46740aa1e41b6af20354e11d2382e626641fa20a5a85e9db145"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openclaw-cli-2026.12.24"
+    sha256 cellar: :any, sonoma: "9f08738b5664bbd6762a7678efda12b752af1c99984408cab4ca74e5a9c21be7"
   end
 
   depends_on "esbuild"

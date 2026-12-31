@@ -8,12 +8,9 @@ class Eza < Formula
   head "https://github.com/eza-community/eza.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a863ffeccb15ae54a2490e563398d83613ecb59d2875322618eb377246895f68"
-    sha256 cellar: :any, arm64_golden_gate: "21da7cd1945557d95f75690e2772dd19da5ef6313eba6ae2af515c6993ecd904"
-    sha256 cellar: :any, arm64_tahoe:       "bcf7caa122664c7bda736d98a0f5d3dc49e9516027eae01cfd23ca5afbdae37c"
-    sha256 cellar: :any, arm64_sequoia:     "2828a86155cabd1bd543ea5b2f7d74cd1061ddad9d0ad15e0a90eda24032300c"
-    sha256 cellar: :any, arm64_linux:       "148b45ff2febccd5b6dd76f06057d343c1ba67fb0bddb19bb1f5ee95c1887e1b"
-    sha256 cellar: :any, x86_64_linux:      "ae17e0d85d466cf5f0e8fb9237b87f78ba13c01d9a25bffa82f2b052bf941aaa"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/eza-0.23.5_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "52318f0ca6c9f327222082feb91acdb2d688ee4ca94518ddeed6782942b19230"
   end
 
   depends_on "pandoc" => :build

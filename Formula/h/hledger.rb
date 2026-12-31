@@ -1,8 +1,8 @@
 class Hledger < Formula
   desc "Easy plain text accounting with command-line, terminal and web UIs"
   homepage "https://hledger.org/"
-  url "https://github.com/simonmichael/hledger/archive/refs/tags/2.0.3.tar.gz"
-  sha256 "c41ba45f5094891750988d4d2273202749433599358b7f8597831e68bd08e0f5"
+  url "https://github.com/simonmichael/hledger/archive/refs/tags/2.0.4.tar.gz"
+  sha256 "957625f2291a0be736c809837fcd76c1520b0bd722c248a6c3a4a3574e36bcc4"
   license "GPL-3.0-or-later"
   head "https://github.com/simonmichael/hledger.git", branch: "main"
 
@@ -15,8 +15,8 @@ class Hledger < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hledger-2.0.3"
-    sha256 cellar: :any, sonoma: "89f30c8e5309d171bc5a07caea137010c975105b01aec9fd0a8ff1201b56ec08"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/hledger-2.0.4"
+    sha256 cellar: :any, sonoma: "629d9244edcafd2de231f02ac109e68d134d904f8abc408c8a5d52e4e040a57d"
   end
 
   depends_on "ghc" => :build
