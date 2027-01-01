@@ -1,10 +1,10 @@
 class Pkgconf < Formula
   desc "Package compiler and linker metadata toolkit"
   homepage "https://github.com/pkgconf/pkgconf"
-  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz"
-  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz"
-  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.11.tar.xz"
-  sha256 "d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4"
+  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.12.tar.xz"
+  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz"
+  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.12.tar.xz"
+  sha256 "0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df"
   license "ISC"
   compatibility_version 3
 
@@ -14,8 +14,8 @@ class Pkgconf < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pkgconf-3.0.11"
-    sha256 sonoma: "a3e89d730a6da1273703b5ef84a19e6eb1a2f4efd4591844da0c266a55d4c904"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pkgconf-3.0.12"
+    sha256 sonoma: "e415a9f75d89bc942eb23da1ade40840845526b4048ed0788280d19acb5acaf7"
   end
 
   head do

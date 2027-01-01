@@ -1,20 +1,13 @@
 class Micropython < Formula
   desc "Python implementation for microcontrollers and constrained systems"
   homepage "https://www.micropython.org/"
-  url "https://github.com/micropython/micropython/releases/download/v1.29.0/micropython-1.29.0.tar.xz"
-  sha256 "d925a7c664e79a2bdf3dfcb285ba5e2237041cc35a0bd4ee573b6c5711efeca0"
+  url "https://github.com/micropython/micropython/releases/download/v1.30.0/micropython-1.30.0.tar.xz"
+  sha256 "5f84c305971effb112b0588818d3d99bcbbce3f20179ba85f481e50672ae8ff4"
   license "MIT"
 
   bottle do
-    manifest_sha256 "9432817a91f399bc162e854b34bcbb69a0edb4ecd5abedde735e1e1a8b7178e1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6907d511cdd5e334bcc8e20e06fe661bac2c30607de06871de7b409ef12366a4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "94590668f87b4e8c68591b0ebaefa7ec7aa739082a66abfc87327fb40e188046"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e753189ff0d5b5b8c23c5d586d466ea195ed0fd54c6ce396791d7da063c657d7"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "be511518e1ed503262886c4ed7a50c712b722f0878bd5462ff4bc6d244c7cab8"
-    sha256 cellar: :any_skip_relocation, sequoia:           "a4c6635bd2a429043a64ff3416a03cd162c8513eaf45f1edf47d417ded3846b7"
-    sha256 cellar: :any_skip_relocation, sonoma:            "c478690e086c6e89447463ab23e7368cb6ef7a41f244dc32b696579289a6452f"
-    sha256 cellar: :any,                 arm64_linux:       "5c38fe5e92841b7e294bc1d17e1e37cd1279a3cd0a68215bd1c91b9dbf240831"
-    sha256 cellar: :any,                 x86_64_linux:      "7cf32cd611e2cad51408a2daaa974a105868f36e85a3e2c43706a7c6efc9d556"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/micropython-1.30.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "9289e521e11eeca01c8602333bbdbb58a705e253d8e3247cc68ed6dcb31de6e4"
   end
 
   depends_on "pkgconf" => :build
