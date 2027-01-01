@@ -1,8 +1,8 @@
 class OhMyPosh < Formula
   desc "Prompt theme engine for any shell"
   homepage "https://ohmyposh.dev"
-  url "https://github.com/JanDeDobbeleer/oh-my-posh/archive/refs/tags/v33.6.1.tar.gz"
-  sha256 "81f57901a729ebfda11f769ebb9c929c360a58c5e9ebed3ffc7f260c0f71977c"
+  url "https://github.com/JanDeDobbeleer/oh-my-posh/archive/refs/tags/v33.7.0.tar.gz"
+  sha256 "138094eb756bbe33ab3440c3af360fb18140beb955fd95983cd9a8a5a33e4a23"
   license "MIT"
   head "https://github.com/JanDeDobbeleer/oh-my-posh.git", branch: "main"
 
@@ -15,8 +15,8 @@ class OhMyPosh < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oh-my-posh-33.6.1"
-    sha256 cellar: :any_skip_relocation, sonoma: "8c8623f2349018fb8547665c88c329d7342832b88333182b6f3c4a92e73c20a7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/oh-my-posh-33.7.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "eefd8be5e3d4a50dbf3934d2bb6d5ca7fbd0bc740394e54becfc91a7b5b2ce8f"
   end
 
   depends_on "go" => :build

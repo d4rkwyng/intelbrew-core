@@ -12,12 +12,9 @@ class LibtorrentRakshasa < Formula
   end
 
   bottle do
-    manifest_sha256 "3d4cad09166d670373aff87f6ad462b1828bfa81857b335e548bb25c3a7f67b5"
-    sha256 cellar: :any, arm64_golden_gate: "649d1af368f5eaf390052205a0ec5d9e71d27860bb27268a40f62fbd6620b694"
-    sha256 cellar: :any, arm64_tahoe:       "f1b9016ce95c0773706e52d6ac7cfea72374e9648bdc0f5a163e3ee917469079"
-    sha256 cellar: :any, arm64_sequoia:     "48168a48ee313e081dbc30d1b8111fe789af84e915a1cb4387affa4558faa9f1"
-    sha256 cellar: :any, arm64_linux:       "f5605e5f2dc4d62bf30ec81fda6bc26c819a8b95eafd63aa97956f9b43d9fd02"
-    sha256 cellar: :any, x86_64_linux:      "170baad0a70d9477f950634e64261336d72a4859548afae12c3444fb40cf2193"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/libtorrent-rakshasa-0.16.33"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "aa5ff635efb5904662daacadcb172ed3c49e56bd0f05d74362ff15f696056861"
   end
 
   depends_on "autoconf" => :build

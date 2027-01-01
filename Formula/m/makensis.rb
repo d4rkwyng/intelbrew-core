@@ -7,8 +7,8 @@ class Makensis < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/makensis-3.13"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "ed7ac38f82c5f66c61a26226e6de0c72df4ba3c4450c7f142d1074a57247a3fd"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, sonoma: "fa1ac934cdd390c4891409ba5f5fc8a8f41e602113bb7b17f3cdd1aea600bfb2"
   end
 
   depends_on "mingw-w64" => :build
@@ -38,8 +38,7 @@ class Makensis < Formula
     args = [
       "CC=#{ENV.cc}",
       "CXX=#{ENV.cxx}",
-      "PREFIX=#{prefix}",
-      "PREFIX_DOC=#{share}/nsis/Docs",
+      "NSIS_CONFIG_CONST_DATA_PATH=no",
       # Don't build precompiled binaries
       "SKIPMISC=all",
       "SKIPPLUGINS=all",
@@ -54,8 +53,10 @@ class Makensis < Formula
     ]
 
     system "scons", "makensis", *args
-    bin.install "build/urelease/makensis/makensis"
     (share/"nsis").install resource("nsis")
+    (share/"nsis/Bin").install "build/urelease/makensis/makensis"
+    # Use the real path to locate the stubs even when called through a symlink on macOS.
+    bin.write_exec_script share/"nsis/Bin/makensis"
   end
 
   test do

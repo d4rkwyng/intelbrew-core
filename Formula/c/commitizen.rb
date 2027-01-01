@@ -3,14 +3,14 @@ class Commitizen < Formula
 
   desc "Defines a standard way of committing rules and communicating it"
   homepage "https://commitizen-tools.github.io/commitizen/"
-  url "https://files.pythonhosted.org/packages/21/30/308539391f9abe82b527733b9cf7c1893d5e12d0b65f5183bdf6e80f9cfc/commitizen-4.21.2.tar.gz"
-  sha256 "40b84dd62b4bce79a067060f83c91fbe6934f698bc5214774e1faddf4ae6ad0e"
+  url "https://files.pythonhosted.org/packages/e4/51/eeb50ee1ec5e6616aa1c08ab901b87609e92a3fa4f38476c22b51464b85f/commitizen-4.21.3.tar.gz"
+  sha256 "11cbbc084c8277bbfcf30b4b003b7aef45945949cecd8c539ce02dde34b10f14"
   license "MIT"
   head "https://github.com/commitizen-tools/commitizen.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.21.2"
-    sha256 cellar: :any, sonoma: "14c4de3dcca94f94f9c1a2dacb2343b9f3db9781b10801a37e2710e79687d5c5"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/commitizen-4.21.3"
+    sha256 cellar: :any, sonoma: "597c948c6357505b300fdd32dece8ba9c9cf3cd61612eed2388b542f9c903f92"
   end
 
   depends_on "rust" => :build

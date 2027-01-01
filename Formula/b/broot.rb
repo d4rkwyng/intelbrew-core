@@ -1,14 +1,14 @@
 class Broot < Formula
   desc "New way to see and navigate directory trees"
   homepage "https://dystroy.org/broot/"
-  url "https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz"
-  sha256 "e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a"
+  url "https://github.com/Canop/broot/archive/refs/tags/v1.64.0.tar.gz"
+  sha256 "bbe18883071cdef0e227768e89ff1c797450cd97449e02b007aab322ad3d9f44"
   license "MIT"
   head "https://github.com/Canop/broot.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/broot-1.63.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "6134116acf162b7efad013f29311550611de51ee5af7ec9caaebe19175a6e3f1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/broot-1.64.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "5eede4cc6c982661addc7ce0b33fa6af3a1db86ff59324e9cce8359c61b7fe70"
   end
 
   depends_on "rust" => :build

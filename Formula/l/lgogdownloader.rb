@@ -4,7 +4,7 @@ class Lgogdownloader < Formula
   url "https://github.com/Sude-/lgogdownloader/releases/download/v3.21/lgogdownloader-3.21.tar.gz"
   sha256 "1d02d5a0491915bc645a91706b73224a6bc65670b5bceda77956c295177da6df"
   license "WTFPL"
-  revision 1
+  revision 2
   head "https://github.com/Sude-/lgogdownloader.git", branch: "master"
 
   livecheck do
@@ -13,8 +13,8 @@ class Lgogdownloader < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lgogdownloader-3.21_1"
-    sha256 cellar: :any, sonoma: "29e582f0b39d1cc113863674f9e347dd71b083b30052f6a758854ba82ab47c90"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/lgogdownloader-3.21_2"
+    sha256 cellar: :any, sonoma: "e0a74124679e6fd391ba05a25d58a51aa499cddd56d551633c9aa94512052705"
   end
 
   depends_on "cmake" => :build
@@ -35,6 +35,8 @@ class Lgogdownloader < Formula
       -DJSONCPP_INCLUDE_DIR=#{formula_opt_include("jsoncpp")}
       -DBoost_INCLUDE_DIR=#{formula_opt_include("boost")}
     ]
+    # Reduce overlinking to xz and zstd
+    args << "-DCMAKE_EXE_LINKER_FLAGS=-Wl,-dead_strip_dylibs" if OS.mac?
 
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"

@@ -4,13 +4,13 @@ class Folly < Formula
   url "https://github.com/meta/folly/archive/refs/tags/v2026.12.14.00.tar.gz"
   sha256 "87cf12bf04802351507e9da47633d14dc9bbca6c0bd293c7742d2d730543f6ee"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
   head "https://github.com/meta/folly.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/folly-2026.12.14.00"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "cbf6576479f2a5e5eda51753a906d48a78d37e5ee60f6adf25f3236812683457"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/folly-2026.12.14.00_1"
+    sha256 cellar: :any, sonoma: "e32e30a47fa9c9a0da6c2d8374af3e833bef5e5353f39614293c3d23f62c948d"
   end
 
   depends_on "cmake" => :build

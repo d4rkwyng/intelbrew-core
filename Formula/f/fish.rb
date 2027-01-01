@@ -14,7 +14,8 @@ class Fish < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fish-4.10.0"
-    sha256 sonoma: "b1eb608a1c70215bae9151405a2d848d172be0d1fb5e760b5e3eda07cd0f0372"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "0bf742a8b1acf6fd08f9c8367224d9ce7ec4d497b789bb82210d3b1d668241d1"
   end
 
   depends_on "cmake" => :build
@@ -29,15 +30,19 @@ class Fish < Formula
   end
 
   def install
+    # Fish embeds its search paths in the executable.
+    relative_share = (HOMEBREW_PREFIX/"share/fish").relative_path_from(bin)
+    vendor = "(path normalize $__fish_bin_dir/#{relative_share})"
     args = %W[
-      -DCMAKE_INSTALL_SYSCONFDIR=#{etc}
       -DWITH_DOCS=ON
-      -Dextra_functionsdir=#{HOMEBREW_PREFIX}/share/fish/vendor_functions.d
-      -Dextra_completionsdir=#{HOMEBREW_PREFIX}/share/fish/vendor_completions.d
-      -Dextra_confdir=#{HOMEBREW_PREFIX}/share/fish/vendor_conf.d
+      -Dextra_functionsdir=#{vendor}/vendor_functions.d
+      -Dextra_completionsdir=#{vendor}/vendor_completions.d
+      -Dextra_confdir=#{vendor}/vendor_conf.d
     ]
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"
+    (etc/"fish").mkpath
+    (prefix/"etc").install_symlink etc/"fish"
     system "cmake", "--install", "build"
   end
 

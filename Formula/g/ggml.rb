@@ -1,15 +1,15 @@
 class Ggml < Formula
   desc "Tensor library for machine learning"
   homepage "https://github.com/ggml-org/ggml"
-  url "https://github.com/ggml-org/ggml/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "23607509b44d9a6ced6f0ebfbc19505c014a47395e8edd1082b1a9fc61322832"
+  url "https://github.com/ggml-org/ggml/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "73189376d02d4df570a08c0a7a6bfedaecb80a45fcff24311cbc622f3c048575"
   license "MIT"
   compatibility_version 2
   head "https://github.com/ggml-org/ggml.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ggml-1.3.0"
-    sha256 sonoma: "c9ba18dbda5c8063aee7d1b491eeedc19ce3c5f19a02e1b4bc2285abf6117577"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ggml-1.4.0"
+    sha256 sonoma: "97d86da72e631a7e18aa7bd51f890f109f4a58b7aa358cc6cf8b400750832574"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -35,16 +35,6 @@ class Ggml < Formula
 
   # These were previously provided by `llama.cpp`
   link_overwrite "include/ggml*", "include/gguf.h", "lib/cmake/ggml/", "lib/libggml*"
-
-  # Lengthy test so not worth installing. Shorter examples/tests haven't been ported to new DL backend
-  resource "test-backend-ops.cpp", :test do
-    url "https://raw.githubusercontent.com/ggml-org/ggml/refs/tags/v1.3.0/tests/test-backend-ops.cpp"
-    sha256 "61e794ae876de16354fe78d3de66c7edf6ff93fd5f8768d427411a0166754dac"
-
-    livecheck do
-      formula :parent
-    end
-  end
 
   allow_network_access! :test
 
@@ -92,18 +82,29 @@ class Ggml < Formula
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
+    pkgshare.install "tests"
   end
 
   test do
-    testpath.install resource("test-backend-ops.cpp")
+    cp_r pkgshare/"tests/test-backend-ops", testpath/"test-backend-ops"
+    cp pkgshare/"tests/backend-feature.h", testpath
 
     (testpath/"CMakeLists.txt").write <<~CMAKE
       cmake_minimum_required(VERSION 4.0)
       project(test LANGUAGES CXX)
       set(CMAKE_CXX_STANDARD 17)
       find_package(ggml REQUIRED)
-      add_executable(test test-backend-ops.cpp)
-      target_link_libraries(test PRIVATE ggml::ggml)
+      add_executable(test
+        test-backend-ops/main.cpp
+        test-backend-ops/common.cpp
+        test-backend-ops/gemm.cpp
+        test-backend-ops/conv.cpp
+        test-backend-ops/attention.cpp
+        test-backend-ops/recurrent.cpp
+        test-backend-ops/fusion.cpp
+        test-backend-ops/other.cpp
+        test-backend-ops/example.cpp)
+      target_link_libraries(test PRIVATE ggml::ggml Threads::Threads)
     CMAKE
 
     ENV.method(DevelopmentTools.default_compiler).call if OS.linux? && Hardware::CPU.arm?

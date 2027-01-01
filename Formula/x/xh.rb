@@ -1,15 +1,14 @@
 class Xh < Formula
   desc "Friendly and fast tool for sending HTTP requests"
   homepage "https://github.com/ducaale/xh"
-  url "https://github.com/ducaale/xh/archive/refs/tags/v0.26.3.tar.gz"
-  sha256 "8c54c7e8e878600d1a322151e0158c4fa6e6793283a45e355d0c1f87ca6d5640"
+  url "https://github.com/ducaale/xh/archive/refs/tags/v0.26.4.tar.gz"
+  sha256 "b4c19f8d4928161da8a04bd9036e1531b2f1193759058370c481192598bdf4be"
   license "MIT"
   head "https://github.com/ducaale/xh.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xh-0.26.3"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "9e38e0a00824caca8452ddb20f5cb32658d6aeea87a027f29cc8390d8004e173"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xh-0.26.4"
+    sha256 cellar: :any_skip_relocation, sonoma: "b6439a87e25bc8c4ec8a6b35d6e196be04e530790825e9c33c94e5b7e2e750e1"
   end
 
   depends_on "rust" => :build

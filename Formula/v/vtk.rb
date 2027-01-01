@@ -4,6 +4,7 @@ class Vtk < Formula
   url "https://www.vtk.org/files/release/9.7/VTK-9.7.3.tar.gz"
   sha256 "2077156a0464382b36e88cf105e8ac82117ac65ea7dc317c05e70480a28df27d"
   license "BSD-3-Clause"
+  revision 1
   compatibility_version 5
   head "https://gitlab.kitware.com/vtk/vtk.git", branch: "master"
 
@@ -13,9 +14,8 @@ class Vtk < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vtk-9.7.3"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "cdc2189da6ac2d3a49018a95a35ed27b61f9611046cd77dad241c7fcb841456a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/vtk-9.7.3_1"
+    sha256 cellar: :any, sonoma: "0c7dbb9023e1698ca3c6f8acf45052ad9841abb01f4256859af869db2f66e61c"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -54,9 +54,9 @@ class Vtk < Formula
   uses_from_macos "libxml2"
 
   on_linux do
+    depends_on "libglvnd"
     depends_on "libx11" => :no_linkage # dlopen by vtkX11Functions
     depends_on "libxcursor" => :no_linkage # dlopen by vtkX11Functions
-    depends_on "mesa" => :no_linkage # dlopen by vtkglad
     depends_on "zlib-ng-compat"
   end
 

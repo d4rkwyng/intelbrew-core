@@ -1,11 +1,10 @@
 class Boost < Formula
   desc "Collection of portable C++ source libraries"
   homepage "https://www.boost.org/"
-  url "https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz"
-  sha256 "ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411"
+  url "https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz"
+  sha256 "1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f"
   license "BSL-1.0"
-  revision 1
-  compatibility_version 2
+  compatibility_version 3
   head "https://github.com/boostorg/boost.git", branch: "master"
 
   livecheck do
@@ -17,9 +16,8 @@ class Boost < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/boost-1.92.0_1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "fc669cfb7beae4e1cfca3165cae1b84ad90e8f40fcadf31c2d955672e4b356c8"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/boost-1.93.0"
+    sha256 cellar: :any, sonoma: "a953b31bdaef4822d38d40fd2476b0e14218e80678d987fd1d4199640caa5bda"
   end
 
   depends_on "icu4c@79"

@@ -4,11 +4,12 @@ class Sfcgal < Formula
   url "https://gitlab.com/sfcgal/SFCGAL/-/archive/v2.3.1/SFCGAL-v2.3.1.tar.gz"
   sha256 "b71cff531cf3a500e56e90d7102cb6c60c940952d7de9a5fbd6b813d16584389"
   license "LGPL-2.0-or-later"
+  revision 1
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sfcgal-2.3.1"
-    sha256 cellar: :any, sonoma: "038301ed3796efa44b73296f94eb24ba55f3380d8fa63d24fa1aef244f2b83db"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/sfcgal-2.3.1_1"
+    sha256 cellar: :any, sonoma: "3a41f330ad28f23bfff05d2c0ede8a6029f74f53384f5a3f363b3918ecf0eadd"
   end
 
   depends_on "cmake" => :build

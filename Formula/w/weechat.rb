@@ -1,15 +1,14 @@
 class Weechat < Formula
   desc "Extensible IRC client"
   homepage "https://weechat.org/"
-  url "https://weechat.org/files/src/weechat-4.10.6.tar.xz"
-  sha256 "914263792e669252e0c0be0f4d671a182934efc2be4ab71576e5ad753cbc4a09"
+  url "https://weechat.org/files/src/weechat-4.10.7.tar.xz"
+  sha256 "777462cd46fe0cf22ee9af60a943a19ec9855b2f37c24e5d6da67769225103b6"
   license "GPL-3.0-or-later"
-  revision 1
   head "https://github.com/weechat/weechat.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/weechat-4.10.6_1"
-    sha256 sonoma: "ca69f7aef5b5551ddfd15c01e1130f102997c05c812363a98c524f1af4184db7"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/weechat-4.10.7"
+    sha256 sonoma: "4034b119004f03e3224315c6e9fe9dbe2fe3c3e5d7e3fa0606fe8b366367c648"
   end
 
   depends_on "asciidoctor" => :build

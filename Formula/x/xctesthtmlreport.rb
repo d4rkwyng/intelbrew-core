@@ -1,15 +1,14 @@
 class Xctesthtmlreport < Formula
   desc "Xcode-like HTML report for Unit and UI Tests"
   homepage "https://github.com/XCTestHTMLReport/XCTestHTMLReport"
-  url "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.0.1.tar.gz"
-  sha256 "24cabfdb34107f4fc0a0ea3829129fd297f126fde7697a079e2b95fc427cf25b"
+  url "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.1.0.tar.gz"
+  sha256 "b4ac181bb736656c440bfbef092f4809b709310b9e614740fd31067378009cd4"
   license "MIT"
   head "https://github.com/XCTestHTMLReport/XCTestHTMLReport.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xctesthtmlreport-4.0.1"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, sonoma: "8fe6cdb09871a262c7adeddb68cec49e5db2a638f30dcad04a515210d998f4cd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xctesthtmlreport-4.1.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "ea7d871e8e48136514dc1bdc71efa9f179b91d3410d43376f2a7c1da35586358"
   end
 
   depends_on :macos

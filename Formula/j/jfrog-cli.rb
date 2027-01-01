@@ -1,8 +1,8 @@
 class JfrogCli < Formula
   desc "Command-line interface for JFrog products"
   homepage "https://docs.jfrog.com/integrations/docs/jfrog-cli"
-  url "https://github.com/jfrog/jfrog-cli/archive/refs/tags/v2.139.0.tar.gz"
-  sha256 "dc9b768818c0032f80749f521e504587d48e2c9b7be07495c9b821b272f734ad"
+  url "https://github.com/jfrog/jfrog-cli/archive/refs/tags/v2.140.0.tar.gz"
+  sha256 "21b7fcacf49fa72724d62ef0e0206dc2e78da998d17e83f1d0b16712c2b5d23f"
   license "Apache-2.0"
   head "https://github.com/jfrog/jfrog-cli.git", branch: "master"
 
@@ -15,8 +15,8 @@ class JfrogCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jfrog-cli-2.139.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "c4ce96c5f334c6d7d7212d17ce8e9817c896f04fd00fc8b15d8ecd546fa838d2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jfrog-cli-2.140.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "59f867d8f95f403d42f6df5a641266707fcb7ad6cf0aeb435afbfc4556992356"
   end
 
   depends_on "go" => :build

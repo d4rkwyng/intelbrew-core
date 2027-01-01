@@ -1,21 +1,21 @@
 class Ccusage < Formula
   desc "CLI tool for analyzing Claude Code usage from local JSONL files"
   homepage "https://github.com/ccusage/ccusage"
-  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.7.tar.gz"
-  sha256 "c428ac1803cd0c58a381b6234dfd6de30c6af48cd52e3b62168d92741ba0454c"
+  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.8.tar.gz"
+  sha256 "d3847883659b305094f647468f5cb9afd4181eadcef008029710767991f7d69b"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ccusage-20.1.7"
-    sha256 cellar: :any_skip_relocation, sonoma: "26952d55def75c733130714bb058c0ec2ecaf36530fa1cb9f3d2e351f9b9bacd"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/ccusage-20.1.8"
+    sha256 cellar: :any_skip_relocation, sonoma: "bbaf4825b8179fc7b31ed6e7c62a61c2c6e455fc4fdc295ab1028a4261bfb8b7"
   end
 
   depends_on "rust" => :build
 
   resource "litellm-pricing-json" do
-    url "https://raw.githubusercontent.com/BerriAI/litellm/3730a82f6dfe5e9c972058eee30517cec209c9ff/model_prices_and_context_window.json"
-    version "3730a82f6dfe5e9c972058eee30517cec209c9ff"
-    sha256 "9ad832f77e94c63de6b776f927f04277b23ea3cb7873d8d0f954b9defd2432af"
+    url "https://raw.githubusercontent.com/BerriAI/litellm/817aca6c9b6dfb7becca8610a9c50b0d16323ff6/model_prices_and_context_window.json"
+    version "817aca6c9b6dfb7becca8610a9c50b0d16323ff6"
+    sha256 "6f99520376c828784901b5f54678c9f83b49d70ab1c3ec3b96d5dbc65c057b03"
 
     # Fetch the latest available resource
     livecheck do

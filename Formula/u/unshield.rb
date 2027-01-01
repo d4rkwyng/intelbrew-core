@@ -7,12 +7,9 @@ class Unshield < Formula
   head "https://github.com/twogood/unshield.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4ae853a118c75b0b241c11be453ee29f73478c20fa63ae7e71022856b3a3877b"
-    sha256 cellar: :any, arm64_golden_gate: "e099107956623edb5433d569eca300e3e71bd78967744b4282b328d3e90eaf8b"
-    sha256 cellar: :any, arm64_tahoe:       "28b0348ae06f3917a67055fef8c3488536892823ebe63ba134354311ec0d5a8e"
-    sha256 cellar: :any, arm64_sequoia:     "c34a0300f58fb55458eda25f3d61f928dc3c88dde6976c6684652a26cc65f8b0"
-    sha256 cellar: :any, arm64_linux:       "dd9ea1d8c176da6f3c4c7483e4c1cf5885ca685b5dd2654c8a3043ea1a7dbea1"
-    sha256 cellar: :any, x86_64_linux:      "da956551623a1cabf9e801ee4e2bed7acc4cce63a8396dd6fcc741cd5f18b72b"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/unshield-1.8.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "9aeffcfaa5c2c68cc3fd747b67c19483b7aa8ce1f302c06a26befb092a83632d"
   end
 
   depends_on "cmake" => :build

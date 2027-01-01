@@ -10,12 +10,9 @@ class Gitui < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "9e273e2991bfca3801770bbe928315619dacee562e4610fcacf015d0d259d389"
-    sha256 cellar: :any, arm64_golden_gate: "c4bb169b7cdc973f5f0ee86f9200f18a08f975b6dda1ea52d879db47d579a372"
-    sha256 cellar: :any, arm64_tahoe:       "91317ae5e786227becc82be1a6b9f29119fc2d449a6bfb0e6d67c063278e42f5"
-    sha256 cellar: :any, arm64_sequoia:     "d01d0522e7ee751e18347feed84d697fd2b9f3999cd460b05bfc8b04917f949a"
-    sha256 cellar: :any, arm64_linux:       "886b1325eff92e9161c30942e180ef944a39bccd686b4222f4e1bc55b8646c73"
-    sha256 cellar: :any, x86_64_linux:      "bc07cd04937d304ca68f9b7f2013af8152c0158ad24d8ee742f3ba00e5f0f4e3"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gitui-0.28.1_1"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "ddb9dbffd438a287d259e67af6fd825ea8ad26fa62d799fe6c11034abbbef076"
   end
 
   depends_on "pkgconf" => :build

@@ -1,15 +1,14 @@
 class GumboParser < Formula
   desc "C99 library for parsing HTML5"
   homepage "https://codeberg.org/gumbo-parser/gumbo-parser"
-  url "https://codeberg.org/gumbo-parser/gumbo-parser/archive/0.14.1.tar.gz"
-  sha256 "ba5d13b9b508ec693613b3b61518163aced38f8e885f7e28dc047348a4e61365"
+  url "https://codeberg.org/gumbo-parser/gumbo-parser/archive/0.14.2.tar.gz"
+  sha256 "69a9b706da7f0f66b646d4a6e115d33bf99ae208c18ce12029eded6d44e19e65"
   license "Apache-2.0"
   compatibility_version 2
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gumbo-parser-0.14.1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "07565e067561d0347de7f64d6c3dba561a864a530d5568bada2fb9a9b02597a2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/gumbo-parser-0.14.2"
+    sha256 cellar: :any, sonoma: "84cd99d7d203d375401d9dc586ba51b5dd11ef3f2986e468bedb5623a522653b"
   end
 
   depends_on "autoconf" => :build

@@ -1,8 +1,8 @@
 class PnpmAT10 < Formula
   desc "Fast, disk space efficient package manager"
   homepage "https://pnpm.io/"
-  url "https://registry.npmjs.org/pnpm/-/pnpm-10.34.10.tgz"
-  sha256 "e1e379211d52c551571212c14ec5def5de6634ca3833e522088ae0ef9b796bc9"
+  url "https://registry.npmjs.org/pnpm/-/pnpm-10.34.11.tgz"
+  sha256 "e7971f0cd4bedfe1f481d2ed9653b63c812de100422277ecc81b012af3e11797"
   license "MIT"
   compatibility_version 1
 
@@ -14,9 +14,8 @@ class PnpmAT10 < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pnpm@10-10.34.10"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "9cbdb5e4550627aeef64187a95627b5d7f1bd9aee18168a11ff4171f20238ead"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/pnpm@10-10.34.11"
+    sha256 cellar: :any, sonoma: "4ea4c386efac2ad5f5ecd2b9cc2d4fd854639715cd4b4dd8b6a4a4448e1d12fe"
   end
 
   keg_only :versioned_formula

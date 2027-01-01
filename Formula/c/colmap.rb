@@ -4,12 +4,11 @@ class Colmap < Formula
   url "https://github.com/colmap/colmap/archive/refs/tags/4.2.1.tar.gz"
   sha256 "15fb9e333541676e4ee9bc5d8ab95a3ed6e549a20eb13fc5aafd04ca06c76c88"
   license "BSD-3-Clause"
-  revision 5
+  revision 6
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/colmap-4.2.1_5"
-    rebuild 2
-    sha256 cellar: :any, sonoma: "46b61306adc320a803032e332a9b178dff5b6828f3002c0be087a7790f5e4de2"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/colmap-4.2.1_6"
+    sha256 cellar: :any, sonoma: "7acaf0270ea3f72f7c5c0757a2683e515b1228a5b1e7f5cb7987d23fdda2116c"
   end
 
   depends_on "cgal" => :build

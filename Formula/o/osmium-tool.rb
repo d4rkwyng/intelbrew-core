@@ -4,18 +4,12 @@ class OsmiumTool < Formula
   url "https://github.com/osmcode/osmium-tool/archive/refs/tags/v1.19.1.tar.gz"
   sha256 "e629d2f3e500ffa5df6f1b1689161ab3dea3a82f66beec2b453a74b8d782f949"
   license "GPL-3.0-or-later"
-  revision 1
+  revision 2
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "620426ba19dd1291ba806bd59754e8e9cec62322eab13ae9fea46f2621068db3"
-    sha256 cellar: :any, arm64_golden_gate: "495c9d0a5b0567d5c72468b35b357fa8a59e2b339286ad5a25645d2ca38ad964"
-    sha256 cellar: :any, arm64_tahoe:       "bbd3f3446f65fb406c0b9edabc4824610e8a74cd1c92671004a3be8346c0c996"
-    sha256 cellar: :any, arm64_sequoia:     "37ee8165ca3d08b499c78c2c97d84ba40afed80579e4123d98e17b6ed85cb0cc"
-    sha256 cellar: :any, arm64_sonoma:      "44b9c87c5cf30be97252b7464d8ba51eab9e09af76f9bf2b71ff9ed2d65eac7c"
-    sha256 cellar: :any, sonoma:            "6beeee89716a3d736da4b43b13e39f0e572dc12a33e5938b9352cde7a0cb1b66"
-    sha256 cellar: :any, arm64_linux:       "91f3e6aa24473cc30859302a18d56dcfc46e42bdfc4893952f3fd7270ac4d9d0"
-    sha256 cellar: :any, x86_64_linux:      "c84b3f5aa9b8252701fde4f56a7aeb727466e185ca0c3f326e7509abbb102062"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/osmium-tool-1.19.1_2"
+    sha256 cellar: :any, sonoma: "b8383e212aac660695f4641894c0ca55b37d52b266fc23c7f345814a4cd90c41"
   end
 
   depends_on "cmake" => :build

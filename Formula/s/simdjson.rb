@@ -1,15 +1,15 @@
 class Simdjson < Formula
   desc "SIMD-accelerated C++ JSON parser"
   homepage "https://simdjson.org"
-  url "https://github.com/simdjson/simdjson/archive/refs/tags/v5.6.0.tar.gz"
-  sha256 "c06a2f5a9d06affb1e6025203eb0b3fd7312ff7d69ab0cbd784cf1630a7b5c95"
+  url "https://github.com/simdjson/simdjson/archive/refs/tags/v5.6.1.tar.gz"
+  sha256 "376812f4f80689f085514720f69196fb22a8db839eb64e77c6b8f1e5bd63e742"
   license "Apache-2.0"
   compatibility_version 7
   head "https://github.com/simdjson/simdjson.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/simdjson-5.6.0"
-    sha256 cellar: :any, sonoma: "21addfd79f045a63607ae21220ad1c0c1e429b39fca98d9f096284562f6a5a9a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/simdjson-5.6.1"
+    sha256 cellar: :any, sonoma: "1d6f3e935709a1e66479b0bea7292f88196a0c7a4723029fb52e066569431614"
   end
 
   depends_on "cmake" => :build

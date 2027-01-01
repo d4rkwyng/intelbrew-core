@@ -1,10 +1,9 @@
 class CargoC < Formula
   desc "Helper program to build and install c-like libraries"
   homepage "https://github.com/lu-zero/cargo-c"
-  url "https://github.com/lu-zero/cargo-c/archive/refs/tags/v0.10.28.tar.gz"
-  sha256 "1069764333ff3ef36b8822be6a058d5241b4d12884ac003e7d66695a8a1238e9"
+  url "https://github.com/lu-zero/cargo-c/archive/refs/tags/v0.10.29.tar.gz"
+  sha256 "019cae4c62cba9fee852b99f8147eda39d702690aa2dd7b1f4069691c3e6c207"
   license "MIT"
-  revision 1
   compatibility_version 1
 
   livecheck do
@@ -13,8 +12,8 @@ class CargoC < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-c-0.10.28_1"
-    sha256 cellar: :any, sonoma: "ca8ba0988aff79560dba4074528cfc2c714c233cff3bbee1bab0f339dbde91db"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/cargo-c-0.10.29"
+    sha256 cellar: :any, sonoma: "56f26cae870a3397b5a734ae95ab2fb51871122cdd5060fcb9fa45adf205a39c"
   end
 
   depends_on "pkgconf" => :build

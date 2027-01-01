@@ -5,6 +5,7 @@ class Mkvtoolnix < Formula
   mirror "https://fossies.org/linux/misc/mkvtoolnix-104.0.tar.xz"
   sha256 "8f07b39d6cea1aad029f253e0e6e6a54c0e0f3ba91bfc3b2157915630d48a62b"
   license "GPL-2.0-or-later"
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -13,9 +14,8 @@ class Mkvtoolnix < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mkvtoolnix-104.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "54c97f4aaf99c84fbf91903263b3743054cd0188427b272222acde54b5815ece"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mkvtoolnix-104.0_1"
+    sha256 cellar: :any, sonoma: "8091a5623bcba0190460bd7e3b311e1f06f3997bcd24a425074db7b2992b326b"
   end
 
   head do

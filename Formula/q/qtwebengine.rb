@@ -36,8 +36,8 @@ class Qtwebengine < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/qtwebengine-6.140.1"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "38713be97492b11b7d60ea208ab892dc66013ed1d9cc92217698baddb56c7fcd"
+    rebuild 2
+    sha256 cellar: :any, sonoma: "d158b0addd772937aa6d537569e32b8265578c6756a126dba6a96a6b1e184b05"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -85,6 +85,7 @@ class Qtwebengine < Formula
     depends_on "jpeg-turbo"
     depends_on "libdrm"
     depends_on "libevent"
+    depends_on "libglvnd"
     depends_on "libtiff"
     depends_on "libx11"
     depends_on "libxcb"
