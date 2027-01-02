@@ -1,8 +1,8 @@
 class AwsVault < Formula
   desc "Securely store and access AWS credentials in development environments"
   homepage "https://github.com/ByteNess/aws-vault"
-  url "https://github.com/ByteNess/aws-vault/archive/refs/tags/v7.19.7.tar.gz"
-  sha256 "aff186f405224fbc52baf71d9db1697c89ddb3297f04c2765aa6aec2e0cfd0d0"
+  url "https://github.com/ByteNess/aws-vault/archive/refs/tags/v7.19.8.tar.gz"
+  sha256 "4469e9636ae10821029a9809bb07e5fe9119c4672a1b1d1976f36e770cab9bae"
   license "MIT"
   head "https://github.com/ByteNess/aws-vault.git", branch: "main"
 
@@ -12,8 +12,8 @@ class AwsVault < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-vault-7.19.7"
-    sha256 cellar: :any_skip_relocation, sonoma: "aad66ace7f025926f485ce883f40034880d65c84c1f4197ba02842c29ebc22ff"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/aws-vault-7.19.8"
+    sha256 cellar: :any_skip_relocation, sonoma: "d858fa92d1eab1969d8b3be7ccf5071f4ccad18b8e66baa5345943572d8b056b"
   end
 
   depends_on "go" => :build

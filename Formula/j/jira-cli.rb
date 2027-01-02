@@ -7,12 +7,9 @@ class JiraCli < Formula
   head "https://github.com/ankitpokhrel/jira-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5c8426ae004fb9e9c6bbeee2f8c91fad6b4d18bf5e7f0ef52e0d9794bd1dff6f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "48a3a317aa764bf37641b9fae5be6f154853510b290a31ea7be431b8858fda59"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "60a15d8fba1eb9bd5a4b4ca1ce86cfac5a1ff1a3b1eef77d8304086260e90fa0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cdd6ad4abb2845bd46c0c62364b6a42bdb1381875d1c38a7f7d52324493a3e64"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7cdc5d57541cf624771432331884e5bf66ae44411ae1411830da19482f95cf3c"
-    sha256 cellar: :any,                 x86_64_linux:      "192792520bfeedbb074c8609fa37262707c3243635c02218f0e256c956900fc1"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/jira-cli-1.8.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "5891f2c033abc54e98ab422b49fef0cc0a41ccf8df60960d7f64b5c0b4836949"
   end
 
   depends_on "go" => :build

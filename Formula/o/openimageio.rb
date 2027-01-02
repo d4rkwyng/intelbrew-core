@@ -1,8 +1,8 @@
 class Openimageio < Formula
   desc "Library for reading, processing and writing images"
   homepage "https://openimageio.readthedocs.io/en/stable/"
-  url "https://github.com/AcademySoftwareFoundation/OpenImageIO/archive/refs/tags/v3.2.3.0.tar.gz"
-  sha256 "c6d1211d3869852032eaaffe9a22f964ff2fe0feeee6b93b115dfb57c50a816e"
+  url "https://github.com/AcademySoftwareFoundation/OpenImageIO/archive/refs/tags/v3.2.4.0.tar.gz"
+  sha256 "0ee2230a820671d15e566fd3d2d62b5a4d271dbbaec56218a6a1374bfedfd217"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/AcademySoftwareFoundation/OpenImageIO.git", branch: "main"
@@ -14,9 +14,8 @@ class Openimageio < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openimageio-3.2.3.0"
-    rebuild 1
-    sha256 cellar: :any, sonoma: "1b68fdca802e74e0b02c0f023b7015c3daae2c3f88755fc02b7ff9f7581dd80f"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/openimageio-3.2.4.0"
+    sha256 cellar: :any, sonoma: "0ae13d2cc6687402391afcefd2e75cacceb1dfe10a1cb0755b85fb4149c7e536"
   end
 
   depends_on "cmake" => :build

@@ -3,13 +3,13 @@ class Fastapi < Formula
 
   desc "CLI for FastAPI framework"
   homepage "https://fastapi.tiangolo.com/"
-  url "https://files.pythonhosted.org/packages/87/01/d06ed80b4faf9952d904eb62c8624bc2dfa0e26fbaa102794e5935afeb65/fastapi-0.170.8.tar.gz"
-  sha256 "f73dcb3d193a2ad9bdeb811e12498bf874ca686e38443d6c674a69f423abd677"
+  url "https://files.pythonhosted.org/packages/15/69/e6b2e1334dc6cf898c838d34fe7191fbefc0c06873385d8ef9f7ce3f314d/fastapi-0.170.9.tar.gz"
+  sha256 "c1297aecff12d940a4aa9f0ca5225718f728dc5dea6302b6e2a9b09d72ea7ad7"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastapi-0.170.8"
-    sha256 cellar: :any, sonoma: "e8f209a589060a26e7141de350e5f92666b4268ecd16b75f0cf1b4077d15bdad"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/fastapi-0.170.9"
+    sha256 cellar: :any, sonoma: "4fd8b46920af309fc00049bf08b8c56f12cbb839a5dce729e36955c0bb0fc090"
   end
 
   depends_on "rust" => :build # for annotated-doc
@@ -252,8 +252,8 @@ class Fastapi < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/f3/46/5ead6e38b6db53bc6624babc33d599a1823e2f8176bc65bac179a91d0130/typer-0.34.0.tar.gz"
-    sha256 "61cb083a192423e053bdf341f0d52b65112bf057681fffec5874fc4a301d19b9"
+    url "https://files.pythonhosted.org/packages/0e/4e/d076a521b10ef43deaaeb1ad9a8e43e426bfe5d1afe7d9034d2803ee647d/typer-0.35.0.tar.gz"
+    sha256 "05d30e1894cb77b5df7f29c62daa427e9135d4e926e836eac1a50fca8cb915d1"
   end
 
   resource "urllib3" do

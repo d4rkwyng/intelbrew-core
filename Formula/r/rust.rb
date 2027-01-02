@@ -13,6 +13,11 @@ class Rust < Formula
     # From https://github.com/rust-lang/rust/blob/#{version}/src/stage0
     # HEAD does not use these as it needs a nightly rust
     resource "rustc-bootstrap" do
+      livecheck do
+        url "https://raw.githubusercontent.com/rust-lang/rust/refs/tags/#{LATEST_VERSION}/src/stage0"
+        regex(/^compiler_version=v?(\d+(?:\.\d+)+)$/i)
+      end
+
       on_macos do
         on_arm do
           url "https://static.rust-lang.org/dist/2026-11-12/rustc-1.100.0-aarch64-apple-darwin.tar.xz", using: :nounzip
@@ -37,6 +42,11 @@ class Rust < Formula
 
     # From https://github.com/rust-lang/rust/blob/#{version}/src/stage0
     resource "cargo-bootstrap" do
+      livecheck do
+        url "https://raw.githubusercontent.com/rust-lang/rust/refs/tags/#{LATEST_VERSION}/src/stage0"
+        regex(/^compiler_version=v?(\d+(?:\.\d+)+)$/i)
+      end
+
       on_macos do
         on_arm do
           url "https://static.rust-lang.org/dist/2026-11-12/cargo-1.100.0-aarch64-apple-darwin.tar.xz", using: :nounzip
@@ -61,6 +71,11 @@ class Rust < Formula
 
     # From https://github.com/rust-lang/rust/blob/#{version}/src/stage0
     resource "rust-std-bootstrap" do
+      livecheck do
+        url "https://raw.githubusercontent.com/rust-lang/rust/refs/tags/#{LATEST_VERSION}/src/stage0"
+        regex(/^compiler_version=v?(\d+(?:\.\d+)+)$/i)
+      end
+
       on_macos do
         on_arm do
           url "https://static.rust-lang.org/dist/2026-11-12/rust-std-1.100.0-aarch64-apple-darwin.tar.xz", using: :nounzip
@@ -86,7 +101,8 @@ class Rust < Formula
 
   bottle do
     root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/rust-1.101.0_1"
-    sha256 cellar: :any, sonoma: "cd15eb3eae742c518372a6595e972c461a53365184fc14f210ce95e93855fcf5"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "a3608112f48bf3e330fd0a24303b3afd7af53439eb112f2c11e2d7a69609989f"
   end
 
   depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/rust-lang/rust/issues/167894

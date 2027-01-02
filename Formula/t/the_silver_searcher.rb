@@ -7,12 +7,9 @@ class TheSilverSearcher < Formula
   head "https://github.com/ggreer/the_silver_searcher.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c0c82b94c4fa1632aa4bcd3fd7e06236b14c991a344a6bdadd90d0515030a367"
-    sha256 cellar: :any, arm64_golden_gate: "6646ac5fa43ca63c185b8a5219b5a6597a96164be4168e3672f20a80d25a64b9"
-    sha256 cellar: :any, arm64_tahoe:       "34d4f82ff23223d29f411080fa08d46d7939f96a6673c4e6cfe04a7f06662514"
-    sha256 cellar: :any, arm64_sequoia:     "5da662ea429563fa0e32b970cc21b70cfdd9c40e9e0ff42201c4f7a977bb9d41"
-    sha256 cellar: :any, arm64_linux:       "999123491327e6ad2aeedd834c37899e2c6493a94e1e2ae48c143775b5ff42cd"
-    sha256 cellar: :any, x86_64_linux:      "1c6ebeb0af29cfe894dfba86f34b8dbf461a17ca825c7630d0020f4b2dfb7f6a"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/the_silver_searcher-3.0.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "96b7bbf6aa0019d933e0ef569dc6e391a0e81ae08d4abc3a94c4d173a01f6751"
   end
 
   depends_on "autoconf" => :build

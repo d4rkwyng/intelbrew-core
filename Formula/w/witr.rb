@@ -1,13 +1,13 @@
 class Witr < Formula
   desc "Why is this running?"
   homepage "https://github.com/pranshuparmar/witr"
-  url "https://github.com/pranshuparmar/witr/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "cca75c768d15d535302ddfb7caaf2932a06f2a791718b0c126468844f9635ef5"
+  url "https://github.com/pranshuparmar/witr/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "e4ad5586977cdf6889b6c6ca8f6e4277619be259babad64529820a795f6a7329"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/witr-0.5.0"
-    sha256 cellar: :any_skip_relocation, sonoma: "f6cfdf21791f475f10135b10654a7da61d7f054e6605b3918a7c849d812403ec"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/witr-0.6.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "6d047d8a824d7cacbf863fa7a815bfb5310e771c0c0d979416a310be6bbe7954"
   end
 
   depends_on "go" => :build

@@ -21,12 +21,9 @@ class Mutt < Formula
   end
 
   bottle do
-    manifest_sha256 "9fd277bc7bbe3855111b316e7cd07076d7ff3f882bad36670ca021fd4ed91208"
-    sha256 arm64_golden_gate: "70ee79cb3e0bc7a45588e0ecee6516e486b873f5dc4cd1002bfd9fdd5684299c"
-    sha256 arm64_tahoe:       "6793a9407a0e57fd1fefc61b4900242415936f3c09a316d6c36dae4f291d2d4d"
-    sha256 arm64_sequoia:     "90d316a4cbc223f31f6022ec5dd61abd53006396c495542e1e926bd4859f9ae6"
-    sha256 arm64_linux:       "6ae5b7e5c213ace51651505c22aa5f71a7a8c557dbb9e13ebbbeb05f3129e59c"
-    sha256 x86_64_linux:      "3094e001ba7e9bc691a07db866997c49f9d0e9c11c1b06df8772bd4ab4916f37"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/mutt-2.5.1"
+    rebuild 1
+    sha256 sonoma: "bc669965fccc9af8e5bc03a0b70607128a9704505adcfff695286b35de507141"
   end
 
   head do

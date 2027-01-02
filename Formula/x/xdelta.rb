@@ -7,12 +7,9 @@ class Xdelta < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "340f13845d2caae8700b7f3cbb6f30c95082fbb6f10f157562a9eec15e3d6a46"
-    sha256 cellar: :any, arm64_golden_gate: "0a5e5a33c255030ed6ccec3f4f6ea45311de29c28884e9d870592fed8a5633ad"
-    sha256 cellar: :any, arm64_tahoe:       "3eda038efce084b2f6502459d88a2bf5cc2feff132de4bf9dfe8841907849f56"
-    sha256 cellar: :any, arm64_sequoia:     "fea8ff2c57caf62a419ccefd85b8158e04ad71028d629d37044777cce49e682d"
-    sha256 cellar: :any, arm64_linux:       "61be3d00d6fc088dd02f577823915e976ed3b6a296f9a678844242ee24b247f4"
-    sha256 cellar: :any, x86_64_linux:      "f7cbb36c99cd36e59767c19d04239e2b7fbbe313b9c6a9fd9ee99c68ef28f882"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/xdelta-3.3.0"
+    rebuild 1
+    sha256 cellar: :any, sonoma: "09e914a21f3fbbe9afaddececa912128a1216b21a6a5cf72036fac05f6d48293"
   end
 
   depends_on "cmake" => :build

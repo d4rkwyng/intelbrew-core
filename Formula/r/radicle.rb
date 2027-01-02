@@ -13,12 +13,9 @@ class Radicle < Formula
   end
 
   bottle do
-    manifest_sha256 "db56a463a35aa17d47f95dcfed5aeba349f93d8ba910b5b88f48a99f1ed55f9e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6592956903022c11fe1a66bd1c7088bd032e65817f1fc0a0a8d26119c21a1f07"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2b903d4a33eff5b7a5fc5a74a8485bcb8fcc944c300c0097ad07e9941cdfccde"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8efbff52aca753bbd2799d7c6b9e80427866afbbe397345ca41b4cc943448a56"
-    sha256 cellar: :any,                 arm64_linux:       "aa472a57b6ed04c5afbd65f2eb299962ebcc677e9820a32c3cde79c52525d8b8"
-    sha256 cellar: :any,                 x86_64_linux:      "fd2456737d64ef27623bc73dc690f9a0a2d403df396c101f6ec77c3ed1bba303"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/radicle-1.12.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, sonoma: "5a0c76d023e15344da674093bf6cb836a328b29330d65e9a3c6e77200d52ed16"
   end
 
   depends_on "asciidoctor" => :build

@@ -1,8 +1,8 @@
 class Proto < Formula
   desc "Pluggable multi-language version manager"
   homepage "https://moonrepo.dev/proto"
-  url "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.3.tar.gz"
-  sha256 "a8b848888abd1a0e644db728de917e9666996e47af9386b2acf18d39cfc04148"
+  url "https://github.com/moonrepo/proto/archive/refs/tags/v0.66.0.tar.gz"
+  sha256 "0da156d80de8242c1586394d4a5c17173439a8fc7ee05ba75dacd6656161a0bc"
   license "MIT"
   head "https://github.com/moonrepo/proto.git", branch: "master"
 
@@ -12,8 +12,8 @@ class Proto < Formula
   end
 
   bottle do
-    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/proto-0.65.3"
-    sha256 cellar: :any_skip_relocation, sonoma: "74e81e2d6df2831a93395d3be45d6baf3a6857a45e88cbdb80669e23b095004c"
+    root_url "https://github.com/d4rkwyng/intelbrew-core/releases/download/proto-0.66.0"
+    sha256 cellar: :any_skip_relocation, sonoma: "bcf969c90e5108b26963768a2db3c114a58eea2c0b2bd620facb4358aa0e19d7"
   end
 
   depends_on "pkgconf" => :build
